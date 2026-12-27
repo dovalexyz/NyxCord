@@ -80,6 +80,8 @@ YouTube enxuto dentro do cliente: login com sua conta Google, Sugestões, Inscri
 
 > ⚠️ **Music Workspace instável:** ainda em desenvolvimento — pode falhar ao carregar vídeos, dar erro 403 ou travar em alguns casos. Estamos corrigindo.
 
+> 💾 **Consumo de RAM do Music Workspace:** ao navegar e carregar muitos vídeos, miniaturas e comentários, o NyxCord pode usar temporariamente mais memória (passando de 100 MB). Isso é esperado por causa do conteúdo carregado — ao fechar o Music ou sair da tela, a memória é liberada e o consumo volta ao normal.
+
 ## 🌍 Idiomas
 
 O NyxCord fala **32 idiomas**, incluindo português brasileiro, inglês, espanhol, francês, alemão, japonês e coreano — e toda função nova já chega traduzida para todos eles na mesma versão.
