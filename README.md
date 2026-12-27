@@ -47,7 +47,7 @@ Não precisa extrair nada nem instalar outras coisas. O instalador está dispon�
 |---|---|
 | 🎨 **Interface própria** | Vidro, neon roxo, cantos arredondados e animação em tudo — não parece o Discord original |
 | 🪶 **Leve de verdade** | Nativo em Rust, dezenas de MB de RAM, quase nada de processador parado |
-| 🎵 **Music Workspace** | YouTube dentro do cliente, com mini-player e modo só áudio |
+| 🎵 **Music Workspace** | YouTube dentro do cliente, com mini-player e modo só áudio ⚠️ *instável* |
 | 🌍 **32 idiomas** | Funções novas já nascem traduzidas para todos os idiomas do aplicativo |
 | 🆓 **Gratuito** | Sem cobrança dentro do aplicativo; Nitro continua no site oficial do Discord |
 
@@ -77,6 +77,8 @@ Não precisa extrair nada nem instalar outras coisas. O instalador está dispon�
 ## 🎵 Music Workspace
 
 YouTube enxuto dentro do cliente: login com sua conta Google, Sugestões, Inscrições, Histórico e suas Playlists — privadas, não listadas e públicas. Qualidade 720p por padrão, 1080p opcional e modo só áudio para ficar leve, com comentários e mini-player persistente enquanto você conversa.
+
+> ⚠️ **Music Workspace instável:** ainda em desenvolvimento — pode falhar ao carregar vídeos, dar erro 403 ou travar em alguns casos. Estamos corrigindo.
 
 ## 🌍 Idiomas
 
