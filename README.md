@@ -1,12 +1,28 @@
+<div align="center">
+
+<img src="assets/logo.png" alt="Logo do NyxCord" width="180">
+
 # NyxCord
+
+**O Discord do seu jeito: cápsulas de vidro, neon roxo e animação em tudo — leve de verdade.**
+
+[![Versão 0.8](https://img.shields.io/badge/vers%C3%A3o-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![0.9 em desenvolvimento](https://img.shields.io/badge/0.9-em%20desenvolvimento-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Licença PolyForm Noncommercial](https://img.shields.io/badge/licen%C3%A7a-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](LICENSE)
+[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![RAM leve](https://img.shields.io/badge/RAM-dezenas%20de%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+
+[![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
+[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
+
+</div>
 
 Cliente Discord nativo escrito em Rust, leve, rápido e com design próprio:
 cápsulas de vidro, cantos arredondados, neon personalizável e animação em
 tudo — sem virar um peso no computador. Parado, o NyxCord consome quase nada
 de processador e fica na casa das dezenas de MB de RAM.
 
-> **Versão atual: 0.8.0** · **0.9 em desenvolvimento**
->
 > O código-fonte será publicado neste repositório em breve. Por enquanto,
 > esta página documenta o que o NyxCord já tem.
 
@@ -147,3 +163,9 @@ A maior atualização até aqui está sendo construída:
 Distribuído sob a **PolyForm Noncommercial License 1.0.0** — uso, mudança e
 compartilhamento liberados para fins não comerciais, mantendo os avisos da
 [licença](LICENSE). Vender ou usar para ganhar dinheiro não é permitido.
+
+## Links
+
+- **Hub do DoVale** — site pessoal do Pedro: https://dovalexyz.github.io/DoValeHub/
+- **YouTube** — canal @dovalexyz: https://www.youtube.com/@dovalexyz
+- **GitHub** — perfil do criador: https://github.com/dovalexyz
