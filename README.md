@@ -19,7 +19,7 @@
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![RAM leve](https://img.shields.io/badge/RAM-dezenas%20de%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
-[![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
+[![Site oficial](https://img.shields.io/badge/Site%20oficial-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/NyxCord-Website/)
 [![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
 
 </div>
@@ -172,6 +172,6 @@ compartilhamento liberados para fins não comerciais, mantendo os avisos da
 
 ## Links
 
-- **Hub do DoVale** — site pessoal do Pedro: https://dovalexyz.github.io/DoValeHub/
+- **Site oficial do NyxCord**: https://dovalexyz.github.io/NyxCord-Website/
 - **YouTube** — canal @dovalexyz: https://www.youtube.com/@dovalexyz
 - **GitHub** — perfil do criador: https://github.com/dovalexyz
