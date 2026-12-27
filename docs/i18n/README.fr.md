@@ -1,0 +1,176 @@
+<div align="center">
+
+[English (US)](../../README.md) · [Português (Brasil)](../../README.pt-BR.md) · [English (UK)](README.en-GB.md) · [Español (España)](README.es-ES.md) · [Español (Latinoamérica)](README.es-419.md) · **Français** · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Ελληνικά](README.el.md) · [Suomi](README.fi.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Lietuvių](README.lt.md) · [Norsk](README.no.md) · [Română](README.ro.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md)
+
+</div>
+<div align="center">
+
+<img src="../../assets/logo.png" alt="Logo de NyxCord" width="180">
+
+# NyxCord
+
+**Discord à votre façon : capsules de verre, néon violet et animation partout — vraiment léger.**
+
+[![Version 0.8](https://img.shields.io/badge/version-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![0.9 en développement](https://img.shields.io/badge/0.9-en%20d%C3%A9veloppement-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Licence PolyForm Noncommercial](https://img.shields.io/badge/licence-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
+[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![RAM légère](https://img.shields.io/badge/RAM-dizaines%20de%20Mo-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+
+[![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
+[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
+
+</div>
+
+Client Discord natif écrit en Rust, léger, rapide et au design propre :
+capsules de verre, coins arrondis, néon personnalisable et animation
+partout — sans devenir un poids pour l'ordinateur. Au repos, NyxCord ne consomme presque pas de
+processeur et reste dans les dizaines de Mo de RAM.
+
+> Le code source sera publié dans ce dépôt très bientôt. Pour l'instant,
+> cette page documente ce que NyxCord a déjà.
+
+## Avertissement important
+
+NyxCord est un client **non officiel** et n'a aucun lien avec
+Discord Inc. Utiliser des clients non officiels peut enfreindre les Conditions d'utilisation de
+Discord et peut entraîner une restriction ou un bannissement du compte. À utiliser à vos
+risques et périls.
+
+Le projet est gratuit et sans but commercial (voir la [licence](../../LICENSE)).
+Les fonctionnalités payantes de Discord, comme Nitro, restent vendues par
+Discord : tout bouton d'achat mène au site officiel, rien n'est facturé
+dans NyxCord.
+
+## Ce que NyxCord propose
+
+### Design et personnalisation
+
+- Interface propre en **capsules de verre** avec blur, serveurs à
+  l'horizontale en haut et **onglets style navigateur** (icône, titre et X sur chaque
+  onglet, avec un bouton « + » pour en ouvrir un nouveau).
+- **Estilo iOS 28** : l'option verre de l'interface, séparée de la mise en page.
+- Thèmes blanc, gris, sombre, Onyx et Violet appliqués à tout le client,
+  thèmes colorés et **créateur de thème personnalisé** avec jusqu'à 10 couleurs en
+  pastilles, dégradé en direction diagonale, verticale ou horizontale et couleur
+  maximale pour de vrai (le noir, c'est vraiment `#000`).
+- **Image de fond** séparée pour les Paramètres et pour l'écran d'accueil
+  (accepte jusqu'à 8K, avec un avertissement de maximum recommandé de 4K).
+- Couleur des capsules automatique selon le thème ou manuelle, **néon sur les bords** avec
+  couleur, mode RGB et intensité de 0 à 200 %, transparence séparée pour Card et
+  Pop-Up et flou réglable sur les cartes et les capsules.
+- Marge des capsules ajustable en gardant tout aligné quelle que soit la valeur.
+- Environ 10 formes d'icône de serveur et **66 variantes d'icône de
+  l'application** (par défaut, couleurs, drapeaux de pays, emojis et plus).
+- **Polices personnalisées** : polices Windows et importation de fichier de
+  police, en plus d'une couleur de texte personnalisée.
+- Pop-ups en capsule de verre, barre de défilement suivant le thème, zone de
+  texte bien ronde et contraste net entre canal lu et non lu.
+- Connexion à l'aspect violet foncé propre sur la page de connexion officielle de
+  Discord (formulaire, QR, captcha et MFA intacts).
+- Enregistrer et charger l'apparence et la mise en page dans un fichier, pour emporter votre style
+  sur un autre PC.
+
+### Éditeur de mises en page (« Déplacer les mises en page »)
+
+- Sélectionnez n'importe quelle capsule ou carte et déplacez, redimensionnez et changez la couleur de
+  cette pièce en direct, avec un panneau d'édition au centre de l'écran.
+- Déplacer déplace le dessin **et** la zone cliquable ensemble ; la pièce reste ancrée dans la
+  bonne proportion et ne disparaît pas quand on change le zoom ou la marge.
+- Valable pour l'écran d'accueil, les Paramètres, le profil, le serveur et les pop-ups
+  principaux. Raccourci : `Ctrl+Shift+L`.
+
+### Mouvement et animation
+
+- Effet **wobbly** style compiz sur les fenêtres et les capsules, avec son propre interrupteur.
+- Animations fluides de changement d'écran, d'onglet et de compte, qui restent fluides
+  même avec des clics rapides.
+- Option pour retirer toutes les animations pour ceux qui préfèrent tout sec.
+
+### Fonctions du quotidien
+
+- **Favoris sans limite** (option « Briser la limite de favoris », local uniquement) :
+  épinglez des personnes, des canaux et des appels ; un DM épinglé peut monter et descendre dans la liste.
+- **Changement rapide de compte** dans sa propre capsule, y compris en faisant défiler
+  dessus, avec une carte de notification de DM et de mentions des autres comptes.
+- Messages envoyés **à droite**, style messagerie, avec photo, pseudo, étiquette de
+  serveur et heure alignés (interrupteur dans Apparence).
+- La flèche vers le bas dans le chat récupère le dernier message que vous avez envoyé.
+- Mettre un serveur en sourdine en un clic, Paramètres du serveur directement au
+  clic gauche et boîte de réception dans la mise en page NyxCord.
+- Son « bloop » au clic, avec importation de son personnalisé.
+- **Visionneuse de processus** repensée, avec Mode simple et Mode nerd.
+- Mode test d'applications dans Développeur (collez l'ID et confirmez).
+- Easter eggs cachés pour ceux qui cliquent trop sur le logo ou tapent le
+  bon mot.
+
+### Voix et messages
+
+- **Fake Voice natif** : Fake Mute et Fake Deafen ensemble et synchronisés dans les
+  pop-ups du microphone et du casque, avec tutoriel dans les Paramètres et raccourci
+  optionnel.
+- **Fake Message** : modifiez l'apparence d'un message uniquement sur votre écran, sans
+  rien envoyer à Discord.
+
+### Music Workspace
+
+- Bouton musique qui fait glisser Discord vers la gauche et amène l'espace de travail
+  musical depuis la droite, avec mini-lecteur persistant et état conservé.
+- YouTube allégé dans le client : connexion Google, Accueil, recherche, abonnements,
+  historique et bibliothèque, 720p par défaut, 1080p avec avertissement de consommation et
+  mode audio seul pour rester léger.
+
+### Langues
+
+- Les nouvelles fonctions naissent traduites dans **toutes les langues de l'application**
+  dans la même version, en suivant la langue configurée sur le compte. Le portugais
+  brésilien est la langue d'origine du projet.
+
+## Historique des versions
+
+- **0.2** — NyxCord naît : nom, logo et exécutable propres, onglets style
+  navigateur, serveurs à l'horizontale, thème Violet et badges locaux.
+- **0.3** — Verre dans les Paramètres et mise en page NyxCord en capsules.
+- **0.4** — Thèmes, image de fond, blur et néon réglables, zone de texte en
+  pilule, pop-ups en capsule et créateur de thème coloré.
+- **0.5** — Fonds séparés, marge par défaut de 14px, Amis en trois capsules,
+  couleur et dégradé des capsules, formes d'icône de serveur, néon RGB, changement
+  rapide de compte et favoris locaux sans limite.
+- **0.6** — Éditeur de mises en page, couleur complète dans le thème personnalisé, bouton
+  Coller, boîte de réception, en-têtes arrondis, contraste de canal lu et
+  visionneuse de processus.
+- **0.7** — Fake Voice natif, Fake Message, polices personnalisées, couleur
+  personnalisée des textes, 66 variantes d'icône de l'application, intensité du
+  néon de 0 à 200 % et transparences séparées de Card et Pop-Up.
+- **0.8** — Néon RGB sur tous les néons, pastille de notification devant le
+  néon, en-tête de serveur arrondi, Music Workspace avec YouTube, bloop
+  au clic, enregistrer/charger apparence et mise en page, messages à droite,
+  notifications d'autres comptes, icônes de drapeaux de 202 pays et
+  territoires, verre renommé « Estilo iOS 28 » et animation wobbly.
+
+## En développement : 0.9
+
+La plus grande mise à jour jusqu'ici est en cours de construction :
+
+- Mise en page NyxCord uniquement, avec **tous les écrans repensés** — même les plus petits —
+  et Paramètres réorganisés, avec des emplacements et des titres cohérents.
+- Animation sur absolument tout : boutons, hover, catégories, pop-ups,
+  couper/rétablir le son, profil — aucune transition sèche, en gardant la consommation
+  au repos proche de zéro.
+- Music Workspace repensé et uniquement avec YouTube.
+- Corrections du cache d'avatars, crossfade lors du changement de serveur et d'onglet,
+  barre de titre personnalisée toujours noire et éditeur de mises en page compatible
+  avec le nouveau design.
+
+## Licence
+
+Distribué sous la **PolyForm Noncommercial License 1.0.0** — utilisation, modification et
+partage autorisés à des fins non commerciales, en conservant les mentions de la
+[licence](../../LICENSE). Le vendre ou l'utiliser pour gagner de l'argent n'est pas autorisé.
+
+## Liens
+
+- **Hub do DoVale** — site personnel de Pedro : https://dovalexyz.github.io/DoValeHub/
+- **YouTube** — chaîne @dovalexyz : https://www.youtube.com/@dovalexyz
+- **GitHub** — profil du créateur : https://github.com/dovalexyz

@@ -1,0 +1,185 @@
+<div align="center">
+
+[English (US)](../../README.md) · [Português (Brasil)](../../README.pt-BR.md) · [English (UK)](README.en-GB.md) · [Español (España)](README.es-ES.md) · [Español (Latinoamérica)](README.es-419.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Ελληνικά](README.el.md) · [Suomi](README.fi.md) · [हिन्दी](README.hi.md) · **Hrvatski** · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Lietuvių](README.lt.md) · [Norsk](README.no.md) · [Română](README.ro.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md)
+
+</div>
+<div align="center">
+
+<img src="../../assets/logo.png" alt="Logo NyxCord" width="180">
+
+# NyxCord
+
+**Discord na tvoj način: staklene kapsule, ljubičasti neon i animacija posvuda — stvarno lagan.**
+
+[![Verzija 0.8](https://img.shields.io/badge/verzija-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![0.9 u razvoju](https://img.shields.io/badge/0.9-u%20razvoju-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Licenca PolyForm Noncommercial](https://img.shields.io/badge/licenca-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
+[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Lagan RAM](https://img.shields.io/badge/RAM-deseci%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+
+[![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
+[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
+
+</div>
+
+Nativni Discord klijent napisan u Rustu, lagan, brz i s vlastitim
+dizajnom: staklene kapsule, zaobljeni kutovi, prilagodljiv neon i
+animacija posvuda — bez da postane teret računalu. U mirovanju NyxCord
+troši gotovo nimalo procesora i ostaje u desecima MB RAM-a.
+
+> Izvorni kod uskoro će biti objavljen u ovom repozitoriju. Za sada ova
+> stranica dokumentira što NyxCord već ima.
+
+## Važno upozorenje
+
+NyxCord je **neslužbeni** klijent i nema nikakve veze s Discord Inc.
+Korištenje neslužbenih klijenata može kršiti Discordove Uvjete pružanja
+usluge i može rezultirati ograničenjem ili baniranjem računa. Koristi na
+vlastitu odgovornost.
+
+Projekt je besplatan i nekomercijalan (vidi [licencu](../../LICENSE)).
+Plaćene Discordove značajke, poput Nitra, i dalje prodaje Discord: svaki
+gumb za kupnju vodi na službenu stranicu, ništa se ne naplaćuje unutar
+NyxCorda.
+
+## Što NyxCord ima
+
+### Dizajn i personalizacija
+
+- Vlastito sučelje u **staklenim kapsulama** s blur, serveri vodoravno na
+  vrhu i **kartice u stilu preglednika** (ikona, naslov i X na svakoj
+  kartici, s gumbom „+“ za otvaranje nove).
+- **Estilo iOS 28**: staklena opcija sučelja, odvojena od layouta.
+- Bijela, siva, tamna, Onyx i Violet teme primijenjene u cijelom klijentu,
+  šarene teme i **kreator prilagođene teme** s do 10 boja u kuglicama,
+  gradijentom s dijagonalnim, okomitim ili vodoravnim smjerom i pravom
+  maksimalnom bojom (crna je stvarno `#000`).
+- **Pozadinska slika** odvojena za Postavke i početni zaslon (prima do 8K,
+  s upozorenjem o preporučenom maksimumu od 4K).
+- Boja kapsula automatska po temi ili ručna, **neon na rubovima** s bojom,
+  RGB načinom i snagom od 0 do 200%, odvojena prozirnost za Card i Pop-Up
+  te podesiv blur na karticama i kapsulama.
+- Podesiva margina kapsula, uz zadržavanje poravnanja pri svakoj
+  vrijednosti.
+- Oko 10 oblika ikone servera i **66 varijanti ikone aplikacije**
+  (zadana, boje, zastave država, emojiji i više).
+- **Prilagođeni fontovi**: Windows fontovi i uvoz datoteke fonta, plus
+  prilagođena boja tekstova.
+- Pop-upovi u staklenoj kapsuli, traka za pomicanje koja prati temu,
+  vrlo okruglo tekstualno polje i jasan kontrast između pročitanog i
+  nepročitanog kanala.
+- Prijava s vlastitim tamnoljubičastim izgledom preko službene Discordove
+  stranice za prijavu (obrazac, QR, captcha i MFA netaknuti).
+- Spremanje i učitavanje izgleda i layouta u datoteku, da poneseš svoj
+  izgled na drugi PC.
+
+### Uređivač layouta („Premjesti layoute”)
+
+- Odaberi bilo koju kapsulu ili karticu i premještaj, mijenjaj veličinu i
+  boju tog dijela uživo, s pločom za uređivanje u sredini zaslona.
+- Premještanje pomiče crtež **i** područje za klikanje zajedno; dio ostaje
+  usidren u pravom omjeru i ne nestaje pri promjeni zooma ili margine.
+- Vrijedi za početni zaslon, Postavke, profil, server i glavne pop-upove.
+  Prečac: `Ctrl+Shift+L`.
+
+### Pokret i animacija
+
+- Efekt **wobbly** u stilu compiz na prozorima i kapsulama, s vlastitim
+  prekidačem.
+- Glatke animacije promjene zaslona, kartice i računa, koje ostaju fluidne
+  čak i uz brze klikove.
+- Opcija uklanjanja svih animacija za one koji vole sve suho.
+
+### Svakodnevne funkcije
+
+- **Favoriti bez ograničenja** (opcija „Probij granicu favorita”, samo
+  lokalno): prikvači ljude, kanale i pozive; prikvačeni DM može ići gore i
+  dolje po popisu.
+- **Brza promjena računa** u vlastitoj kapsuli, uključujući pomicanje
+  scrolla preko nje, s karticom obavijesti o DM-u i spominjanjima s drugih
+  računa.
+- Poslane poruke **desno**, u stilu messengera, sa slikom, nickom, tagom
+  servera i vremenom poravnatima (prekidač u Izgledu).
+- Strelica prema dolje u chatu vraća zadnju poruku koju si poslao.
+- Utišavanje servera jednim klikom, Postavke servera izravno lijevim
+  klikom i inbox u NyxCord layoutu.
+- Zvuk „bloop” pri kliku, s uvozom prilagođenog zvuka.
+- Redizajnirani **preglednik procesa**, s Jednostavnim načinom i Nerd
+  načinom.
+- Način testiranja aplikacija u Razvojnom programeru (zalijepi ID i
+  potvrdi).
+- Skriveni easter eggovi za one koji previše kliknu na logo ili upišu
+  pravu riječ.
+
+### Glas i poruke
+
+- **Nativni Fake Voice**: Fake Mute i Fake Deafen zajedno i sinkronizirani
+  u pop-upovima mikrofona i slušalica, s vodičem u Postavkama i opcionalnim
+  prečacem.
+- **Fake Message**: uredi izgled poruke samo na svom zaslonu, bez slanja
+  ičega Discordu.
+
+### Music Workspace
+
+- Gumb za glazbu koji klizi Discord ulijevo i dovodi glazbeni workspace
+  zdesna, s trajnim mini-playerom i očuvanim stanjem.
+- Osiromašeni YouTube unutar klijenta: Google prijava, Home, pretraživanje,
+  pretplate, povijest i knjižnica, 720p kao zadano, 1080p s upozorenjem o
+  potrošnji i način samo zvuk da ostane lagano.
+
+### Jezici
+
+- Nove funkcije rađaju se prevedene na **sve jezike aplikacije** u istoj
+  verziji, prateći jezik postavljen na računu. Brazilski portugalski je
+  izvorni jezik projekta.
+
+## Povijest verzija
+
+- **0.2** — NyxCord se rađa: vlastito ime, logo i izvršna datoteka, kartice
+  u stilu preglednika, serveri vodoravno, Violet tema i lokalne značke.
+- **0.3** — Staklo u Postavkama i NyxCord layout u kapsulama.
+- **0.4** — Teme, pozadinska slika, podesiv blur i neon, tekstualno polje u
+  obliku pilule, pop-upovi u kapsuli i kreator šarene teme.
+- **0.5** — Odvojene pozadine, zadana margina 14px, Prijatelji u tri
+  kapsule, boja i gradijent kapsula, oblici ikona servera, RGB neon, brza
+  promjena računa i lokalni favoriti bez ograničenja.
+- **0.6** — Uređivač layouta, puna boja u prilagođenoj temi, gumb Zalijepi,
+  inbox, zaobljena zaglavlja, kontrast pročitanog kanala i preglednik
+  procesa.
+- **0.7** — Nativni Fake Voice, Fake Message, prilagođeni fontovi,
+  prilagođena boja tekstova, 66 varijanti ikone aplikacije, snaga neona od
+  0 do 200% i odvojene prozirnosti Card i Pop-Up.
+- **0.8** — RGB neon u svim neonima, kuglica obavijesti ispred neona,
+  zaobljeno zaglavlje servera, Music Workspace s YouTubeom, bloop pri
+  kliku, spremanje/učitavanje izgleda i layouta, poruke desno, obavijesti s
+  drugih računa, ikone zastava 202 države i teritorija, staklo preimenovano
+  u „Estilo iOS 28” i wobbly animacija.
+
+## U razvoju: 0.9
+
+Najveće ažuriranje dosad se gradi:
+
+- Samo NyxCord layout, sa **svim zaslonima redizajniranima** — čak i
+  najmanjima — i reorganiziranim Postavkama, s koherentnim mjestima i
+  naslovima.
+- Animacija apsolutno posvuda: gumbi, hover, kategorije, pop-upovi,
+  utišavanje/odutišavanje, profil — nijedan suhi prijelaz, uz održavanje
+  potrošnje u mirovanju blizu nule.
+- Music Workspace redizajniran i samo s YouTubeom.
+- Ispravci cachea avatara, crossfade pri promjeni servera i kartice,
+  prilagođena naslovna traka uvijek crna i uređivač layouta kompatibilan s
+  novim dizajnom.
+
+## Licenca
+
+Distribuirano pod **PolyForm Noncommercial License 1.0.0** — korištenje,
+mijenjanje i dijeljenje dopušteno u nekomercijalne svrhe, uz zadržavanje
+obavijesti iz [licence](../../LICENSE). Prodaja ili korištenje za
+zarađivanje novca nije dopušteno.
+
+## Poveznice
+
+- **Hub do DoVale** — osobna stranica Pedra: https://dovalexyz.github.io/DoValeHub/
+- **YouTube** — kanal @dovalexyz: https://www.youtube.com/@dovalexyz
+- **GitHub** — profil kreatora: https://github.com/dovalexyz

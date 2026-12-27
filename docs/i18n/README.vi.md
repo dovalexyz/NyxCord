@@ -1,0 +1,157 @@
+<div align="center">
+
+[English (US)](../../README.md) · [Português (Brasil)](../../README.pt-BR.md) · [English (UK)](README.en-GB.md) · [Español (España)](README.es-ES.md) · [Español (Latinoamérica)](README.es-419.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Ελληνικά](README.el.md) · [Suomi](README.fi.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Lietuvių](README.lt.md) · [Norsk](README.no.md) · [Română](README.ro.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th.md) · **Tiếng Việt**
+
+</div>
+<div align="center">
+
+<img src="../../assets/logo.png" alt="Logo NyxCord" width="180">
+
+# NyxCord
+
+**Discord theo cách của bạn: viên nang thủy tinh, neon tím và hoạt ảnh ở mọi nơi — nhẹ thật sự.**
+
+[![phiên bản 0.8](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![0.9 đang phát triển](https://img.shields.io/badge/0.9-%C4%91ang%20ph%C3%A1t%20tri%E1%BB%83n-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![giấy phép PolyForm Noncommercial](https://img.shields.io/badge/gi%E1%BA%A5y%20ph%C3%A9p-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
+[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![RAM vài chục MB](https://img.shields.io/badge/RAM-v%C3%A0i%20ch%E1%BB%A5c%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+
+[![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
+[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
+
+</div>
+
+Ứng dụng Discord gốc viết bằng Rust, nhẹ, nhanh và có thiết kế riêng:
+viên nang thủy tinh, góc bo tròn, neon tùy chỉnh được và hoạt ảnh ở mọi nơi — mà không trở thành gánh nặng cho máy tính. Khi rảnh, NyxCord hầu như không dùng bộ xử lý và chỉ chiếm vài chục MB RAM.
+
+> Mã nguồn sẽ sớm được công bố trong kho lưu trữ này. Hiện tại,
+> trang này giới thiệu những gì NyxCord đã có.
+
+## Thông báo quan trọng
+
+NyxCord là ứng dụng **không chính thức** và không có liên hệ nào với
+Discord Inc. Việc dùng ứng dụng không chính thức có thể vi phạm Điều khoản dịch vụ của
+Discord và có thể dẫn đến hạn chế hoặc khóa tài khoản. Hãy tự chịu rủi ro.
+
+Dự án miễn phí và không vì mục đích thương mại (xem [giấy phép](../../LICENSE)).
+Các tính năng trả phí của Discord, như Nitro, vẫn do Discord bán: mọi nút mua đều dẫn tới trang web chính thức, không có gì bị tính phí trong NyxCord.
+
+## NyxCord có gì
+
+### Thiết kế và cá nhân hóa
+
+- Giao diện riêng dạng **viên nang thủy tinh** với blur, máy chủ nằm ngang ở trên cùng và
+  **tab kiểu trình duyệt** (biểu tượng, tiêu đề và X trên mỗi tab, với nút "+" để mở tab mới).
+- **Estilo iOS 28**: tùy chọn thủy tinh của giao diện, tách khỏi bố cục.
+- Chủ đề trắng, xám, tối, Onyx và Violet áp dụng cho toàn bộ ứng dụng,
+  chủ đề màu và **trình tạo chủ đề tùy chỉnh** với tối đa 10 màu dạng chấm,
+  chuyển sắc theo hướng chéo, dọc hoặc ngang và màu tối đa thật sự (đen là `#000` thật).
+- **Hình nền** riêng cho Cài đặt và màn hình chính
+  (hỗ trợ tới 8K, với cảnh báo mức tối đa khuyến nghị là 4K).
+- Màu viên nang tự động theo chủ đề hoặc thủ công, **neon ở viền** với màu,
+  chế độ RGB và cường độ từ 0 đến 200%, độ trong suốt riêng cho Card và Pop-Up
+  và độ mờ điều chỉnh được trên thẻ và viên nang.
+- Lề viên nang điều chỉnh được mà vẫn giữ mọi thứ thẳng hàng ở bất kỳ giá trị nào.
+- Khoảng 10 hình dạng biểu tượng máy chủ và **66 biến thể biểu tượng ứng dụng**
+  (mặc định, màu sắc, cờ các nước, biểu tượng cảm xúc và hơn nữa).
+- **Phông chữ tùy chỉnh**: phông Windows và nhập tệp phông chữ, cùng màu văn bản tùy chỉnh.
+- Cửa sổ bật lên dạng viên nang thủy tinh, thanh cuộn theo chủ đề, hộp văn bản rất tròn
+  và độ tương phản rõ giữa kênh đã đọc và chưa đọc.
+- Đăng nhập với diện mạo tím đậm riêng trên trang đăng nhập chính thức của Discord
+  (biểu mẫu, QR, captcha và MFA nguyên vẹn).
+- Lưu và tải diện mạo cùng bố cục vào tệp, để mang phong cách của bạn sang PC khác.
+
+### Trình chỉnh sửa bố cục ("Di chuyển bố cục")
+
+- Chọn bất kỳ viên nang hoặc thẻ nào và di chuyển, đổi kích thước và đổi màu của phần đó
+  trực tiếp, với bảng chỉnh sửa ở giữa màn hình.
+- Di chuyển sẽ di chuyển hình vẽ **và** vùng nhấp được cùng nhau; phần đó neo theo đúng tỉ lệ
+  và không biến mất khi đổi thu phóng hoặc lề.
+- Áp dụng cho màn hình chính, Cài đặt, hồ sơ, máy chủ và các cửa sổ bật lên chính. Phím tắt: `Ctrl+Shift+L`.
+
+### Chuyển động và hoạt ảnh
+
+- Hiệu ứng **wobbly** kiểu compiz trên cửa sổ và viên nang, với công tắc riêng.
+- Hoạt ảnh chuyển màn hình, tab và tài khoản mượt mà, vẫn trôi chảy ngay cả khi nhấp nhanh.
+- Tùy chọn loại bỏ mọi hoạt ảnh cho người thích mọi thứ khô gọn.
+
+### Tính năng hằng ngày
+
+- **Yêu thích không giới hạn** (tùy chọn "Phá giới hạn yêu thích", chỉ cục bộ):
+  ghim người, kênh và cuộc gọi; DM đã ghim có thể lên xuống trong danh sách.
+- **Chuyển tài khoản nhanh** trong viên nang riêng, kể cả cuộn chuột trên nó,
+  với thẻ thông báo DM và nhắc đến từ các tài khoản khác.
+- Tin nhắn đã gửi ở **bên phải**, kiểu ứng dụng nhắn tin, với ảnh, biệt danh, thẻ máy chủ
+  và thời gian thẳng hàng (công tắc trong Diện mạo).
+- Mũi tên xuống trong trò chuyện khôi phục tin nhắn cuối cùng bạn đã gửi.
+- Tắt tiếng máy chủ bằng một cú nhấp, Cài đặt máy chủ trực tiếp bằng nhấp trái
+  và hộp thư đến trong bố cục NyxCord.
+- Âm thanh "bloop" khi nhấp, với nhập âm thanh tùy chỉnh.
+- **Trình xem tiến trình** được thiết kế lại, với Chế độ đơn giản và Chế độ nerd.
+- Chế độ thử nghiệm ứng dụng trong Nhà phát triển (dán ID và xác nhận).
+- Trứng phục sinh ẩn cho người nhấp vào logo quá nhiều hoặc gõ đúng từ.
+
+### Giọng nói và tin nhắn
+
+- **Fake Voice gốc**: Fake Mute và Fake Deafen cùng nhau và đồng bộ trong
+  cửa sổ bật lên của micrô và tai nghe, với hướng dẫn trong Cài đặt và phím tắt tùy chọn.
+- **Fake Message**: chỉnh sửa diện mạo của một tin nhắn chỉ trên màn hình của bạn,
+  không gửi gì tới Discord.
+
+### Music Workspace
+
+- Nút nhạc trượt Discord sang trái và mang không gian làm việc âm nhạc từ bên phải vào,
+  với trình phát mini bền bỉ và trạng thái được giữ nguyên.
+- YouTube gọn nhẹ trong ứng dụng: đăng nhập Google, Trang chủ, tìm kiếm, đăng ký,
+  lịch sử và thư viện, 720p mặc định, 1080p với cảnh báo mức tiêu thụ và
+  chế độ chỉ âm thanh để giữ nhẹ.
+
+### Ngôn ngữ
+
+- Tính năng mới ra đời đã dịch sang **mọi ngôn ngữ của ứng dụng** trong cùng phiên bản,
+  theo ngôn ngữ cấu hình trong tài khoản. Tiếng Bồ Đào Nha Brazil là ngôn ngữ gốc của dự án.
+
+## Lịch sử phiên bản
+
+- **0.2** — NyxCord ra đời: tên, logo và tệp thực thi riêng, tab kiểu trình duyệt,
+  máy chủ nằm ngang, chủ đề Violet và huy hiệu cục bộ.
+- **0.3** — Thủy tinh trong Cài đặt và bố cục NyxCord dạng viên nang.
+- **0.4** — Chủ đề, hình nền, blur và neon điều chỉnh được, hộp văn bản dạng viên thuốc,
+  cửa sổ bật lên dạng viên nang và trình tạo chủ đề màu.
+- **0.5** — Hình nền riêng, lề mặc định 14px, Bạn bè trong ba viên nang,
+  màu và chuyển sắc của viên nang, hình dạng biểu tượng máy chủ, neon RGB, chuyển tài khoản nhanh
+  và yêu thích cục bộ không giới hạn.
+- **0.6** — Trình chỉnh sửa bố cục, màu đầy đủ trong chủ đề tùy chỉnh, nút Dán, hộp thư đến,
+  tiêu đề bo tròn, tương phản kênh đã đọc và trình xem tiến trình.
+- **0.7** — Fake Voice gốc, Fake Message, phông chữ tùy chỉnh, màu văn bản tùy chỉnh,
+  66 biến thể biểu tượng ứng dụng, cường độ neon từ 0 đến 200% và độ trong suốt riêng của Card và Pop-Up.
+- **0.8** — Neon RGB trên mọi neon, chấm thông báo phía trước neon, tiêu đề máy chủ bo tròn,
+  Music Workspace với YouTube, bloop khi nhấp, lưu/tải diện mạo và bố cục, tin nhắn bên phải,
+  thông báo tài khoản khác, biểu tượng cờ của 202 quốc gia và vùng lãnh thổ,
+  thủy tinh đổi tên thành "Estilo iOS 28" và hoạt ảnh wobbly.
+
+## Đang phát triển: 0.9
+
+Bản cập nhật lớn nhất từ trước đến nay đang được xây dựng:
+
+- Chỉ bố cục NyxCord, với **mọi màn hình được thiết kế lại** — kể cả màn hình nhỏ nhất —
+  và Cài đặt được sắp xếp lại, với vị trí và tiêu đề nhất quán.
+- Hoạt ảnh ở tuyệt đối mọi thứ: nút, hover, danh mục, cửa sổ bật lên,
+  tắt/bật tiếng, hồ sơ — không chuyển đổi khô nào, trong khi mức dùng khi rảnh giữ gần bằng không.
+- Music Workspace được thiết kế lại và chỉ với YouTube.
+- Sửa bộ nhớ đệm ảnh đại diện, chuyển mờ khi đổi máy chủ và tab,
+  thanh tiêu đề tùy chỉnh luôn đen và trình chỉnh sửa bố cục tương thích với thiết kế mới.
+
+## Giấy phép
+
+Phân phối theo **PolyForm Noncommercial License 1.0.0** — sử dụng, thay đổi và
+chia sẻ được phép cho mục đích phi thương mại, giữ nguyên thông báo của
+[giấy phép](../../LICENSE). Bán hoặc dùng để kiếm tiền là không được phép.
+
+## Liên kết
+
+- **Hub do DoVale** — trang web cá nhân của Pedro: https://dovalexyz.github.io/DoValeHub/
+- **YouTube** — kênh @dovalexyz: https://www.youtube.com/@dovalexyz
+- **GitHub** — hồ sơ người tạo: https://github.com/dovalexyz

@@ -1,0 +1,179 @@
+<div align="center">
+
+[English (US)](../../README.md) · [Português (Brasil)](../../README.pt-BR.md) · [English (UK)](README.en-GB.md) · [Español (España)](README.es-ES.md) · [Español (Latinoamérica)](README.es-419.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Български](README.bg.md) · **Čeština** · [Dansk](README.da.md) · [Ελληνικά](README.el.md) · [Suomi](README.fi.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Lietuvių](README.lt.md) · [Norsk](README.no.md) · [Română](README.ro.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md)
+
+</div>
+<div align="center">
+
+<img src="../../assets/logo.png" alt="Logo NyxCord" width="180">
+
+# NyxCord
+
+**Discord podle vás: skleněné kapsle, fialový neon a animace všude — opravdu lehký.**
+
+[![Verze 0.8](https://img.shields.io/badge/verze-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![0.9 ve vývoji](https://img.shields.io/badge/0.9-ve%20v%C3%BDvoji-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Licence PolyForm Noncommercial](https://img.shields.io/badge/licence-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
+[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Lehký na RAM](https://img.shields.io/badge/RAM-des%C3%ADtky%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+
+[![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
+[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
+
+</div>
+
+Nativní klient Discordu napsaný v Rustu, lehký, rychlý a s vlastním
+designem: skleněné kapsle, zaoblené rohy, přizpůsobitelný neon a animace
+všude — aniž by se stal zátěží pro počítač. V klidu NyxCord spotřebuje
+téměř žádný procesor a drží se v desítkách MB RAM.
+
+> Zdrojový kód bude brzy zveřejněn v tomto repozitáři. Prozatím tato
+> stránka dokumentuje, co už NyxCord umí.
+
+## Důležité upozornění
+
+NyxCord je **neoficiální** klient a nemá žádnou vazbu na Discord Inc.
+Používání neoficiálních klientů může porušovat Podmínky služby Discordu a
+může vést k omezení nebo zablokování účtu. Používejte na vlastní
+nebezpečí.
+
+Projekt je zdarma a nekomerční (viz [licenci](../../LICENSE)). Placený
+obsah Discordu, jako je Nitro, nadále prodává Discord: každé tlačítko pro
+nákup vede na oficiální web, uvnitř NyxCord se nic neúčtuje.
+
+## Co NyxCord umí
+
+### Design a přizpůsobení
+
+- Vlastní rozhraní ve **skleněných kapslích** s blur, servery vodorovně
+  nahoře a **karty ve stylu prohlížeče** (ikona, nadpis a X na každé kartě,
+  s tlačítkem „+“ pro otevření nové).
+- **Estilo iOS 28**: skleněná možnost rozhraní, oddělená od rozložení.
+- Motivy bílý, šedý, tmavý, Onyx a Violet použité v celém klientovi,
+  barevné motivy a **tvůrce vlastního motivu** až s 10 barvami v kuličkách,
+  gradientem s diagonálním, svislým nebo vodorovným směrem a skutečnou
+  maximální barvou (černá je opravdu `#000`).
+- **Obrázek na pozadí** zvlášť pro Nastavení a domovskou obrazovku
+  (zvládne až 8K, s upozorněním na doporučené maximum 4K).
+- Barva kapslí automaticky podle motivu nebo ručně, **neon na okrajích** s
+  barvou, režimem RGB a silou od 0 do 200 %, oddělená průhlednost pro Card
+  a Pop-Up a nastavitelný blur na kartách a kapslích.
+- Nastavitelný okraj kapslí, se zachovaným zarovnáním při jakékoli hodnotě.
+- Asi 10 tvarů ikony serveru a **66 variant ikony aplikace** (výchozí,
+  barvy, vlajky zemí, emoji a další).
+- **Vlastní písma**: písma Windows a import souboru písma, navíc vlastní
+  barva textů.
+- Pop-upy ve skleněné kapsli, posuvník podle motivu, hodně kulaté textové
+  pole a jasný kontrast mezi přečteným a nepřečteným kanálem.
+- Přihlášení s vlastním tmavě fialovým vzhledem nad oficiální
+  přihlašovací stránkou Discordu (formulář, QR, captcha a MFA nedotčené).
+- Uložení a načtení vzhledu a rozložení do souboru, abyste si svůj vzhled
+  vzali na jiný PC.
+
+### Editor rozložení („Přesunout rozložení“)
+
+- Vyberte jakoukoli kapsli nebo kartu a posouvejte, měňte velikost a barvu
+  toho dílu naživo, s editačním panelem uprostřed obrazovky.
+- Přesun pohybuje kresbou **i** klikací oblastí společně; díl zůstává
+  ukotvený ve správném poměru a nezmizí při změně zoomu nebo okraje.
+- Platí pro domovskou obrazovku, Nastavení, profil, server a hlavní
+  pop-upy. Zkratka: `Ctrl+Shift+L`.
+
+### Pohyb a animace
+
+- Efekt **wobbly** ve stylu compiz na oknech a kapslích, s vlastním
+  přepínačem.
+- Plynulé animace přepnutí obrazovky, karty a účtu, které zůstanou plynulé
+  i při rychlém klikání.
+- Možnost odstranit všechny animace pro ty, kdo mají raději vše nasucho.
+
+### Každodenní funkce
+
+- **Oblíbené bez limitu** (možnost „Prolomit limit oblíbených“, jen
+  lokálně): připněte lidi, kanály a hovory; připnutá DM může stoupat a
+  klesat v seznamu.
+- **Rychlé přepnutí účtu** ve vlastní kapsli, včetně rolování scrollu nad
+  ní, s kartou oznámení DM a zmínek z ostatních účtů.
+- Odeslané zprávy **vpravo**, ve stylu messengeru, s fotkou, nickem, tagem
+  serveru a časem zarovnanými (přepínač ve Vzhledu).
+- Šipka dolů v chatu obnoví poslední zprávu, kterou jste odeslali.
+- Ztlumení serveru jedním kliknutím, Nastavení serveru přímo levým
+  kliknutím a doručená pošta v rozložení NyxCord.
+- Zvuk „bloop“ při kliknutí, s importem vlastního zvuku.
+- Přepracovaný **prohlížeč procesů**, s Jednoduchým režimem a Nerd režimem.
+- Režim testování aplikací ve Vývojáři (vložte ID a potvrďte).
+- Skryté easter eggy pro ty, kdo kliknou příliš mnohokrát na logo nebo
+  napíšou správné slovo.
+
+### Hlas a zprávy
+
+- **Nativní Fake Voice**: Fake Mute a Fake Deafen společně a
+  synchronizované v pop-upech mikrofonu a sluchátek, s návodem v
+  Nastavení a volitelnou zkratkou.
+- **Fake Message**: upravte vzhled zprávy jen na své obrazovce, aniž byste
+  cokoli odeslali Discordu.
+
+### Music Workspace
+
+- Tlačítko hudby, které posune Discord doleva a přitáhne hudební workspace
+  zprava, s trvalým mini-playerem a zachovaným stavem.
+- Odlehčený YouTube uvnitř klienta: přihlášení Google, Home, hledání,
+  odběry, historie a knihovna, 720p jako výchozí, 1080p s upozorněním na
+  spotřebu a režim jen zvuk, aby to bylo lehké.
+
+### Jazyky
+
+- Nové funkce se rodí přeložené do **všech jazyků aplikace** ve stejné
+  verzi, podle jazyka nastaveného na účtu. Brazilská portugalština je
+  zdrojovým jazykem projektu.
+
+## Historie verzí
+
+- **0.2** — NyxCord se rodí: vlastní název, logo a spustitelný soubor,
+  karty ve stylu prohlížeče, servery vodorovně, motiv Violet a lokální
+  odznaky.
+- **0.3** — Sklo v Nastavení a rozložení NyxCord v kapslích.
+- **0.4** — Motivy, obrázek na pozadí, nastavitelný blur a neon, textové
+  pole ve tvaru pilulky, pop-upy v kapslích a tvůrce barevného motivu.
+- **0.5** — Oddělená pozadí, výchozí okraj 14px, Přátelé ve třech
+  kapslích, barva a gradient kapslí, tvary ikon serverů, neon RGB, rychlé
+  přepnutí účtu a lokální oblíbené bez limitu.
+- **0.6** — Editor rozložení, plná barva ve vlastním motivu, tlačítko
+  Vložit, doručená pošta, zaoblené hlavičky, kontrast přečteného kanálu a
+  prohlížeč procesů.
+- **0.7** — Nativní Fake Voice, Fake Message, vlastní písma, vlastní barva
+  textů, 66 variant ikony aplikace, síla neonu od 0 do 200 % a oddělené
+  průhlednosti Card a Pop-Up.
+- **0.8** — Neon RGB ve všech neonech, tečka oznámení před neonem,
+  zaoblená hlavička serveru, Music Workspace s YouTube, bloop při
+  kliknutí, uložení/načtení vzhledu a rozložení, zprávy vpravo, oznámení z
+  ostatních účtů, ikony vlajek 202 zemí a území, sklo přejmenované na
+  „Estilo iOS 28“ a animace wobbly.
+
+## Ve vývoji: 0.9
+
+Největší aktualizace dosud se právě staví:
+
+- Jen rozložení NyxCord, se **všemi obrazovkami přepracovanými** — i těmi
+  nejmenšími — a přeuspořádaným Nastavením, se soudržnými místy a nadpisy.
+- Animace naprosto všude: tlačítka, hover, kategorie, pop-upy,
+  ztlumení/odtlumení, profil — žádný suchý přechod, při zachování
+  spotřeby v klidu blízko nuly.
+- Music Workspace přepracovaný a jen s YouTube.
+- Opravy cache avatarů, crossfade při přepnutí serveru a karty, vlastní
+  titulkový pruh vždy černý a editor rozložení kompatibilní s novým
+  designem.
+
+## Licence
+
+Distribuováno pod **PolyForm Noncommercial License 1.0.0** — použití,
+úpravy a sdílení povolené pro nekomerční účely, se zachováním upozornění z
+[licence](../../LICENSE). Prodej nebo použití pro vydělávání peněz není
+povoleno.
+
+## Odkazy
+
+- **Hub do DoVale** — osobní web Pedra: https://dovalexyz.github.io/DoValeHub/
+- **YouTube** — kanál @dovalexyz: https://www.youtube.com/@dovalexyz
+- **GitHub** — profil tvůrce: https://github.com/dovalexyz
