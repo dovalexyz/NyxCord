@@ -8,170 +8,99 @@
 
 <img src="assets/logo.png" alt="Logo do NyxCord" width="180">
 
-# NyxCord
+# 🌙 NyxCord
 
-**O Discord do seu jeito: cápsulas de vidro, neon roxo e animação em tudo — leve de verdade.**
+**Um Discord com a sua cara.**
 
-[![Versão 0.8](https://img.shields.io/badge/vers%C3%A3o-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 em desenvolvimento](https://img.shields.io/badge/0.9-em%20desenvolvimento-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![Licença PolyForm Noncommercial](https://img.shields.io/badge/licen%C3%A7a-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](LICENSE)
-[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
-[![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
-[![RAM leve](https://img.shields.io/badge/RAM-dezenas%20de%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+Cliente Discord nativo, leve e personalizável para Windows — interface própria em vidro e neon roxo, animação em tudo e dezenas de MB de RAM.
 
-[![Site oficial](https://img.shields.io/badge/Site%20oficial-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/NyxCord-Website/)
-[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
+[![Versão](https://img.shields.io/badge/vers%C3%A3o-0.9.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest)
+[![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Gratuito](https://img.shields.io/badge/gratuito-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest)
+
+[![⬇️ Baixar o NyxCord](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Baixar%20o%20NyxCord-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/download/v0.9.1/NyxCord-Setup.exe)
+[![🌐 Site oficial](https://img.shields.io/badge/%F0%9F%8C%90%20Site%20oficial-8B3DFF?style=for-the-badge)](https://dovalexyz.github.io/NyxCord-Website/)
+[![💬 Servidor no Discord](https://img.shields.io/badge/%F0%9F%92%AC%20Servidor%20no%20Discord-3D00A8?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/cRHD6FtTdC)
 
 </div>
 
-Cliente Discord nativo escrito em Rust, leve, rápido e com design próprio:
-cápsulas de vidro, cantos arredondados, neon personalizável e animação em
-tudo — sem virar um peso no computador. Parado, o NyxCord consome quase nada
-de processador e fica na casa das dezenas de MB de RAM.
+---
 
-> O código-fonte será publicado neste repositório em breve. Por enquanto,
-> esta página documenta o que o NyxCord já tem.
+## ⬇️ Download
 
-## Aviso importante
+**[Baixar o instalador NyxCord-Setup.exe](https://github.com/dovalexyz/NyxCord/releases/download/v0.9.1/NyxCord-Setup.exe)**
 
-O NyxCord é um cliente **não oficial** e não tem nenhuma ligação com o
-Discord Inc. Usar clientes não oficiais pode violar os Termos de Serviço do
-Discord e pode resultar em restrição ou banimento da conta. Use por sua
-conta e risco.
+1. Baixe o instalador.
+2. Execute e siga os passos — leva menos de um minuto.
+3. Abra o NyxCord e entre com a sua conta do Discord.
 
-O projeto é gratuito e sem fins comerciais (veja a [licença](LICENSE)).
-Recursos pagos do Discord, como o Nitro, continuam sendo vendidos pelo
-Discord: qualquer botão de compra leva ao site oficial, nada é cobrado
-dentro do NyxCord.
+Não precisa extrair nada nem instalar outras coisas. O instalador está disponível em **32 idiomas** e o NyxCord se atualiza pelo próprio aplicativo.
 
-## O que o NyxCord tem
+> ⚠️ O NyxCord é um cliente **não oficial**, sem ligação com o Discord Inc. Clientes não oficiais podem violar os Termos de Serviço do Discord e resultar em restrição ou banimento da conta. Use por sua conta e risco.
 
-### Design e personalização
+---
 
-- Interface própria em **cápsulas de vidro** com blur, servidores na
-  horizontal no topo e **guias estilo navegador** (ícone, título e X em cada
-  guia, com botão "+" para abrir uma nova).
-- **Estilo iOS 28**: a opção de vidro da interface, separada do layout.
-- Temas branco, cinza, escuro, Onyx e Violet aplicados no cliente inteiro,
-  temas coloridos e **criador de tema personalizado** com até 10 cores em
-  bolinhas, gradiente com direção diagonal, vertical ou horizontal e cor
-  máxima de verdade (preto é `#000` mesmo).
-- **Imagem de fundo** separada para as Configurações e para a tela inicial
-  (aceita até 8K, com aviso de máximo recomendado de 4K).
-- Cor das cápsulas automática pelo tema ou manual, **neon nas bordas** com
-  cor, modo RGB e força de 0 a 200%, transparência separada para Card e
-  Pop-Up e desfoque regulável nos cards e nas cápsulas.
-- Margem das cápsulas ajustável mantendo tudo alinhado em qualquer valor.
-- Cerca de 10 formas de ícone de servidor e **66 variantes de ícone do
-  aplicativo** (padrão, cores, bandeiras de países, emojis e mais).
-- **Fontes personalizadas**: fontes do Windows e importação de arquivo de
-  fonte, além de cor personalizada dos textos.
-- Pop-ups em cápsula de vidro, barra de rolagem seguindo o tema, caixa de
-  texto bem redonda e contraste claro entre canal lido e não lido.
-- Login com visual próprio roxo escuro sobre a página oficial de login do
-  Discord (formulário, QR, captcha e MFA intactos).
-- Salvar e carregar aparência e layout em arquivo, para levar seu visual
-  para outro PC.
+## ✨ Destaques
 
-### Editor de layouts ("Mover layouts")
+| | |
+|---|---|
+| 🎨 **Interface própria** | Vidro, neon roxo, cantos arredondados e animação em tudo — não parece o Discord original |
+| 🪶 **Leve de verdade** | Nativo em Rust, dezenas de MB de RAM, quase nada de processador parado |
+| 🎵 **Music Workspace** | YouTube dentro do cliente, com mini-player e modo só áudio |
+| 🌍 **32 idiomas** | Funções novas já nascem traduzidas para todos os idiomas do aplicativo |
+| 🆓 **Gratuito** | Sem cobrança dentro do aplicativo; Nitro continua no site oficial do Discord |
 
-- Selecione qualquer cápsula ou card e mova, redimensione e troque a cor
-  daquela peça ao vivo, com painel de edição no centro da tela.
-- Mover move o desenho **e** a área clicável juntas; a peça fica ancorada na
-  proporção certa e não some ao mudar zoom ou margem.
-- Vale para tela inicial, Configurações, perfil, servidor e pop-ups
-  principais. Atalho: `Ctrl+Shift+L`.
+---
 
-### Movimento e animação
+## 🎨 Design e personalização
 
-- Efeito **wobbly** estilo compiz nas janelas e cápsulas, com toggle próprio.
-- Animações suaves de troca de tela, guia e conta, que continuam fluidas
-  mesmo com cliques rápidos.
-- Opção de remover todas as animações para quem prefere tudo seco.
+- **Cápsulas de vidro** com blur, servidores na horizontal no topo e **guias estilo navegador**.
+- Temas claro, cinza, escuro, Onyx e Violet, temas coloridos e **criador de tema personalizado** com gradiente e cor máxima de verdade.
+- **Imagem de fundo** separada para as Configurações e para a tela inicial.
+- **Neon nas bordas** com cor própria, modo RGB e força de 0 a 200%.
+- Transparência e desfoque reguláveis, separados para cards, pop-ups e cápsulas.
+- Formas de ícone de servidor e **66 variantes de ícone do aplicativo**, incluindo bandeiras de 202 países.
+- **Fontes personalizadas** e cor de texto do seu jeito.
+- Salvar e carregar **aparência e layout** em arquivo, para levar seu visual para outro PC.
+- **Editor de layouts** (`Ctrl+Shift+L`): mova, redimensione e recolora qualquer peça da interface ao vivo.
 
-### Funções do dia a dia
+## ⚡ Funções do dia a dia
 
-- **Favoritos sem limite** (opção "Quebrar limite de favoritos", só local):
-  fixe pessoas, canais e calls; DM fixada pode subir e descer na lista.
-- **Troca rápida de conta** em cápsula própria, inclusive rolando o scroll
-  sobre ela, com card de notificação de DM e menção das outras contas.
-- Mensagens enviadas **à direita**, estilo mensageiro, com foto, nick, tag de
-  servidor e horário alinhados (toggle em Aparência).
-- Seta para baixo no chat recupera a última mensagem que você enviou.
-- Silenciar servidor com um clique, Configurações do servidor direto no
-  clique esquerdo e caixa de entrada no layout NyxCord.
-- Som de "bloop" ao clicar, com importar som personalizado.
-- **Visualizador de processos** redesenhado, com Modo simples e Modo nerd.
-- Modo teste de aplicativos em Desenvolvedor (cole o ID e confirme).
-- Easter eggs escondidos para quem clicar demais na logo ou digitar a
-  palavra certa.
+- **Troca rápida de conta**, com notificações de DM e menção das outras contas.
+- **Favoritos** para pessoas, canais e calls.
+- Mensagens enviadas **à direita**, estilo mensageiro.
+- **Rich Presence personalizado** (`Ctrl+Shift+R`): monte sua atividade com imagem, textos, botões e tempo.
+- **Fake Voice** nativo e **Fake Message** só na sua tela.
+- Som de clique personalizável, visualizador de processos e easter eggs escondidos.
 
-### Voz e mensagens
+## 🎵 Music Workspace
 
-- **Fake Voice nativo**: Fake Mute e Fake Deafen juntos e sincronizados nos
-  pop-ups do microfone e do fone, com tutorial nas Configurações e atalho
-  opcional.
-- **Fake Message**: edite a aparência de uma mensagem só na sua tela, sem
-  enviar nada ao Discord.
+YouTube enxuto dentro do cliente: login com sua conta Google, Sugestões, Inscrições, Histórico e suas Playlists — privadas, não listadas e públicas. Qualidade 720p por padrão, 1080p opcional e modo só áudio para ficar leve, com comentários e mini-player persistente enquanto você conversa.
 
-### Music Workspace
+## 🌍 Idiomas
 
-- Botão de música que desliza o Discord para a esquerda e traz o workspace
-  de música da direita, com mini-player persistente e estado preservado.
-- YouTube enxuto dentro do cliente: login Google, Home, busca, inscrições,
-  histórico e biblioteca, 720p como padrão, 1080p com aviso de consumo e
-  modo só áudio para ficar leve.
+O NyxCord fala **32 idiomas**, incluindo português brasileiro, inglês, espanhol, francês, alemão, japonês e coreano — e toda função nova já chega traduzida para todos eles na mesma versão.
 
-### Idiomas
+---
 
-- Funções novas nascem traduzidas para **todas as linguagens do aplicativo**
-  na mesma versão, seguindo o idioma configurado na conta. O português
-  brasileiro é a língua de origem do projeto.
+## 🚀 Histórico de versões
 
-## Histórico de versões
+- **0.9.1** — Nova interface completa, Music Workspace redesenhado, painel de Rich Presence, atualização pelo próprio aplicativo e instalador em 32 idiomas.
+- **0.8** — Neon RGB em tudo, Music Workspace, salvar/carregar aparência e layout, mensagens à direita e bandeiras de 202 países.
+- **0.7** — Fake Voice, Fake Message, fontes personalizadas e 66 ícones do aplicativo.
+- **0.6** — Editor de layouts e criador de tema completo.
+- **0.5** — Fundos separados, neon RGB, troca rápida de conta e favoritos.
+- **0.4** — Temas, imagem de fundo, blur e neon reguláveis.
+- **0.3** — Vidro nas Configurações.
+- **0.2** — O NyxCord nasce: nome, logo, guias estilo navegador e tema Violet.
 
-- **0.2** — NyxCord nasce: nome, logo e executável próprios, guias estilo
-  navegador, servidores na horizontal, tema Violet e insígnias locais.
-- **0.3** — Vidro nas Configurações e layout NyxCord em cápsulas.
-- **0.4** — Temas, imagem de fundo, blur e neon reguláveis, caixa de texto em
-  pílula, pop-ups em cápsula e criador de tema colorido.
-- **0.5** — Fundos separados, margem padrão de 14px, Amigos em três cápsulas,
-  cor e gradiente das cápsulas, formas de ícone de servidor, neon RGB, troca
-  rápida de conta e favoritos locais sem limite.
-- **0.6** — Editor de layouts, cor completa no tema personalizado, botão
-  Colar, caixa de entrada, headers arredondadas, contraste de canal lido e
-  visualizador de processos.
-- **0.7** — Fake Voice nativo, Fake Message, fontes personalizadas, cor
-  personalizada de textos, 66 variantes de ícone do aplicativo, força do
-  neon de 0 a 200% e transparências separadas de Card e Pop-Up.
-- **0.8** — Neon RGB em todos os neons, bolinha de notificação na frente do
-  neon, header de servidor arredondado, Music Workspace com YouTube, bloop
-  ao clicar, salvar/carregar aparência e layout, mensagens à direita,
-  notificações de outras contas, ícones de bandeiras de 202 países e
-  territórios, vidro renomeado para "Estilo iOS 28" e animação wobbly.
+---
 
-## Em desenvolvimento: 0.9
+<div align="center">
 
-A maior atualização até aqui está sendo construída:
+### 🌙 NyxCord — feito por DoVale
 
-- Só layout NyxCord, com **todas as telas redesenhadas** — até as menores —
-  e Configurações reorganizadas, com lugares e títulos coerentes.
-- Animação em absolutamente tudo: botões, hover, categorias, pop-ups,
-  mutar/desmutar, perfil — nenhuma transição seca, mantendo o consumo
-  parado perto de zero.
-- Music Workspace redesenhado e só com YouTube.
-- Correções de cache de avatares, crossfade ao trocar de servidor e guia,
-  barra de título personalizada sempre preta e editor de layouts compatível
-  com o novo design.
+[🌐 Site oficial](https://dovalexyz.github.io/NyxCord-Website/) · [💬 Servidor no Discord](https://discord.gg/cRHD6FtTdC) · [▶️ YouTube @dovalexyz](https://www.youtube.com/@dovalexyz)
 
-## Licença
-
-Distribuído sob a **PolyForm Noncommercial License 1.0.0** — uso, mudança e
-compartilhamento liberados para fins não comerciais, mantendo os avisos da
-[licença](LICENSE). Vender ou usar para ganhar dinheiro não é permitido.
-
-## Links
-
-- **Site oficial do NyxCord**: https://dovalexyz.github.io/NyxCord-Website/
-- **YouTube** — canal @dovalexyz: https://www.youtube.com/@dovalexyz
-- **GitHub** — perfil do criador: https://github.com/dovalexyz
+</div>
