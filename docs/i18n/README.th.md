@@ -21,6 +21,27 @@
 
 </div>
 
+## 📸 ตัวอย่าง
+
+<div align="center">
+
+<img src="../../assets/preview/amigos.png" alt="NyxCord — เพื่อน" width="100%">
+
+<em>เพื่อน</em>
+
+<img src="../../assets/preview/servidor.png" alt="NyxCord — เซิร์ฟเวอร์" width="100%">
+
+<em>เซิร์ฟเวอร์</em>
+
+<img src="../../assets/preview/sobre.png" alt="NyxCord — เกี่ยวกับ" width="80%">
+
+<em>เกี่ยวกับ</em>
+
+</div>
+
+---
+
+
 ไคลเอนต์ Discord แบบเนทีฟที่เขียนด้วย Rust เบา เร็ว และมีดีไซน์ของตัวเอง:
 แคปซูลแก้ว มุมโค้งมน neon ที่ปรับแต่งได้ และแอนิเมชันทุกที่ — โดยไม่กลายเป็นภาระของคอมพิวเตอร์
 เมื่อไม่ได้ใช้งาน NyxCord แทบไม่ใช้โปรเซสเซอร์ และใช้ RAM เพียงหลักสิบ MB

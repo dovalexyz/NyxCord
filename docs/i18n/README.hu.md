@@ -21,6 +21,27 @@
 
 </div>
 
+## 📸 Előnézet
+
+<div align="center">
+
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Barátok" width="100%">
+
+<em>Barátok</em>
+
+<img src="../../assets/preview/servidor.png" alt="NyxCord — Szerver" width="100%">
+
+<em>Szerver</em>
+
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Névjegy" width="80%">
+
+<em>Névjegy</em>
+
+</div>
+
+---
+
+
 Natív Discord-kliens Rustban írva, könnyű, gyors és saját designnal:
 üvegkapszulák, lekerekített sarkok, testreszabható neon és animáció
 mindenhol — anélkül, hogy teherré válna a számítógépen. Nyugalmi állapotban

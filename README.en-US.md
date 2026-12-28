@@ -21,6 +21,27 @@
 
 </div>
 
+## 📸 Previews
+
+<div align="center">
+
+<img src="assets/preview/amigos.png" alt="NyxCord — Friends" width="100%">
+
+<em>Friends</em>
+
+<img src="assets/preview/servidor.png" alt="NyxCord — Server" width="100%">
+
+<em>Server</em>
+
+<img src="assets/preview/sobre.png" alt="NyxCord — About" width="80%">
+
+<em>About</em>
+
+</div>
+
+---
+
+
 A native Discord client written in Rust, lightweight, fast, and with its own design:
 glass capsules, rounded corners, customizable neon, and animation
 everywhere — without becoming a burden on your computer. When idle, NyxCord uses almost no

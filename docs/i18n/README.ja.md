@@ -21,6 +21,27 @@
 
 </div>
 
+## 📸 プレビュー
+
+<div align="center">
+
+<img src="../../assets/preview/amigos.png" alt="NyxCord — フレンド" width="100%">
+
+<em>フレンド</em>
+
+<img src="../../assets/preview/servidor.png" alt="NyxCord — サーバー" width="100%">
+
+<em>サーバー</em>
+
+<img src="../../assets/preview/sobre.png" alt="NyxCord — 概要" width="80%">
+
+<em>概要</em>
+
+</div>
+
+---
+
+
 Rustで書かれたネイティブなDiscordクライアント。軽量で高速、独自のデザインを備えています：
 ガラスのカプセル、丸みを帯びた角、カスタマイズ可能なneon、そしてあらゆる場所のアニメーション — それでいてコンピューターの負担にはなりません。アイドル時、NyxCordはCPUをほとんど消費せず、RAMも数十MB程度に収まります。
 

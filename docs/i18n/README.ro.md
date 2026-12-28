@@ -21,6 +21,27 @@
 
 </div>
 
+## 📸 Previzualizări
+
+<div align="center">
+
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Prieteni" width="100%">
+
+<em>Prieteni</em>
+
+<img src="../../assets/preview/servidor.png" alt="NyxCord — Server" width="100%">
+
+<em>Server</em>
+
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Despre" width="80%">
+
+<em>Despre</em>
+
+</div>
+
+---
+
+
 Client Discord nativ scris în Rust, ușor, rapid și cu design propriu:
 capsule de sticlă, colțuri rotunjite, neon personalizabil și animație
 peste tot — fără să devină o povară pentru calculator. În repaus, NyxCord

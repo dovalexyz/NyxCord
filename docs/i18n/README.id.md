@@ -21,6 +21,27 @@
 
 </div>
 
+## 📸 Pratinjau
+
+<div align="center">
+
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Teman" width="100%">
+
+<em>Teman</em>
+
+<img src="../../assets/preview/servidor.png" alt="NyxCord — Server" width="100%">
+
+<em>Server</em>
+
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Tentang" width="80%">
+
+<em>Tentang</em>
+
+</div>
+
+---
+
+
 Klien Discord native yang ditulis dalam Rust, ringan, cepat, dan dengan desainnya sendiri:
 kapsul kaca, sudut membulat, neon yang dapat disesuaikan, dan animasi di
 mana-mana — tanpa menjadi beban di komputer. Saat diam, NyxCord hampir tidak memakai

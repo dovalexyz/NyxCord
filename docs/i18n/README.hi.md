@@ -21,6 +21,27 @@
 
 </div>
 
+## 📸 झलक
+
+<div align="center">
+
+<img src="../../assets/preview/amigos.png" alt="NyxCord — दोस्त" width="100%">
+
+<em>दोस्त</em>
+
+<img src="../../assets/preview/servidor.png" alt="NyxCord — सर्वर" width="100%">
+
+<em>सर्वर</em>
+
+<img src="../../assets/preview/sobre.png" alt="NyxCord — बारे में" width="80%">
+
+<em>बारे में</em>
+
+</div>
+
+---
+
+
 Rust में लिखा गया नेटिव Discord क्लाइंट, हल्का, तेज़ और अपने डिज़ाइन के साथ:
 कांच के कैप्सूल, गोल कोने, अनुकूलन योग्य neon और हर जगह एनिमेशन — कंप्यूटर पर बोझ बने बिना।
 निष्क्रिय रहने पर, NyxCord लगभग कोई प्रोसेसर नहीं खाता और RAM कुछ दर्जन MB के आसपास रहता है।

@@ -21,6 +21,27 @@
 
 </div>
 
+## 📸 Önizlemeler
+
+<div align="center">
+
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Arkadaşlar" width="100%">
+
+<em>Arkadaşlar</em>
+
+<img src="../../assets/preview/servidor.png" alt="NyxCord — Sunucu" width="100%">
+
+<em>Sunucu</em>
+
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Hakkında" width="80%">
+
+<em>Hakkında</em>
+
+</div>
+
+---
+
+
 Rust ile yazılmış yerel bir Discord istemcisi; hafif, hızlı ve kendi tasarımına sahip:
 cam kapsüller, yuvarlatılmış köşeler, özelleştirilebilir neon ve her yerde
 animasyon — bilgisayara yük olmadan. Boştayken NyxCord neredeyse hiç

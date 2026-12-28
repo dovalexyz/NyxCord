@@ -21,6 +21,27 @@
 
 </div>
 
+## 📸 미리보기
+
+<div align="center">
+
+<img src="../../assets/preview/amigos.png" alt="NyxCord — 친구" width="100%">
+
+<em>친구</em>
+
+<img src="../../assets/preview/servidor.png" alt="NyxCord — 서버" width="100%">
+
+<em>서버</em>
+
+<img src="../../assets/preview/sobre.png" alt="NyxCord — 정보" width="80%">
+
+<em>정보</em>
+
+</div>
+
+---
+
+
 Rust로 작성된 네이티브 Discord 클라이언트로, 가볍고 빠르며 자체 디자인을 갖추고 있습니다:
 유리 캡슐, 둥근 모서리, 사용자 지정 가능한 neon, 그리고 모든 곳의 애니메이션 — 컴퓨터에
 부담이 되지 않으면서요. 유휴 상태에서는 NyxCord가 프로세서를 거의 사용하지 않고

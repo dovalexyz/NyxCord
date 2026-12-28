@@ -25,6 +25,27 @@ Cliente Discord nativo, leve e personalizável para Windows — interface própr
 
 </div>
 
+## 📸 Prévias
+
+<div align="center">
+
+<img src="assets/preview/amigos.png" alt="NyxCord — Amigos" width="100%">
+
+<em>Amigos</em>
+
+<img src="assets/preview/servidor.png" alt="NyxCord — Servidor" width="100%">
+
+<em>Servidor</em>
+
+<img src="assets/preview/sobre.png" alt="NyxCord — Sobre" width="80%">
+
+<em>Sobre</em>
+
+</div>
+
+---
+
+
 ---
 
 > 🪟 **Windows 10/11 por enquanto**

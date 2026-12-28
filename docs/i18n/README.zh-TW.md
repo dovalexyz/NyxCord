@@ -21,6 +21,27 @@
 
 </div>
 
+## 📸 預覽
+
+<div align="center">
+
+<img src="../../assets/preview/amigos.png" alt="NyxCord — 好友" width="100%">
+
+<em>好友</em>
+
+<img src="../../assets/preview/servidor.png" alt="NyxCord — 伺服器" width="100%">
+
+<em>伺服器</em>
+
+<img src="../../assets/preview/sobre.png" alt="NyxCord — 關於" width="80%">
+
+<em>關於</em>
+
+</div>
+
+---
+
+
 以 Rust 撰寫的原生 Discord 用戶端，輕量、快速，並擁有自己的設計：
 玻璃膠囊、圓角、可自訂的 neon，以及無處不在的動畫 — 同時不會成為電腦的負擔。
 閒置時，NyxCord 幾乎不佔用處理器，RAM 也只有幾十 MB。

@@ -21,6 +21,27 @@
 
 </div>
 
+## 📸 Esikatselu
+
+<div align="center">
+
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Kaverit" width="100%">
+
+<em>Kaverit</em>
+
+<img src="../../assets/preview/servidor.png" alt="NyxCord — Palvelin" width="100%">
+
+<em>Palvelin</em>
+
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Tietoja" width="80%">
+
+<em>Tietoja</em>
+
+</div>
+
+---
+
+
 Natiivi Discord-asiakasohjelma, kirjoitettu Rustilla, kevyt, nopea ja
 omalla designillaan: lasikapseleita, pyöristettyjä kulmia, muokattavaa
 neonia ja animaatiota kaikkialla — muuttumatta taakaksi tietokoneelle.

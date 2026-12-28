@@ -21,6 +21,27 @@
 
 </div>
 
+## 📸 Xem trước
+
+<div align="center">
+
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Bạn bè" width="100%">
+
+<em>Bạn bè</em>
+
+<img src="../../assets/preview/servidor.png" alt="NyxCord — Máy chủ" width="100%">
+
+<em>Máy chủ</em>
+
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Giới thiệu" width="80%">
+
+<em>Giới thiệu</em>
+
+</div>
+
+---
+
+
 Ứng dụng Discord gốc viết bằng Rust, nhẹ, nhanh và có thiết kế riêng:
 viên nang thủy tinh, góc bo tròn, neon tùy chỉnh được và hoạt ảnh ở mọi nơi — mà không trở thành gánh nặng cho máy tính. Khi rảnh, NyxCord hầu như không dùng bộ xử lý và chỉ chiếm vài chục MB RAM.
 

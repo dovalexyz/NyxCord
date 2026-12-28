@@ -21,6 +21,27 @@
 
 </div>
 
+## 📸 Peržiūra
+
+<div align="center">
+
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Draugai" width="100%">
+
+<em>Draugai</em>
+
+<img src="../../assets/preview/servidor.png" alt="NyxCord — Serveris" width="100%">
+
+<em>Serveris</em>
+
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Apie" width="80%">
+
+<em>Apie</em>
+
+</div>
+
+---
+
+
 Natūralus Discord klientas, parašytas Rust kalba, lengvas, greitas ir su savo dizainu:
 stiklinės kapsulės, suapvalinti kampai, pritaikomas neonas ir animacija
 visur — netapdamas našta kompiuteriui. Ramybės būsenoje NyxCord beveik nenaudoja

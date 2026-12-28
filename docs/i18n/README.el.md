@@ -21,6 +21,27 @@
 
 </div>
 
+## 📸 Προεπισκοπήσεις
+
+<div align="center">
+
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Φίλοι" width="100%">
+
+<em>Φίλοι</em>
+
+<img src="../../assets/preview/servidor.png" alt="NyxCord — Διακομιστής" width="100%">
+
+<em>Διακομιστής</em>
+
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Σχετικά" width="80%">
+
+<em>Σχετικά</em>
+
+</div>
+
+---
+
+
 Ένας native πελάτης Discord γραμμένος σε Rust, ελαφρύς, γρήγορος και με δικό του σχεδιασμό:
 γυάλινες κάψουλες, στρογγυλεμένες γωνίες, προσαρμόσιμο νέον και κίνηση
 παντού — χωρίς να βαραίνει τον υπολογιστή. Σε αδράνεια, το NyxCord καταναλώνει σχεδόν καθόλου

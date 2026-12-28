@@ -21,6 +21,27 @@
 
 </div>
 
+## 📸 Pregled
+
+<div align="center">
+
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Prijatelji" width="100%">
+
+<em>Prijatelji</em>
+
+<img src="../../assets/preview/servidor.png" alt="NyxCord — Poslužitelj" width="100%">
+
+<em>Poslužitelj</em>
+
+<img src="../../assets/preview/sobre.png" alt="NyxCord — O aplikaciji" width="80%">
+
+<em>O aplikaciji</em>
+
+</div>
+
+---
+
+
 Nativni Discord klijent napisan u Rustu, lagan, brz i s vlastitim
 dizajnom: staklene kapsule, zaobljeni kutovi, prilagodljiv neon i
 animacija posvuda — bez da postane teret računalu. U mirovanju NyxCord
