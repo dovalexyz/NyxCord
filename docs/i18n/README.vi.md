@@ -11,8 +11,7 @@
 
 **Discord theo cách của bạn: viên nang thủy tinh, neon tím và hoạt ảnh ở mọi nơi — nhẹ thật sự.**
 
-[![phiên bản 0.8](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 đang phát triển](https://img.shields.io/badge/0.9-%C4%91ang%20ph%C3%A1t%20tri%E1%BB%83n-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![phiên bản 0.10.0](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![giấy phép PolyForm Noncommercial](https://img.shields.io/badge/gi%E1%BA%A5y%20ph%C3%A9p-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -51,10 +50,7 @@ Các tính năng trả phí của Discord, như Nitro, vẫn do Discord bán: m�
   chuyển sắc theo hướng chéo, dọc hoặc ngang và màu tối đa thật sự (đen là `#000` thật).
 - **Hình nền** riêng cho Cài đặt và màn hình chính
   (hỗ trợ tới 8K, với cảnh báo mức tối đa khuyến nghị là 4K).
-- Màu viên nang tự động theo chủ đề hoặc thủ công, **neon ở viền** với màu,
-  chế độ RGB và cường độ từ 0 đến 200%, độ trong suốt riêng cho Card và Pop-Up
-  và độ mờ điều chỉnh được trên thẻ và viên nang.
-- Lề viên nang điều chỉnh được mà vẫn giữ mọi thứ thẳng hàng ở bất kỳ giá trị nào.
+- Màu viên nang tự động theo chủ đề hoặc thủ công, **neon ở các cạnh** với màu, chế độ RGB và cường độ từ 0 đến 200%, cùng độ trong suốt và làm mờ được đơn giản hóa: chỉ ba điều khiển — Độ trong suốt, Làm mờ nền và Lề viên nang.
 - Khoảng 10 hình dạng biểu tượng máy chủ và **66 biến thể biểu tượng ứng dụng**
   (mặc định, màu sắc, cờ các nước, biểu tượng cảm xúc và hơn nữa).
 - **Phông chữ tùy chỉnh**: phông Windows và nhập tệp phông chữ, cùng màu văn bản tùy chỉnh.
@@ -101,14 +97,6 @@ Các tính năng trả phí của Discord, như Nitro, vẫn do Discord bán: m�
 - **Fake Message**: chỉnh sửa diện mạo của một tin nhắn chỉ trên màn hình của bạn,
   không gửi gì tới Discord.
 
-### Music Workspace
-
-- Nút nhạc trượt Discord sang trái và mang không gian làm việc âm nhạc từ bên phải vào,
-  với trình phát mini bền bỉ và trạng thái được giữ nguyên.
-- YouTube gọn nhẹ trong ứng dụng: đăng nhập Google, Trang chủ, tìm kiếm, đăng ký,
-  lịch sử và thư viện, 720p mặc định, 1080p với cảnh báo mức tiêu thụ và
-  chế độ chỉ âm thanh để giữ nhẹ.
-
 ### Ngôn ngữ
 
 - Tính năng mới ra đời đã dịch sang **mọi ngôn ngữ của ứng dụng** trong cùng phiên bản,
@@ -132,18 +120,8 @@ Các tính năng trả phí của Discord, như Nitro, vẫn do Discord bán: m�
   Music Workspace với YouTube, bloop khi nhấp, lưu/tải diện mạo và bố cục, tin nhắn bên phải,
   thông báo tài khoản khác, biểu tượng cờ của 202 quốc gia và vùng lãnh thổ,
   thủy tinh đổi tên thành "Estilo iOS 28" và hoạt ảnh wobbly.
-
-## Đang phát triển: 0.9
-
-Bản cập nhật lớn nhất từ trước đến nay đang được xây dựng:
-
-- Chỉ bố cục NyxCord, với **mọi màn hình được thiết kế lại** — kể cả màn hình nhỏ nhất —
-  và Cài đặt được sắp xếp lại, với vị trí và tiêu đề nhất quán.
-- Hoạt ảnh ở tuyệt đối mọi thứ: nút, hover, danh mục, cửa sổ bật lên,
-  tắt/bật tiếng, hồ sơ — không chuyển đổi khô nào, trong khi mức dùng khi rảnh giữ gần bằng không.
-- Music Workspace được thiết kế lại và chỉ với YouTube.
-- Sửa bộ nhớ đệm ảnh đại diện, chuyển mờ khi đổi máy chủ và tab,
-  thanh tiêu đề tùy chỉnh luôn đen và trình chỉnh sửa bố cục tương thích với thiết kế mới.
+- **0.9.1** — Giao diện hoàn toàn mới, bảng Rich Presence, cập nhật trong ứng dụng và trình cài đặt bằng 32 ngôn ngữ.
+- **0.10.0** — Music Workspace bị loại bỏ hoàn toàn (âm nhạc chuyển sang ứng dụng riêng **NyxSong**, sắp ra mắt); trò chuyện không còn nhảy lên hay bị treo; tùy chỉnh giờ được lưu đúng; cửa sổ bật lên tin tức chỉ hiện một lần; độ trong suốt và làm mờ được đơn giản hóa (ba điều khiển); cập nhật tự động tùy chọn tải xuống tệp thực thi độc lập (công tắc trong Giới thiệu); khởi động cùng Windows.
 
 ## Giấy phép
 
