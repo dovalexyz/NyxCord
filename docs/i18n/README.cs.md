@@ -11,8 +11,7 @@
 
 **Discord podle vás: skleněné kapsle, fialový neon a animace všude — opravdu lehký.**
 
-[![Verze 0.8](https://img.shields.io/badge/verze-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 ve vývoji](https://img.shields.io/badge/0.9-ve%20v%C3%BDvoji-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Verze 0.10.0](https://img.shields.io/badge/verze-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licence PolyForm Noncommercial](https://img.shields.io/badge/licence-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -57,10 +56,7 @@ nákup vede na oficiální web, uvnitř NyxCord se nic neúčtuje.
   maximální barvou (černá je opravdu `#000`).
 - **Obrázek na pozadí** zvlášť pro Nastavení a domovskou obrazovku
   (zvládne až 8K, s upozorněním na doporučené maximum 4K).
-- Barva kapslí automaticky podle motivu nebo ručně, **neon na okrajích** s
-  barvou, režimem RGB a silou od 0 do 200 %, oddělená průhlednost pro Card
-  a Pop-Up a nastavitelný blur na kartách a kapslích.
-- Nastavitelný okraj kapslí, se zachovaným zarovnáním při jakékoli hodnotě.
+- Barva kapslí automaticky podle motivu nebo ručně, **neon na okrajích** s barvou, režimem RGB a sílou 0 až 200 % a zjednodušená průhlednost a rozmazání: jen tři ovládací prvky — Průhlednost, Rozmazání pozadí a Okraj kapslí.
 - Asi 10 tvarů ikony serveru a **66 variant ikony aplikace** (výchozí,
   barvy, vlajky zemí, emoji a další).
 - **Vlastní písma**: písma Windows a import souboru písma, navíc vlastní
@@ -115,14 +111,6 @@ nákup vede na oficiální web, uvnitř NyxCord se nic neúčtuje.
 - **Fake Message**: upravte vzhled zprávy jen na své obrazovce, aniž byste
   cokoli odeslali Discordu.
 
-### Music Workspace
-
-- Tlačítko hudby, které posune Discord doleva a přitáhne hudební workspace
-  zprava, s trvalým mini-playerem a zachovaným stavem.
-- Odlehčený YouTube uvnitř klienta: přihlášení Google, Home, hledání,
-  odběry, historie a knihovna, 720p jako výchozí, 1080p s upozorněním na
-  spotřebu a režim jen zvuk, aby to bylo lehké.
-
 ### Jazyky
 
 - Nové funkce se rodí přeložené do **všech jazyků aplikace** ve stejné
@@ -151,20 +139,8 @@ nákup vede na oficiální web, uvnitř NyxCord se nic neúčtuje.
   kliknutí, uložení/načtení vzhledu a rozložení, zprávy vpravo, oznámení z
   ostatních účtů, ikony vlajek 202 zemí a území, sklo přejmenované na
   „Estilo iOS 28“ a animace wobbly.
-
-## Ve vývoji: 0.9
-
-Největší aktualizace dosud se právě staví:
-
-- Jen rozložení NyxCord, se **všemi obrazovkami přepracovanými** — i těmi
-  nejmenšími — a přeuspořádaným Nastavením, se soudržnými místy a nadpisy.
-- Animace naprosto všude: tlačítka, hover, kategorie, pop-upy,
-  ztlumení/odtlumení, profil — žádný suchý přechod, při zachování
-  spotřeby v klidu blízko nuly.
-- Music Workspace přepracovaný a jen s YouTube.
-- Opravy cache avatarů, crossfade při přepnutí serveru a karty, vlastní
-  titulkový pruh vždy černý a editor rozložení kompatibilní s novým
-  designem.
+- **0.9.1** — Zcela nové rozhraní, panel Rich Presence, aktualizace v aplikaci a instalátor ve 32 jazycích.
+- **0.10.0** — Music Workspace byl zcela odstraněn (hudba se přesouvá do samostatné aplikace **NyxSong**, již brzy); chat už neskáče nahoru ani nezamrzá; přizpůsobení se nyní správně ukládají; vyskakovací okna s novinkami se zobrazí jen jednou; zjednodušená průhlednost a rozmazání (tři ovládací prvky); volitelné automatické aktualizace stahující samostatný spustitelný soubor (přepínač v sekci O aplikaci); spuštění s Windows.
 
 ## Licence
 
