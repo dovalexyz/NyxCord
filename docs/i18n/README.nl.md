@@ -11,8 +11,7 @@
 
 **Discord op jouw manier: glascapsules, paarse neon en animatie overal — echt licht.**
 
-[![Versie 0.8](https://img.shields.io/badge/versie-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 in ontwikkeling](https://img.shields.io/badge/0.9-in%20ontwikkeling-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versie 0.10.0](https://img.shields.io/badge/versie-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licentie PolyForm Noncommercial](https://img.shields.io/badge/licentie-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -58,11 +57,7 @@ binnen NyxCord in rekening gebracht.
   richting en echte maximale kleur (zwart is echt `#000`).
 - **Achtergrondafbeelding** apart voor de Instellingen en het startscherm
   (tot 8K, met waarschuwing voor het aanbevolen maximum van 4K).
-- Capsulekleur automatisch via het thema of handmatig, **neon aan de
-  randen** met kleur, RGB-modus en sterkte van 0 tot 200%, aparte
-  transparantie voor Card en Pop-Up en regelbare vervaging op cards en
-  capsules.
-- Aanpasbare capsulemarge waarbij alles bij elke waarde uitgelijnd blijft.
+- Capsulekleur automatisch uit het thema of handmatig, **neon aan de randen** met kleur, RGB-modus en sterkte van 0 tot 200%, en vereenvoudigde transparantie en vervaging: slechts drie bedieningselementen — Transparantie, Achtergrondvervaging en Capsulemarge.
 - Ongeveer 10 vormen voor serverpictogrammen en **66 varianten van het
   app-pictogram** (standaard, kleuren, vlaggen van landen, emoji's en meer).
 - **Eigen lettertypen**: Windows-lettertypen en import van een
@@ -118,14 +113,6 @@ binnen NyxCord in rekening gebracht.
 - **Fake Message**: bewerk het uiterlijk van een bericht alleen op jouw
   scherm, zonder iets naar Discord te sturen.
 
-### Music Workspace
-
-- Muziekknop die Discord naar links schuift en de muziekworkspace van
-  rechts binnenbrengt, met persistente mini-player en bewaarde status.
-- Slanke YouTube binnen de client: Google-login, Home, zoeken,
-  abonnementen, geschiedenis en bibliotheek, 720p als standaard, 1080p
-  met verbruikswaarschuwing en alleen-audio-modus om licht te blijven.
-
 ### Talen
 
 - Nieuwe functies worden in dezelfde versie vertaald geboren voor **alle
@@ -155,21 +142,8 @@ binnen NyxCord in rekening gebracht.
   uiterlijk en lay-out opslaan/laden, berichten rechts, meldingen van
   andere accounts, vlagpictogrammen van 202 landen en gebieden, glas
   hernoemd naar "Estilo iOS 28" en wobbly-animatie.
-
-## In ontwikkeling: 0.9
-
-De grootste update tot nu toe wordt gebouwd:
-
-- Alleen NyxCord-lay-out, met **alle schermen opnieuw ontworpen** — zelfs
-  de kleinste — en gereorganiseerde Instellingen, met coherente plekken
-  en titels.
-- Animatie in absoluut alles: knoppen, hover, categorieën, pop-ups,
-  dempen/dempen opheffen, profiel — geen enkele strakke overgang, terwijl
-  het verbruik in rust dicht bij nul blijft.
-- Music Workspace opnieuw ontworpen en alleen met YouTube.
-- Correcties voor avatarcache, crossfade bij wisselen van server en
-  tabblad, eigen titelbalk altijd zwart en lay-outeditor compatibel met
-  het nieuwe design.
+- **0.9.1** — Volledig nieuwe interface, Rich Presence-paneel, updates in de app en een installatieprogramma in 32 talen.
+- **0.10.0** — Music Workspace volledig verwijderd (muziek verhuist naar de aparte **NyxSong**-app, binnenkort); chat springt niet meer omhoog en bevriest niet meer; aanpassingen worden nu goed opgeslagen; nieuwspop-ups verschijnen maar één keer; vereenvoudigde transparantie en vervaging (drie bedieningselementen); optionele automatische updates die het losse uitvoerbare bestand downloaden (schakelaar in Over); starten met Windows.
 
 ## Licentie
 
