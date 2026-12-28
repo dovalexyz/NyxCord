@@ -11,8 +11,7 @@
 
 **내 방식대로 쓰는 Discord: 유리 캡슐, 보라색 neon, 그리고 모든 곳의 애니메이션 — 정말로 가볍습니다.**
 
-[![버전 0.8](https://img.shields.io/badge/%EB%B2%84%EC%A0%84-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 개발 중](https://img.shields.io/badge/0.9-%EA%B0%9C%EB%B0%9C%20%EC%A4%91-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![버전 0.10.0](https://img.shields.io/badge/%EB%B2%84%EC%A0%84-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![라이선스 PolyForm Noncommercial](https://img.shields.io/badge/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -55,10 +54,7 @@ Nitro와 같은 Discord의 유료 기능은 계속 Discord가 판매합니다: �
   대각선, 세로, 가로 방향을 지원하며 진짜 최대 색상까지 가능합니다(검정은 정말 `#000`입니다).
 - 설정과 홈 화면에 따로 설정하는 **배경 이미지**
   (최대 8K까지 지원하며, 권장 최대값은 4K라는 안내가 표시됩니다).
-- 테마에 따른 자동 또는 수동 캡슐 색상, 색상·RGB 모드·0~200% 강도를 조절하는
-  **가장자리 neon**, Card와 Pop-Up에 따로 적용되는 투명도, 그리고 카드와
-  캡슐의 조절 가능한 흐림 효과.
-- 어떤 값에서도 모든 것이 정렬된 상태를 유지하는 조절 가능한 캡슐 여백.
+- 캡슐 색상은 테마에서 자동 또는 수동, 색상·RGB 모드·0~200% 강도의 **가장자리 네온**, 그리고 단순해진 투명도와 블러: 컨트롤은 세 개뿐 — 투명도, 배경 블러, 캡슐 여백.
 - 약 10가지 서버 아이콘 모양과 **66가지 앱 아이콘 변형**
   (기본, 색상, 국가 깃발, 이모지 등).
 - **사용자 지정 글꼴**: Windows 글꼴과 글꼴 파일 가져오기,
@@ -107,14 +103,6 @@ Nitro와 같은 Discord의 유료 기능은 계속 Discord가 판매합니다: �
 - **Fake Message**: Discord에 아무것도 보내지 않고 내 화면에서만 메시지의
   모습을 편집합니다.
 
-### Music Workspace
-
-- Discord를 왼쪽으로 밀고 오른쪽에서 음악 워크스페이스를 가져오는 음악 버튼.
-  계속 유지되는 미니 플레이어와 보존되는 상태를 갖추고 있습니다.
-- 클라이언트 안의 가벼운 YouTube: Google 로그인, 홈, 검색, 구독, 기록,
-  보관함, 기본 720p, 소비량 안내가 있는 1080p, 그리고 가볍게 유지하기 위한
-  오디오 전용 모드.
-
 ### 언어
 
 - 새 기능은 같은 버전에서 **앱의 모든 언어**로 번역되어 나오며,
@@ -140,19 +128,8 @@ Nitro와 같은 Discord의 유료 기능은 계속 Discord가 판매합니다: �
   외관과 레이아웃 저장/불러오기, 오른쪽 메시지, 다른 계정 알림,
   202개 국가 및 지역의 깃발 아이콘, "Estilo iOS 28"로 이름이 바뀐 유리 효과,
   그리고 wobbly 애니메이션.
-
-## 개발 중: 0.9
-
-지금까지 가장 큰 업데이트가 만들어지고 있습니다:
-
-- NyxCord 레이아웃만 사용하며, **모든 화면이 새롭게 디자인**됩니다 — 가장 작은 화면까지 —
-  그리고 설정은 위치와 제목이 일관되도록 재구성됩니다.
-- 말 그대로 모든 곳의 애니메이션: 버튼, hover, 카테고리, 팝업,
-  음소거/음소거 해제, 프로필 — 건조한 전환은 하나도 없으며, 유휴 상태의
-  소비량은 0에 가깝게 유지됩니다.
-- 새롭게 디자인되고 YouTube만 사용하는 Music Workspace.
-- 아바타 캐시 수정, 서버와 탭 전환 시 크로스페이드, 항상 검은색인 사용자 지정
-  제목 표시줄, 새 디자인과 호환되는 레이아웃 편집기.
+- **0.9.1** — 완전히 새로운 인터페이스, Rich Presence 패널, 앱 내 업데이트, 32개 언어 설치 프로그램.
+- **0.10.0** — Music Workspace 완전 제거(음악은 별도 **NyxSong** 앱으로 이동, 곧 출시); 채팅이 더 이상 위로 튀거나 멈추지 않음; 사용자 지정이 이제 제대로 저장됨; 새 소식 팝업은 한 번만 표시; 단순해진 투명도와 블러(컨트롤 세 개); 독립 실행 파일을 다운로드하는 선택적 자동 업데이트(정보의 토글); Windows와 함께 시작.
 
 ## 라이선스
 
