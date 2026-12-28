@@ -11,8 +11,7 @@
 
 **Discord på din måde: glaskapsler, lilla neon og animation overalt — virkelig let.**
 
-[![Version 0.8](https://img.shields.io/badge/version-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 under udvikling](https://img.shields.io/badge/0.9-under%20udvikling-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Version 0.10.0](https://img.shields.io/badge/version-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licens PolyForm Noncommercial](https://img.shields.io/badge/licens-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -56,10 +55,7 @@ købsknap fører til den officielle hjemmeside, intet opkræves inde i NyxCord.
   ægte maksimal farve (sort er virkelig `#000`).
 - **Baggrundsbillede** separat til Indstillinger og startskærmen (op til
   8K, med advarsel om anbefalet maksimum på 4K).
-- Kapselfarve automatisk efter temaet eller manuelt, **neon på kanterne**
-  med farve, RGB-tilstand og styrke fra 0 til 200%, separat gennemsigtighed
-  til Card og Pop-Up og justerbar sløring på cards og kapsler.
-- Justerbar kapselmargen, hvor alt forbliver justeret ved enhver værdi.
+- Kapselfarve automatisk fra temaet eller manuelt, **neon på kanterne** med farve, RGB-tilstand og styrke fra 0 til 200 % samt forenklet gennemsigtighed og sløring: kun tre kontroller — Gennemsigtighed, Baggrundssløring og Kapselmargen.
 - Omkring 10 former til serverikoner og **66 varianter af app-ikonet**
   (standard, farver, landes flag, emojis og mere).
 - **Egne skrifttyper**: Windows-skrifttyper og import af skrifttypefil,
@@ -114,14 +110,6 @@ købsknap fører til den officielle hjemmeside, intet opkræves inde i NyxCord.
 - **Fake Message**: rediger udseendet af en besked kun på din skærm, uden
   at sende noget til Discord.
 
-### Music Workspace
-
-- Musikknap, der glider Discord til venstre og bringer musik-workspacet
-  ind fra højre, med vedvarende mini-player og bevaret tilstand.
-- Slank YouTube inde i klienten: Google-login, Home, søgning,
-  abonnementer, historik og bibliotek, 720p som standard, 1080p med
-  advarsel om forbrug og kun-lyd-tilstand for at forblive let.
-
 ### Sprog
 
 - Nye funktioner fødes oversat til **alle appens sprog** i samme version,
@@ -148,19 +136,8 @@ købsknap fører til den officielle hjemmeside, intet opkræves inde i NyxCord.
   gem/indlæs udseende og layout, beskeder til højre, notifikationer fra
   andre konti, flagikoner for 202 lande og territorier, glas omdøbt til
   "Estilo iOS 28" og wobbly-animation.
-
-## Under udvikling: 0.9
-
-Den største opdatering indtil nu er under opbygning:
-
-- Kun NyxCord-layout, med **alle skærme redesignet** — selv de mindste —
-  og reorganiserede Indstillinger, med sammenhængende steder og titler.
-- Animation i absolut alt: knapper, hover, kategorier, pop-ups,
-  slå lyd fra/til, profil — ingen tør overgang, mens forbruget i hvile
-  holdes tæt på nul.
-- Music Workspace redesignet og kun med YouTube.
-- Rettelser til avatar-cache, crossfade ved skift af server og fane,
-  egen titellinje altid sort og layouteditor kompatibel med det nye design.
+- **0.9.1** — Helt ny grænseflade, Rich Presence-panel, opdateringer i appen og et installationsprogram på 32 sprog.
+- **0.10.0** — Music Workspace er fjernet helt (musik flytter til den separate **NyxSong**-app, kommer snart); chatten hopper ikke længere op eller fryser; tilpasninger gemmes nu korrekt; nyheds-pop-ups vises kun én gang; forenklet gennemsigtighed og sløring (tre kontroller); valgfrie automatiske opdateringer, der downloader den selvstændige eksekverbare fil (kontakt i Om); start med Windows.
 
 ## Licens
 
