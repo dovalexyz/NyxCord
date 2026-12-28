@@ -11,8 +11,7 @@
 
 **用你的方式使用 Discord：玻璃膠囊、紫色 neon，以及無處不在的動畫 — 真正輕量。**
 
-[![版本 0.8](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 開發中](https://img.shields.io/badge/0.9-%E9%96%8B%E7%99%BC%E4%B8%AD-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![版本 0.10.0](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![授權 PolyForm Noncommercial](https://img.shields.io/badge/%E6%8E%88%E6%AC%8A-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -52,9 +51,7 @@ NyxCord 內不會收取任何費用。
   並且是真正的最大顏色（黑色確實是 `#000`）。
 - 設定和主畫面分別設定的**背景圖片**
   （最高支援 8K，並提示建議上限為 4K）。
-- 膠囊顏色可依主題自動或手動設定，**邊緣 neon** 可調整顏色、RGB 模式和 0 到 200% 的強度，
-  Card 和 Pop-Up 分別設定透明度，卡片和膠囊的模糊也可調整。
-- 膠囊邊距可調整，在任何數值下都能保持全部對齊。
+- 膠囊顏色可依主題自動或手動設定，**邊緣霓虹**帶顏色、RGB 模式和 0 到 200% 的強度，透明度和模糊也已簡化：只有三個控制項 — 透明度、背景模糊和膠囊邊距。
 - 約 10 種伺服器圖示形狀，以及 **66 種應用程式圖示變體**
   （預設、顏色、國家旗幟、表情符號等）。
 - **自訂字型**：Windows 字型和匯入字型檔案，還有自訂文字顏色。
@@ -100,13 +97,6 @@ NyxCord 內不會收取任何費用。
 - **Fake Message**：只在你的畫面上編輯一則訊息的外觀，
   不向 Discord 傳送任何內容。
 
-### Music Workspace
-
-- 音樂按鈕會將 Discord 向左滑動，並從右側帶入音樂工作區，
-  帶有持久的迷你播放器和保留的狀態。
-- 用戶端內精簡的 YouTube：Google 登入、首頁、搜尋、訂閱、記錄和媒體庫，
-  預設 720p，1080p 帶有用量提示，還有保持輕量的僅音訊模式。
-
 ### 語言
 
 - 新功能在同一版本中就會翻譯成**應用程式的所有語言**，
@@ -129,18 +119,8 @@ NyxCord 內不會收取任何費用。
   帶 YouTube 的 Music Workspace、點擊 bloop、儲存/載入外觀和版面配置、右側訊息、
   其他帳號通知、202 個國家和地區的旗幟圖示、玻璃更名為「Estilo iOS 28」，
   以及 wobbly 動畫。
-
-## 開發中：0.9
-
-迄今最大的更新正在建構中：
-
-- 僅使用 NyxCord 版面配置，**所有畫面都重新設計** — 甚至最小的畫面 —
-  設定也重新組織，位置和標題保持一致。
-- 真正無處不在的動畫：按鈕、hover、類別、彈出視窗、靜音/取消靜音、個人檔案 —
-  沒有任何生硬的轉場，同時閒置佔用保持接近於零。
-- 重新設計且僅使用 YouTube 的 Music Workspace。
-- 頭像快取修復、切換伺服器和分頁時的交叉淡化、始終為黑色的自訂標題列，
-  以及與新設計相容的版面配置編輯器。
+- **0.9.1** — 全新介面、Rich Presence 面板、應用程式內更新，以及 32 種語言的安裝程式。
+- **0.10.0** — 完全移除了 Music Workspace（音樂將遷移到獨立應用程式 **NyxSong**，即將推出）；聊天不再向上跳或卡住；自訂現在可以正確儲存；新聞彈出視窗只顯示一次；透明度和模糊已簡化（三個控制項）；可選的自動更新，下載獨立執行檔（在「關於」中切換）；隨 Windows 啟動。
 
 ## 授權
 
