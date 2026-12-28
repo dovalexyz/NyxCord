@@ -11,8 +11,7 @@
 
 **Discord senin tarzında: cam kapsüller, mor neon ve her yerde animasyon — gerçekten hafif.**
 
-[![Sürüm 0.8](https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 geliştiriliyor](https://img.shields.io/badge/0.9-geli%C5%9Ftiriliyor-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Sürüm 0.10.0](https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![PolyForm Noncommercial lisansı](https://img.shields.io/badge/lisans-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -57,10 +56,7 @@ hiçbir ücret alınmaz.
   yönlü gradyanla ve gerçek maksimum renkle (siyah gerçekten `#000`) **özel tema oluşturucu**.
 - Ayarlar ve ana ekran için ayrı **arka plan resmi**
   (8K'ya kadar kabul eder, önerilen maksimumun 4K olduğu uyarısıyla).
-- Kapsül rengi temadan otomatik veya elle, kenarlarda renk, RGB modu ve
-  %0 ile %200 arası güçle **neon**, Card ve Pop-Up için ayrı şeffaflık
-  ve kartlarda ve kapsüllerde ayarlanabilir bulanıklık.
-- Her değerde her şeyi hizalı tutan ayarlanabilir kapsül kenar boşluğu.
+- Kapsül rengi temadan otomatik veya manuel, renk, RGB modu ve %0 ila %200 arası güçle **kenarlarda neon** ve sadeleştirilmiş saydamlık ve bulanıklık: yalnızca üç denetim — Saydamlık, Arka plan bulanıklığı ve Kapsül kenar boşluğu.
 - Yaklaşık 10 sunucu simgesi şekli ve **66 uygulama simgesi varyantı**
   (varsayılan, renkler, ülke bayrakları, emojiler ve daha fazlası).
 - **Özel yazı tipleri**: Windows yazı tipleri ve yazı tipi dosyası içe aktarma,
@@ -110,14 +106,6 @@ hiçbir ücret alınmaz.
 - **Fake Message**: bir mesajın görünümünü yalnızca kendi ekranınızda düzenleyin, Discord'a
   hiçbir şey göndermeden.
 
-### Music Workspace
-
-- Discord'u sola kaydıran ve müzik çalışma alanını sağdan getiren müzik düğmesi;
-  kalıcı mini oynatıcıyla ve durumu korunarak.
-- İstemcinin içinde hafif YouTube: Google girişi, Ana Sayfa, arama, abonelikler,
-  geçmiş ve kitaplık, varsayılan olarak 720p, tüketim uyarısıyla 1080p ve
-  hafif kalmak için yalnızca ses modu.
-
 ### Diller
 
 - Yeni işlevler aynı sürümde **uygulamanın tüm dillerine** çevrilmiş olarak doğar,
@@ -144,19 +132,8 @@ hiçbir ücret alınmaz.
   görünüm ve düzeni kaydetme/yükleme, sağda mesajlar,
   diğer hesap bildirimleri, 202 ülke ve bölgenin bayrak simgeleri,
   camın "Estilo iOS 28" olarak yeniden adlandırılması ve wobbly animasyonu.
-
-## Geliştiriliyor: 0.9
-
-Şimdiye kadarki en büyük güncelleme inşa ediliyor:
-
-- Yalnızca NyxCord düzeni, **tüm ekranlar yeniden tasarlanmış** — en küçükleri bile —
-  ve tutarlı yerler ve başlıklarla yeniden düzenlenmiş Ayarlar.
-- Kesinlikle her şeyde animasyon: düğmeler, hover, kategoriler, pop-up'lar,
-  sessize alma/sesini açma, profil — hiçbir kuru geçiş yok, boştaki tüketim
-  sıfıra yakın tutularak.
-- Yeniden tasarlanmış ve yalnızca YouTube'lu Music Workspace.
-- Avatar önbelleği düzeltmeleri, sunucu ve sekme değiştirirken crossfade,
-  her zaman siyah özel başlık çubuğu ve yeni tasarımla uyumlu düzen düzenleyici.
+- **0.9.1** — Tamamen yeni arayüz, Rich Presence paneli, uygulama içi güncellemeler ve 32 dilde yükleyici.
+- **0.10.0** — Music Workspace tamamen kaldırıldı (müzik ayrı **NyxSong** uygulamasına taşınıyor, yakında); sohbet artık yukarı zıplamıyor ve donmuyor; kişiselleştirmeler artık doğru kaydediliyor; yenilik açılır pencereleri yalnızca bir kez görünüyor; sadeleştirilmiş saydamlık ve bulanıklık (üç denetim); bağımsız çalıştırılabilir dosyayı indiren isteğe bağlı otomatik güncellemeler (Hakkında bölümünde anahtar); Windows ile başlat.
 
 ## Lisans
 
