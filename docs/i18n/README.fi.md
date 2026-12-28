@@ -11,8 +11,7 @@
 
 **Discord sinun tavallasi: lasikapseleita, violettia neonia ja animaatiota kaikkialla — todella kevyt.**
 
-[![Versio 0.8](https://img.shields.io/badge/versio-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 kehitteillä](https://img.shields.io/badge/0.9-kehitteill%C3%A4-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versio 0.10.0](https://img.shields.io/badge/versio-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Lisenssi PolyForm Noncommercial](https://img.shields.io/badge/lisenssi-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -59,12 +58,7 @@ veloiteta mitään.
   vaakasuoralla suunnalla ja aito maksimiväri (musta on todella `#000`).
 - **Taustakuva** erikseen Asetuksille ja aloitusnäytölle (enintään 8K,
   varoituksella suositellusta 4K:n maksimista).
-- Kapselin väri automaattisesti teeman mukaan tai manuaalisesti, **neon
-  reunoissa** värillä, RGB-tilalla ja voimakkuudella 0–200 %, erillinen
-  läpinäkyvyys Cardille ja Pop-Upille ja säädettävä sumennus cardeissa ja
-  kapseleissa.
-- Säädettävä kapselin marginaali niin, että kaikki pysyy kohdistettuna
-  jokaisella arvolla.
+- Kapselien väri automaattisesti teemasta tai manuaalisesti, **neon reunoilla** värillä, RGB-tilalla ja voimakkuudella 0–200 % sekä yksinkertaistettu läpinäkyvyys ja sumennus: vain kolme säädintä — Läpinäkyvyys, Taustan sumennus ja Kapselien marginaali.
 - Noin 10 muotoa palvelinkuvakkeille ja **66 varianttia sovelluskuvakkeesta**
   (oletus, värejä, maiden lippuja, emojeita ja muuta).
 - **Omat fontit**: Windows-fontit ja fonttitiedoston tuonti, sekä oma väri
@@ -119,15 +113,6 @@ veloiteta mitään.
 - **Fake Message**: muokkaa viestin ulkoasua vain omalla näytölläsi,
   lähettämättä mitään Discordille.
 
-### Music Workspace
-
-- Musiikkinappi, joka liu'uttaa Discordin vasemmalle ja tuo
-  musiikki-workspacen oikealta, pysyvällä mini-playerilla ja säilytetyllä
-  tilalla.
-- Kevyt YouTube asiakasohjelman sisällä: Google-kirjautuminen, Home, haku,
-  tilaukset, historia ja kirjasto, 720p oletuksena, 1080p
-  kulutusvaroituksella ja vain-ääni-tila kevyenä pysymiseen.
-
 ### Kielet
 
 - Uudet toiminnot syntyvät käännettyinä **kaikille sovelluksen kielille**
@@ -156,20 +141,8 @@ veloiteta mitään.
   klikatessa, ulkoasun ja asettelun tallennus/lataus, viestit oikealla,
   muiden tilien ilmoitukset, 202 maan ja alueen lippukuvakkeet, lasi
   nimetty uudelleen "Estilo iOS 28" ja wobbly-animaatio.
-
-## Kehitteillä: 0.9
-
-Suurin päivitys tähän mennessä on rakenteilla:
-
-- Vain NyxCord-asettelu, **kaikki näytöt uudistettuina** — jopa pienimmät —
-  ja uudelleenjärjestetyt Asetukset, yhtenäisillä paikoilla ja otsikoilla.
-- Animaatiota aivan kaikessa: napit, hover, kategoriat, pop-upit,
-  mykistys/mykistyksen poisto, profiili — ei yhtään kuivaa siirtymää,
-  levossa kulutuksen pysyessä lähellä nollaa.
-- Music Workspace uudistettuna ja vain YouTubella.
-- Korjauksia avatar-välimuistiin, crossfade palvelimen ja välilehden
-  vaihdossa, oma otsikkopalkki aina mustana ja asettelueditori yhteensopivana
-  uuden designin kanssa.
+- **0.9.1** — Täysin uusi käyttöliittymä, Rich Presence -paneeli, päivitykset sovelluksessa ja asennusohjelma 32 kielellä.
+- **0.10.0** — Music Workspace poistettu kokonaan (musiikki siirtyy erilliseen **NyxSong**-sovellukseen, tulossa pian); chat ei enää hyppää ylös eikä jumiudu; mukautukset tallentuvat nyt oikein; uutisponnahdusikkunat näkyvät vain kerran; yksinkertaistettu läpinäkyvyys ja sumennus (kolme säädintä); valinnaiset automaattiset päivitykset, jotka lataavat itsenäisen suoritettavan tiedoston (kytkin Tietoja-osiossa); käynnistys Windowsin mukana.
 
 ## Lisenssi
 
