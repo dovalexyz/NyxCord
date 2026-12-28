@@ -11,8 +11,7 @@
 
 **Discord în felul tău: capsule de sticlă, neon violet și animație peste tot — cu adevărat ușor.**
 
-[![Versiunea 0.8](https://img.shields.io/badge/versiune-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 în dezvoltare](https://img.shields.io/badge/0.9-%C3%AEn%20dezvoltare-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versiunea 0.10.0](https://img.shields.io/badge/versiune-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licența PolyForm Noncommercial](https://img.shields.io/badge/licen%C8%9B%C4%83-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -58,10 +57,7 @@ oficial, nimic nu este taxat în interiorul NyxCord.
   culoare maximă adevărată (negrul este `#000` chiar).
 - **Imagine de fundal** separată pentru Setări și pentru ecranul principal
   (acceptă până la 8K, cu avertisment de maxim recomandat de 4K).
-- Culoarea capsulelor automată după temă sau manuală, **neon pe margini** cu
-  culoare, mod RGB și putere de la 0 la 200%, transparență separată pentru
-  Card și Pop-Up și blur reglabil pe carduri și capsule.
-- Margine a capsulelor ajustabilă, menținând totul aliniat la orice valoare.
+- Culoarea capsulelor automat din temă sau manual, **neon pe margini** cu culoare, mod RGB și intensitate de la 0 la 200%, și transparență și estompare simplificate: doar trei controale — Transparență, Estomparea fundalului și Marginea capsulelor.
 - Aproximativ 10 forme de pictogramă de server și **66 de variante de
   pictogramă a aplicației** (implicită, culori, steaguri de țări, emoji și
   altele).
@@ -117,14 +113,6 @@ oficial, nimic nu este taxat în interiorul NyxCord.
 - **Fake Message**: editează aspectul unui mesaj doar pe ecranul tău, fără a
   trimite nimic la Discord.
 
-### Music Workspace
-
-- Buton de muzică care glisează Discord spre stânga și aduce workspace-ul de
-  muzică din dreapta, cu mini-player persistent și stare păstrată.
-- YouTube slim în interiorul clientului: autentificare Google, Home,
-  căutare, abonamente, istoric și bibliotecă, 720p ca implicit, 1080p cu
-  avertisment de consum și mod doar audio pentru a rămâne ușor.
-
 ### Limbi
 
 - Funcțiile noi se nasc traduse în **toate limbile aplicației** în aceeași
@@ -152,20 +140,8 @@ oficial, nimic nu este taxat în interiorul NyxCord.
   clic, salvare/încărcare aspect și layout, mesaje la dreapta, notificări de
   la alte conturi, pictograme cu steaguri a 202 țări și teritorii, sticla
   redenumită „Estilo iOS 28” și animație wobbly.
-
-## În dezvoltare: 0.9
-
-Cea mai mare actualizare de până acum este în construcție:
-
-- Doar layout NyxCord, cu **toate ecranele reproiectate** — chiar și cele
-  mai mici — și Setări reorganizate, cu locuri și titluri coerente.
-- Animație în absolut tot: butoane, hover, categorii, pop-up-uri,
-  mute/unmute, profil — nicio tranziție seacă, menținând consumul în repaus
-  aproape de zero.
-- Music Workspace reproiectat și doar cu YouTube.
-- Corecții de cache de avatare, crossfade la schimbarea serverului și filei,
-  bară de titlu personalizată mereu neagră și editor de layouturi compatibil
-  cu noul design.
+- **0.9.1** — Interfață complet nouă, panou Rich Presence, actualizări în aplicație și program de instalare în 32 de limbi.
+- **0.10.0** — Music Workspace eliminat complet (muzica trece în aplicația separată **NyxSong**, în curând); chatul nu mai sare în sus și nu se mai blochează; personalizările se salvează acum corect; ferestrele pop-up cu noutăți apar o singură dată; transparență și estompare simplificate (trei controale); actualizări automate opționale care descarcă executabilul de sine stătător (comutator în Despre); pornire odată cu Windows.
 
 ## Licență
 
