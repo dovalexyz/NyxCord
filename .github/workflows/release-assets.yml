@@ -2,7 +2,7 @@ name: Release assets
 
 # Sobe os assets da release a partir de downloads/NyxCord-Setup.exe:
 # o Setup, o nyxcord.exe solto (extraído do payload do instalador,
-# conferido pelo SHA-256 embutido) e os arquivos .sha256 dos dois.
+# conferido pelo SHA-256 embutido). Sem .sha256 publico (decisao do dono).
 on:
   workflow_dispatch:
     inputs:
@@ -53,16 +53,12 @@ jobs:
               sys.exit("nyxcord.exe nao esta no payload")
           PY
 
-      - name: Gerar SHA-256 e subir assets
+      - name: Subir assets
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ inputs.tag }}
         run: |
           cp downloads/NyxCord-Setup.exe .
-          sha256sum nyxcord.exe > nyxcord.exe.sha256
-          sha256sum NyxCord-Setup.exe > NyxCord-Setup.exe.sha256
-          cat nyxcord.exe.sha256 NyxCord-Setup.exe.sha256
           gh release upload "$TAG" \
             NyxCord-Setup.exe nyxcord.exe \
-            NyxCord-Setup.exe.sha256 nyxcord.exe.sha256 \
             --clobber
