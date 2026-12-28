@@ -11,8 +11,7 @@
 
 **Discord dengan caramu: kapsul kaca, neon ungu, dan animasi di mana-mana — benar-benar ringan.**
 
-[![Versi 0.8](https://img.shields.io/badge/versi-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 dalam pengembangan](https://img.shields.io/badge/0.9-dalam%20pengembangan-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versi 0.10.0](https://img.shields.io/badge/versi-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Lisensi PolyForm Noncommercial](https://img.shields.io/badge/lisensi-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -58,10 +57,7 @@ di dalam NyxCord.
   maksimum yang sebenarnya (hitam benar-benar `#000`).
 - **Gambar latar** terpisah untuk Pengaturan dan layar awal
   (menerima hingga 8K, dengan peringatan maksimum yang direkomendasikan 4K).
-- Warna kapsul otomatis dari tema atau manual, **neon di tepi** dengan
-  warna, mode RGB, dan kekuatan 0 hingga 200%, transparansi terpisah untuk Card dan
-  Pop-Up, serta blur yang dapat diatur pada card dan kapsul.
-- Margin kapsul yang dapat disesuaikan sambil menjaga semuanya tetap sejajar pada nilai apa pun.
+- Warna kapsul otomatis dari tema atau manual, **neon di tepi** dengan warna, mode RGB, dan kekuatan 0 hingga 200%, serta transparansi dan blur yang disederhanakan: hanya tiga kontrol — Transparansi, Blur latar, dan Margin kapsul.
 - Sekitar 10 bentuk ikon server dan **66 varian ikon
   aplikasi** (bawaan, warna, bendera negara, emoji, dan lainnya).
 - **Font khusus**: font Windows dan impor file
@@ -113,14 +109,6 @@ di dalam NyxCord.
 - **Fake Message**: edit tampilan pesan hanya di layar Anda, tanpa
   mengirim apa pun ke Discord.
 
-### Music Workspace
-
-- Tombol musik yang menggeser Discord ke kiri dan membawa workspace
-  musik dari kanan, dengan mini-player persisten dan status yang dipertahankan.
-- YouTube ramping di dalam klien: masuk Google, Beranda, pencarian, langganan,
-  riwayat, dan perpustakaan, 720p sebagai bawaan, 1080p dengan peringatan pemakaian, dan
-  mode audio saja agar tetap ringan.
-
 ### Bahasa
 
 - Fitur baru lahir diterjemahkan ke **semua bahasa aplikasi**
@@ -148,20 +136,8 @@ di dalam NyxCord.
   saat mengklik, simpan/muat tampilan dan tata letak, pesan di kanan,
   notifikasi akun lain, ikon bendera 202 negara dan
   wilayah, kaca berganti nama menjadi "Estilo iOS 28", dan animasi wobbly.
-
-## Dalam pengembangan: 0.9
-
-Pembaruan terbesar sejauh ini sedang dibangun:
-
-- Hanya tata letak NyxCord, dengan **semua layar didesain ulang** — bahkan yang terkecil —
-  dan Pengaturan yang ditata ulang, dengan tempat dan judul yang konsisten.
-- Animasi di benar-benar semuanya: tombol, hover, kategori, pop-up,
-  bisukan/bunyikan, profil — tidak ada transisi kering, sambil menjaga pemakaian
-  saat diam mendekati nol.
-- Music Workspace didesain ulang dan hanya dengan YouTube.
-- Perbaikan cache avatar, crossfade saat berganti server dan tab,
-  bilah judul khusus selalu hitam, dan editor tata letak yang kompatibel
-  dengan desain baru.
+- **0.9.1** — Antarmuka yang benar-benar baru, panel Rich Presence, pembaruan di dalam aplikasi, dan penginstal dalam 32 bahasa.
+- **0.10.0** — Music Workspace dihapus sepenuhnya (musik pindah ke aplikasi terpisah **NyxSong**, segera hadir); chat tidak lagi melompat ke atas atau membeku; kustomisasi kini tersimpan dengan benar; pop-up berita hanya muncul sekali; transparansi dan blur yang disederhanakan (tiga kontrol); pembaruan otomatis opsional yang mengunduh executable mandiri (sakelar di Tentang); mulai bersama Windows.
 
 ## Lisensi
 
