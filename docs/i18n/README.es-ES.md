@@ -11,8 +11,7 @@
 
 **Discord a tu manera: cápsulas de cristal, neón morado y animación en todo — ligero de verdad.**
 
-[![Versión 0.8](https://img.shields.io/badge/versi%C3%B3n-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 en desarrollo](https://img.shields.io/badge/0.9-en%20desarrollo-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versión 0.10.0](https://img.shields.io/badge/versi%C3%B3n-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licencia PolyForm Noncommercial](https://img.shields.io/badge/licencia-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -58,10 +57,7 @@ dentro de NyxCord.
   máximo de verdad (el negro es `#000` de verdad).
 - **Imagen de fondo** separada para los Ajustes y para la pantalla de inicio
   (admite hasta 8K, con aviso de máximo recomendado de 4K).
-- Color de las cápsulas automático según el tema o manual, **neón en los bordes** con
-  color, modo RGB e intensidad del 0 al 200 %, transparencia separada para Card y
-  Pop-Up y desenfoque regulable en las tarjetas y en las cápsulas.
-- Margen de las cápsulas ajustable manteniendo todo alineado con cualquier valor.
+- Color de las cápsulas automático según el tema o manual, **neón en los bordes** con color, modo RGB e intensidad de 0 a 200 %, y transparencia y desenfoque simplificados: solo tres controles — Transparencia, Desenfoque del fondo y Margen de las cápsulas.
 - Unas 10 formas de icono de servidor y **66 variantes de icono de la
   aplicación** (predeterminado, colores, banderas de países, emojis y más).
 - **Fuentes personalizadas**: fuentes de Windows e importación de archivos de
@@ -114,14 +110,6 @@ dentro de NyxCord.
 - **Fake Message**: edita la apariencia de un mensaje solo en tu pantalla, sin
   enviar nada a Discord.
 
-### Music Workspace
-
-- Botón de música que desliza Discord hacia la izquierda y trae el espacio de trabajo
-  de música desde la derecha, con minirreproductor persistente y estado conservado.
-- YouTube ligero dentro del cliente: inicio de sesión de Google, Inicio, búsqueda, suscripciones,
-  historial y biblioteca, 720p como predeterminado, 1080p con aviso de consumo y
-  modo solo audio para mantenerse ligero.
-
 ### Idiomas
 
 - Las funciones nuevas nacen traducidas a **todos los idiomas de la aplicación**
@@ -149,20 +137,8 @@ dentro de NyxCord.
   al hacer clic, guardar/cargar apariencia y diseño, mensajes a la derecha,
   notificaciones de otras cuentas, iconos de banderas de 202 países y
   territorios, cristal renombrado a «Estilo iOS 28» y animación wobbly.
-
-## En desarrollo: 0.9
-
-La mayor actualización hasta ahora está en construcción:
-
-- Solo diseño NyxCord, con **todas las pantallas rediseñadas** —hasta las más pequeñas—
-  y Ajustes reorganizados, con lugares y títulos coherentes.
-- Animación en absolutamente todo: botones, hover, categorías, pop-ups,
-  silenciar/activar, perfil; ninguna transición seca, manteniendo el consumo
-  en reposo cerca de cero.
-- Music Workspace rediseñado y solo con YouTube.
-- Correcciones de caché de avatares, crossfade al cambiar de servidor y pestaña,
-  barra de título personalizada siempre negra y editor de diseños compatible
-  con el nuevo diseño.
+- **0.9.1** — Interfaz completamente nueva, panel de Rich Presence, actualizaciones dentro de la aplicación e instalador en 32 idiomas.
+- **0.10.0** — Music Workspace eliminado por completo (la música pasa a la aplicación separada **NyxSong**, próximamente); el chat ya no salta hacia arriba ni se congela; las personalizaciones ahora se guardan bien; las ventanas emergentes de novedades aparecen solo una vez; transparencia y desenfoque simplificados (tres controles); actualizaciones automáticas opcionales que descargan el ejecutable suelto (interruptor en Acerca de); iniciar con Windows.
 
 ## Licencia
 
