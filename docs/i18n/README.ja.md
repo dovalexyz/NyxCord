@@ -11,8 +11,7 @@
 
 **Discordをあなたの思い通りに：ガラスのカプセル、紫のneon、そしてあらゆる場所のアニメーション — 本当に軽量です。**
 
-[![バージョン 0.8](https://img.shields.io/badge/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 開発中](https://img.shields.io/badge/0.9-%E9%96%8B%E7%99%BA%E4%B8%AD-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![バージョン 0.10.0](https://img.shields.io/badge/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![ライセンス PolyForm Noncommercial](https://img.shields.io/badge/%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -53,10 +52,7 @@ NitroなどのDiscordの有料機能は引き続きDiscordによって販売さ�
   斜め、縦、横の方向に対応し、本当の最大色まで使えます（黒は本当に`#000`です）。
 - 設定画面とホーム画面で別々に設定できる**背景画像**
   （最大8Kまで対応、推奨上限は4Kという注意書き付き）。
-- テーマに合わせた自動または手動のカプセル色、色・RGBモード・0〜200%の強さを
-  調整できる**縁のneon**、CardとPop-Upで別々の透明度、そしてカードと
-  カプセルの調整可能なぼかし。
-- どんな値でもすべてが揃ったままになる、調整可能なカプセルの余白。
+- カプセルの色はテーマから自動または手動、色・RGBモード・0〜200%の強さを持つ**縁のネオン**、そしてシンプルになった透明度とぼかし：コントロールは3つだけ — 透明度、背景のぼかし、カプセルの余白。
 - 約10種類のサーバーアイコンの形と、**66種類のアプリのアイコンバリエーション**
   （デフォルト、色、国の旗、絵文字など）。
 - **カスタムフォント**：Windowsのフォントとフォントファイルのインポート、
@@ -108,14 +104,6 @@ NitroなどのDiscordの有料機能は引き続きDiscordによって販売さ�
 - **Fake Message**：Discordに何も送信せず、自分の画面上だけでメッセージの
   見た目を編集できます。
 
-### Music Workspace
-
-- Discordを左へスライドさせ、右から音楽ワークスペースを持ってくる音楽ボタン。
-  永続的なミニプレーヤーと保持される状態を備えています。
-- クライアント内の軽量なYouTube：Googleログイン、ホーム、検索、登録チャンネル、
-  履歴、ライブラリ、デフォルトは720p、1080pには消費量の注意書きがあり、
-  軽くするための音声のみモードもあります。
-
 ### 言語
 
 - 新機能は同じバージョンで**アプリのすべての言語**に翻訳されて登場し、
@@ -143,19 +131,8 @@ NitroなどのDiscordの有料機能は引き続きDiscordによって販売さ�
   bloop、外観とレイアウトの保存・読み込み、右側のメッセージ、
   他のアカウントの通知、202の国と地域の旗アイコン、
   「Estilo iOS 28」へ改名されたガラス、そしてwobblyアニメーション。
-
-## 開発中：0.9
-
-これまでで最大のアップデートが構築されています：
-
-- NyxCordレイアウトのみで、**すべての画面が再設計**されます — 最も小さいものまで —
-  そして設定は、場所とタイトルが一貫するように再編成されます。
-- 絶対にあらゆる場所のアニメーション：ボタン、hover、カテゴリ、ポップアップ、
-  ミュート／ミュート解除、プロフィール — 乾いた遷移は一切なく、アイドル時の
-  消費はほぼゼロに保たれます。
-- 再設計され、YouTubeのみになったMusic Workspace。
-- アバターキャッシュの修正、サーバーとタブの切り替え時のクロスフェード、
-  常に黒いカスタムタイトルバー、そして新しいデザインに対応したレイアウトエディター。
+- **0.9.1** — 完全に新しいインターフェース、Rich Presenceパネル、アプリ内アップデート、32言語対応のインストーラー。
+- **0.10.0** — Music Workspaceを完全に削除（音楽は別アプリ**NyxSong**へ、近日公開）；チャットが勝手に上へ跳んだり固まったりしなくなりました；カスタマイズが正しく保存されるようになりました；新着ポップアップは1回だけ表示；透明度とぼかしをシンプル化（3つのコントロール）；単体実行ファイルをダウンロードする任意の自動アップデート（「情報」のトグル）；Windowsと同時に起動。
 
 ## ライセンス
 
