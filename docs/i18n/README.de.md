@@ -11,8 +11,7 @@
 
 **Discord auf deine Art: Glaskapseln, lila Neon und Animation überall — wirklich leicht.**
 
-[![Version 0.8](https://img.shields.io/badge/version-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 in Entwicklung](https://img.shields.io/badge/0.9-in%20Entwicklung-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Version 0.10.0](https://img.shields.io/badge/version-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Lizenz PolyForm Noncommercial](https://img.shields.io/badge/lizenz-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -59,10 +58,7 @@ nichts abgerechnet.
   `#000`).
 - **Hintergrundbild** getrennt für die Einstellungen und den Startbildschirm
   (bis 8K, mit Hinweis auf das empfohlene Maximum von 4K).
-- Kapselfarbe automatisch nach Theme oder manuell, **Neon an den Rändern**
-  mit Farbe, RGB-Modus und Stärke von 0 bis 200 %, getrennte Transparenz
-  für Card und Pop-Up und einstellbare Unschärfe bei Cards und Kapseln.
-- Einstellbarer Kapselabstand, wobei bei jedem Wert alles ausgerichtet bleibt.
+- Kapselfarbe automatisch nach Theme oder manuell, **Neon an den Rändern** mit Farbe, RGB-Modus und Stärke von 0 bis 200 % sowie vereinfachte Transparenz und Unschärfe: nur drei Regler — Transparenz, Hintergrundunschärfe und Kapselabstand.
 - Rund 10 Formen für Serversymbole und **66 Varianten des App-Symbols**
   (Standard, Farben, Länderflaggen, Emojis und mehr).
 - **Eigene Schriftarten**: Windows-Schriftarten und Import einer
@@ -118,14 +114,6 @@ nichts abgerechnet.
 - **Fake Message**: Ändere das Aussehen einer Nachricht nur auf deinem
   Bildschirm, ohne etwas an Discord zu senden.
 
-### Music Workspace
-
-- Musik-Button, der Discord nach links schiebt und den Musik-Workspace
-  von rechts hereinbringt, mit dauerhaftem Mini-Player und erhaltenem Zustand.
-- Schlankes YouTube im Client: Google-Login, Home, Suche, Abos, Verlauf
-  und Bibliothek, 720p als Standard, 1080p mit Verbrauchshinweis und
-  Nur-Audio-Modus, damit es leicht bleibt.
-
 ### Sprachen
 
 - Neue Funktionen erscheinen in derselben Version übersetzt in **alle
@@ -155,21 +143,8 @@ nichts abgerechnet.
   Klicken, Aussehen und Layout speichern/laden, Nachrichten rechts,
   Benachrichtigungen anderer Konten, Flaggen-Symbole von 202 Ländern und
   Gebieten, Glas in „Estilo iOS 28“ umbenannt und wobbly-Animation.
-
-## In Entwicklung: 0.9
-
-Das bisher größte Update wird gerade gebaut:
-
-- Nur noch NyxCord-Layout, mit **allen Bildschirmen neu gestaltet** — bis
-  zu den kleinsten — und neu organisierten Einstellungen, mit stimmigen
-  Plätzen und Titeln.
-- Animation bei absolut allem: Buttons, Hover, Kategorien, Pop-ups,
-  Stummschalten/Aufheben, Profil — kein trockener Übergang, bei weiterhin
-  fast null Verbrauch im Leerlauf.
-- Neu gestalteter Music Workspace, nur mit YouTube.
-- Korrekturen beim Avatar-Cache, Crossfade beim Wechsel von Server und
-  Tab, immer schwarze eigene Titelleiste und Layout-Editor, der mit dem
-  neuen Design kompatibel ist.
+- **0.9.1** — Komplett neue Oberfläche, Rich-Presence-Panel, Updates in der App und ein Installer in 32 Sprachen.
+- **0.10.0** — Music Workspace komplett entfernt (Musik zieht in die separate **NyxSong**-App um, demnächst); der Chat springt nicht mehr nach oben und friert nicht mehr ein; Anpassungen werden jetzt richtig gespeichert; Neuigkeiten-Pop-ups erscheinen nur einmal; vereinfachte Transparenz und Unschärfe (drei Regler); optionale automatische Updates, die die eigenständige ausführbare Datei herunterladen (Schalter in „Über“); mit Windows starten.
 
 ## Lizenz
 
