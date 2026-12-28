@@ -23,19 +23,21 @@
 
 ## 📸 Pratinjau
 
+🎨 **Jadikan milikmu: sesuaikan tema, warna, dan antarmuka dengan caramu.**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Teman" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Layar utama" width="100%">
 
-<em>Teman</em>
+<em>Layar utama</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Server" width="100%">
 
 <em>Server</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Tentang" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Pengaturan" width="80%">
 
-<em>Tentang</em>
+<em>Pengaturan</em>
 
 </div>
 

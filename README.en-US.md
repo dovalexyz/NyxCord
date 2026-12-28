@@ -23,19 +23,21 @@
 
 ## 📸 Previews
 
+🎨 **Make it yours: personalize the theme, colors and interface your way.**
+
 <div align="center">
 
-<img src="assets/preview/amigos.png" alt="NyxCord — Friends" width="100%">
+<img src="assets/preview/amigos.png" alt="NyxCord — Home screen" width="100%">
 
-<em>Friends</em>
+<em>Home screen</em>
 
 <img src="assets/preview/servidor.png" alt="NyxCord — Server" width="100%">
 
 <em>Server</em>
 
-<img src="assets/preview/sobre.png" alt="NyxCord — About" width="80%">
+<img src="assets/preview/sobre.png" alt="NyxCord — Settings" width="80%">
 
-<em>About</em>
+<em>Settings</em>
 
 </div>
 

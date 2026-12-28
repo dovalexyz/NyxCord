@@ -23,19 +23,21 @@
 
 ## 📸 プレビュー
 
+🎨 **自分好みにカスタマイズ：テーマも色もインターフェースも、あなたの自由です。**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — フレンド" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — ホーム画面" width="100%">
 
-<em>フレンド</em>
+<em>ホーム画面</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — サーバー" width="100%">
 
 <em>サーバー</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — 概要" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — 設定" width="80%">
 
-<em>概要</em>
+<em>設定</em>
 
 </div>
 

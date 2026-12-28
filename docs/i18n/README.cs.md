@@ -23,19 +23,21 @@
 
 ## 📸 Náhledy
 
+🎨 **Přizpůsob si to po svém: téma, barvy i rozhraní jsou na tobě.**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Přátelé" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Domovská obrazovka" width="100%">
 
-<em>Přátelé</em>
+<em>Domovská obrazovka</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Server" width="100%">
 
 <em>Server</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — O aplikaci" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Nastavení" width="80%">
 
-<em>O aplikaci</em>
+<em>Nastavení</em>
 
 </div>
 

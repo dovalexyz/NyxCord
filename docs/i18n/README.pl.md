@@ -23,19 +23,21 @@
 
 ## 📸 Podgląd
 
+🎨 **Dostosuj po swojemu: motyw, kolory i interfejs wybierasz ty.**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Znajomi" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Ekran główny" width="100%">
 
-<em>Znajomi</em>
+<em>Ekran główny</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Serwer" width="100%">
 
 <em>Serwer</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Informacje" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Ustawienia" width="80%">
 
-<em>Informacje</em>
+<em>Ustawienia</em>
 
 </div>
 

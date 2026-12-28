@@ -23,19 +23,21 @@
 
 ## 📸 Преглед
 
+🎨 **Направи го по свой вкус: персонализирай темата, цветовете и интерфейса.**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Приятели" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Начален екран" width="100%">
 
-<em>Приятели</em>
+<em>Начален екран</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Сървър" width="100%">
 
 <em>Сървър</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — За" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Настройки" width="80%">
 
-<em>За</em>
+<em>Настройки</em>
 
 </div>
 

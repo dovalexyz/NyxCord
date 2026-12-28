@@ -23,19 +23,21 @@
 
 ## 📸 Voorbeelden
 
+🎨 **Maak het van jou: personaliseer thema, kleuren en interface op jouw manier.**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Vrienden" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Startscherm" width="100%">
 
-<em>Vrienden</em>
+<em>Startscherm</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Server" width="100%">
 
 <em>Server</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Over" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Instellingen" width="80%">
 
-<em>Over</em>
+<em>Instellingen</em>
 
 </div>
 

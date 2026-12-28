@@ -23,19 +23,21 @@
 
 ## 📸 미리보기
 
+🎨 **내 방식대로 꾸미세요: 테마, 색상, 인터페이스 모두 자유롭게 맞춤 설정할 수 있습니다.**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — 친구" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — 홈 화면" width="100%">
 
-<em>친구</em>
+<em>홈 화면</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — 서버" width="100%">
 
 <em>서버</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — 정보" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — 설정" width="80%">
 
-<em>정보</em>
+<em>설정</em>
 
 </div>
 

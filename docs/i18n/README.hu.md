@@ -23,19 +23,21 @@
 
 ## 📸 Előnézet
 
+🎨 **Tedd a magadévá: szabd testre a témát, a színeket és a felületet a saját ízlésed szerint.**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Barátok" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Kezdőképernyő" width="100%">
 
-<em>Barátok</em>
+<em>Kezdőképernyő</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Szerver" width="100%">
 
 <em>Szerver</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Névjegy" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Beállítások" width="80%">
 
-<em>Névjegy</em>
+<em>Beállítások</em>
 
 </div>
 

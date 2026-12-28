@@ -23,19 +23,21 @@
 
 ## 📸 ตัวอย่าง
 
+🎨 **ปรับแต่งในแบบของคุณ: ธีม สี และอินเทอร์เฟซ เลือกได้ตามใจคุณ**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — เพื่อน" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — หน้าจอหลัก" width="100%">
 
-<em>เพื่อน</em>
+<em>หน้าจอหลัก</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — เซิร์ฟเวอร์" width="100%">
 
 <em>เซิร์ฟเวอร์</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — เกี่ยวกับ" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — การตั้งค่า" width="80%">
 
-<em>เกี่ยวกับ</em>
+<em>การตั้งค่า</em>
 
 </div>
 

@@ -23,19 +23,21 @@
 
 ## 📸 Προεπισκοπήσεις
 
+🎨 **Κάν' το δικό σου: προσάρμοσε θέμα, χρώματα και διεπαφή όπως θέλεις.**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Φίλοι" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Αρχική οθόνη" width="100%">
 
-<em>Φίλοι</em>
+<em>Αρχική οθόνη</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Διακομιστής" width="100%">
 
 <em>Διακομιστής</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Σχετικά" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Ρυθμίσεις" width="80%">
 
-<em>Σχετικά</em>
+<em>Ρυθμίσεις</em>
 
 </div>
 

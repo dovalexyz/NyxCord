@@ -23,19 +23,21 @@
 
 ## 📸 Xem trước
 
+🎨 **Tùy chỉnh theo cách của bạn: chủ đề, màu sắc và giao diện do bạn quyết định.**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Bạn bè" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Màn hình chính" width="100%">
 
-<em>Bạn bè</em>
+<em>Màn hình chính</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Máy chủ" width="100%">
 
 <em>Máy chủ</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Giới thiệu" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Cài đặt" width="80%">
 
-<em>Giới thiệu</em>
+<em>Cài đặt</em>
 
 </div>
 

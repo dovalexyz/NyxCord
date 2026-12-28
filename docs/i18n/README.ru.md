@@ -23,19 +23,21 @@
 
 ## 📸 Предпросмотр
 
+🎨 **Настрой под себя: тема, цвета и интерфейс — выбираешь ты.**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Друзья" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Главный экран" width="100%">
 
-<em>Друзья</em>
+<em>Главный экран</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Сервер" width="100%">
 
 <em>Сервер</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — О программе" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Настройки" width="80%">
 
-<em>О программе</em>
+<em>Настройки</em>
 
 </div>
 

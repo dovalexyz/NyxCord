@@ -23,19 +23,21 @@
 
 ## 📸 Pregled
 
+🎨 **Prilagodi po svome: tema, boje i sučelje biraš ti.**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Prijatelji" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Početni zaslon" width="100%">
 
-<em>Prijatelji</em>
+<em>Početni zaslon</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Poslužitelj" width="100%">
 
 <em>Poslužitelj</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — O aplikaciji" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Postavke" width="80%">
 
-<em>O aplikaciji</em>
+<em>Postavke</em>
 
 </div>
 

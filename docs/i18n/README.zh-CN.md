@@ -23,19 +23,21 @@
 
 ## 📸 预览
 
+🎨 **按你的方式定制：主题、颜色和界面都由你决定。**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — 好友" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — 主屏幕" width="100%">
 
-<em>好友</em>
+<em>主屏幕</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — 服务器" width="100%">
 
 <em>服务器</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — 关于" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — 设置" width="80%">
 
-<em>关于</em>
+<em>设置</em>
 
 </div>
 

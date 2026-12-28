@@ -23,19 +23,21 @@
 
 ## 📸 Anteprime
 
+🎨 **Personalizzalo a modo tuo: tema, colori e interfaccia li scegli tu.**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Amici" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Schermata iniziale" width="100%">
 
-<em>Amici</em>
+<em>Schermata iniziale</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Server" width="100%">
 
 <em>Server</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Informazioni" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Impostazioni" width="80%">
 
-<em>Informazioni</em>
+<em>Impostazioni</em>
 
 </div>
 

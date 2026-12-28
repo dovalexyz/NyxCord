@@ -23,19 +23,21 @@
 
 ## 📸 Peržiūra
 
+🎨 **Padaryk savaip: pritaikyk temą, spalvas ir sąsają pagal savo skonį.**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Draugai" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Pradžios ekranas" width="100%">
 
-<em>Draugai</em>
+<em>Pradžios ekranas</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Serveris" width="100%">
 
 <em>Serveris</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Apie" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Nustatymai" width="80%">
 
-<em>Apie</em>
+<em>Nustatymai</em>
 
 </div>
 

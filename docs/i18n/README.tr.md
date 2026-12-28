@@ -23,19 +23,21 @@
 
 ## 📸 Önizlemeler
 
+🎨 **Kendi tarzına göre kişiselleştir: tema, renkler ve arayüz tamamen sana kalmış.**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Arkadaşlar" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Ana ekran" width="100%">
 
-<em>Arkadaşlar</em>
+<em>Ana ekran</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Sunucu" width="100%">
 
 <em>Sunucu</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Hakkında" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Ayarlar" width="80%">
 
-<em>Hakkında</em>
+<em>Ayarlar</em>
 
 </div>
 

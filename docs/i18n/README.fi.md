@@ -23,19 +23,21 @@
 
 ## 📸 Esikatselu
 
+🎨 **Tee siitä omasi: mukauta teema, värit ja käyttöliittymä tyylisi mukaan.**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Kaverit" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Aloitusnäyttö" width="100%">
 
-<em>Kaverit</em>
+<em>Aloitusnäyttö</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Palvelin" width="100%">
 
 <em>Palvelin</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Tietoja" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Asetukset" width="80%">
 
-<em>Tietoja</em>
+<em>Asetukset</em>
 
 </div>
 

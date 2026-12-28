@@ -23,19 +23,21 @@
 
 ## 📸 Förhandsvisning
 
+🎨 **Gör det till ditt eget: anpassa tema, färger och gränssnitt på ditt sätt.**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Vänner" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — Startskärm" width="100%">
 
-<em>Vänner</em>
+<em>Startskärm</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Server" width="100%">
 
 <em>Server</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Om" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — Inställningar" width="80%">
 
-<em>Om</em>
+<em>Inställningar</em>
 
 </div>
 

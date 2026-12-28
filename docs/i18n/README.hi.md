@@ -23,19 +23,21 @@
 
 ## 📸 झलक
 
+🎨 **इसे अपने तरीके से सजाएँ: थीम, रंग और इंटरफ़ेस आप खुद चुनें।**
+
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — दोस्त" width="100%">
+<img src="../../assets/preview/amigos.png" alt="NyxCord — होम स्क्रीन" width="100%">
 
-<em>दोस्त</em>
+<em>होम स्क्रीन</em>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — सर्वर" width="100%">
 
 <em>सर्वर</em>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — बारे में" width="80%">
+<img src="../../assets/preview/sobre.png" alt="NyxCord — सेटिंग्स" width="80%">
 
-<em>बारे में</em>
+<em>सेटिंग्स</em>
 
 </div>
 
