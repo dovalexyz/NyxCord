@@ -11,8 +11,7 @@
 
 **Discord à votre façon : capsules de verre, néon violet et animation partout — vraiment léger.**
 
-[![Version 0.8](https://img.shields.io/badge/version-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 en développement](https://img.shields.io/badge/0.9-en%20d%C3%A9veloppement-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Version 0.10.0](https://img.shields.io/badge/version-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licence PolyForm Noncommercial](https://img.shields.io/badge/licence-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -58,10 +57,7 @@ dans NyxCord.
   maximale pour de vrai (le noir, c'est vraiment `#000`).
 - **Image de fond** séparée pour les Paramètres et pour l'écran d'accueil
   (accepte jusqu'à 8K, avec un avertissement de maximum recommandé de 4K).
-- Couleur des capsules automatique selon le thème ou manuelle, **néon sur les bords** avec
-  couleur, mode RGB et intensité de 0 à 200 %, transparence séparée pour Card et
-  Pop-Up et flou réglable sur les cartes et les capsules.
-- Marge des capsules ajustable en gardant tout aligné quelle que soit la valeur.
+- Couleur des capsules automatique selon le thème ou manuelle, **néon sur les bords** avec couleur, mode RGB et intensité de 0 à 200 %, et transparence et flou simplifiés : seulement trois réglages — Transparence, Flou de l'arrière-plan et Marge des capsules.
 - Environ 10 formes d'icône de serveur et **66 variantes d'icône de
   l'application** (par défaut, couleurs, drapeaux de pays, emojis et plus).
 - **Polices personnalisées** : polices Windows et importation de fichier de
@@ -114,14 +110,6 @@ dans NyxCord.
 - **Fake Message** : modifiez l'apparence d'un message uniquement sur votre écran, sans
   rien envoyer à Discord.
 
-### Music Workspace
-
-- Bouton musique qui fait glisser Discord vers la gauche et amène l'espace de travail
-  musical depuis la droite, avec mini-lecteur persistant et état conservé.
-- YouTube allégé dans le client : connexion Google, Accueil, recherche, abonnements,
-  historique et bibliothèque, 720p par défaut, 1080p avec avertissement de consommation et
-  mode audio seul pour rester léger.
-
 ### Langues
 
 - Les nouvelles fonctions naissent traduites dans **toutes les langues de l'application**
@@ -149,20 +137,8 @@ dans NyxCord.
   au clic, enregistrer/charger apparence et mise en page, messages à droite,
   notifications d'autres comptes, icônes de drapeaux de 202 pays et
   territoires, verre renommé « Estilo iOS 28 » et animation wobbly.
-
-## En développement : 0.9
-
-La plus grande mise à jour jusqu'ici est en cours de construction :
-
-- Mise en page NyxCord uniquement, avec **tous les écrans repensés** — même les plus petits —
-  et Paramètres réorganisés, avec des emplacements et des titres cohérents.
-- Animation sur absolument tout : boutons, hover, catégories, pop-ups,
-  couper/rétablir le son, profil — aucune transition sèche, en gardant la consommation
-  au repos proche de zéro.
-- Music Workspace repensé et uniquement avec YouTube.
-- Corrections du cache d'avatars, crossfade lors du changement de serveur et d'onglet,
-  barre de titre personnalisée toujours noire et éditeur de mises en page compatible
-  avec le nouveau design.
+- **0.9.1** — Interface entièrement nouvelle, panneau Rich Presence, mises à jour dans l'application et installateur en 32 langues.
+- **0.10.0** — Music Workspace entièrement supprimé (la musique passe dans l'application séparée **NyxSong**, bientôt) ; le chat ne remonte plus tout seul et ne gèle plus ; les personnalisations s'enregistrent désormais correctement ; les fenêtres de nouveautés n'apparaissent qu'une fois ; transparence et flou simplifiés (trois réglages) ; mises à jour automatiques optionnelles téléchargeant l'exécutable autonome (interrupteur dans À propos) ; démarrage avec Windows.
 
 ## Licence
 
