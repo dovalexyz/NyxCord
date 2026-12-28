@@ -11,8 +11,7 @@
 
 **Discord na tvoj način: staklene kapsule, ljubičasti neon i animacija posvuda — stvarno lagan.**
 
-[![Verzija 0.8](https://img.shields.io/badge/verzija-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 u razvoju](https://img.shields.io/badge/0.9-u%20razvoju-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Verzija 0.10.0](https://img.shields.io/badge/verzija-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licenca PolyForm Noncommercial](https://img.shields.io/badge/licenca-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -58,11 +57,7 @@ NyxCorda.
   maksimalnom bojom (crna je stvarno `#000`).
 - **Pozadinska slika** odvojena za Postavke i početni zaslon (prima do 8K,
   s upozorenjem o preporučenom maksimumu od 4K).
-- Boja kapsula automatska po temi ili ručna, **neon na rubovima** s bojom,
-  RGB načinom i snagom od 0 do 200%, odvojena prozirnost za Card i Pop-Up
-  te podesiv blur na karticama i kapsulama.
-- Podesiva margina kapsula, uz zadržavanje poravnanja pri svakoj
-  vrijednosti.
+- Boja kapsula automatski iz teme ili ručno, **neon na rubovima** s bojom, RGB načinom i jačinom od 0 do 200 % te pojednostavljena prozirnost i zamućenje: samo tri kontrole — Prozirnost, Zamućenje pozadine i Margina kapsula.
 - Oko 10 oblika ikone servera i **66 varijanti ikone aplikacije**
   (zadana, boje, zastave država, emojiji i više).
 - **Prilagođeni fontovi**: Windows fontovi i uvoz datoteke fonta, plus
@@ -121,14 +116,6 @@ NyxCorda.
 - **Fake Message**: uredi izgled poruke samo na svom zaslonu, bez slanja
   ičega Discordu.
 
-### Music Workspace
-
-- Gumb za glazbu koji klizi Discord ulijevo i dovodi glazbeni workspace
-  zdesna, s trajnim mini-playerom i očuvanim stanjem.
-- Osiromašeni YouTube unutar klijenta: Google prijava, Home, pretraživanje,
-  pretplate, povijest i knjižnica, 720p kao zadano, 1080p s upozorenjem o
-  potrošnji i način samo zvuk da ostane lagano.
-
 ### Jezici
 
 - Nove funkcije rađaju se prevedene na **sve jezike aplikacije** u istoj
@@ -156,21 +143,8 @@ NyxCorda.
   kliku, spremanje/učitavanje izgleda i layouta, poruke desno, obavijesti s
   drugih računa, ikone zastava 202 države i teritorija, staklo preimenovano
   u „Estilo iOS 28” i wobbly animacija.
-
-## U razvoju: 0.9
-
-Najveće ažuriranje dosad se gradi:
-
-- Samo NyxCord layout, sa **svim zaslonima redizajniranima** — čak i
-  najmanjima — i reorganiziranim Postavkama, s koherentnim mjestima i
-  naslovima.
-- Animacija apsolutno posvuda: gumbi, hover, kategorije, pop-upovi,
-  utišavanje/odutišavanje, profil — nijedan suhi prijelaz, uz održavanje
-  potrošnje u mirovanju blizu nule.
-- Music Workspace redizajniran i samo s YouTubeom.
-- Ispravci cachea avatara, crossfade pri promjeni servera i kartice,
-  prilagođena naslovna traka uvijek crna i uređivač layouta kompatibilan s
-  novim dizajnom.
+- **0.9.1** — Potpuno novo sučelje, ploča Rich Presence, ažuriranja u aplikaciji i instalacijski program na 32 jezika.
+- **0.10.0** — Music Workspace potpuno uklonjen (glazba prelazi u zasebnu aplikaciju **NyxSong**, uskoro); chat više ne skače gore niti se smrzava; prilagodbe se sada ispravno spremaju; skočni prozori s novostima prikazuju se samo jednom; pojednostavljena prozirnost i zamućenje (tri kontrole); neobavezna automatska ažuriranja koja preuzimaju samostalnu izvršnu datoteku (prekidač u odjeljku O aplikaciji); pokretanje s Windowsima.
 
 ## Licenca
 
