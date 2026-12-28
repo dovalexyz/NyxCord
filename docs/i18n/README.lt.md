@@ -11,8 +11,7 @@
 
 **Discord tavo būdu: stiklinės kapsulės, violetinis neonas ir animacija visur — tikrai lengvas.**
 
-[![Versija 0.8](https://img.shields.io/badge/versija-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 kuriama](https://img.shields.io/badge/0.9-kuriama-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versija 0.10.0](https://img.shields.io/badge/versija-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![PolyForm Noncommercial licencija](https://img.shields.io/badge/licencija-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -58,10 +57,7 @@ niekas neapmokestinama.
   spalva (juoda tikrai yra `#000`).
 - **Fono paveikslėlis** atskiras Nustatymams ir pradžios ekranui
   (priima iki 8K, su įspėjimu apie rekomenduojamą maksimumą 4K).
-- Kapsulių spalva automatiškai pagal temą arba rankiniu būdu, **neonas kraštuose** su
-  spalva, RGB režimu ir stiprumu nuo 0 iki 200%, atskiras skaidrumas Card ir
-  Pop-Up bei reguliuojamas suliejimas kortelėse ir kapsulėse.
-- Reguliuojama kapsulių paraštė, išlaikanti viską lygiuotą esant bet kokiai vertei.
+- Kapsulių spalva automatiškai iš temos arba rankiniu būdu, **neonas kraštuose** su spalva, RGB režimu ir stiprumu nuo 0 iki 200 %, bei supaprastintas skaidrumas ir suliejimas: tik trys valdikliai — Skaidrumas, Fono suliejimas ir Kapsulių paraštė.
 - Apie 10 serverio piktogramos formų ir **66 programos piktogramos variantai**
   (numatytoji, spalvos, šalių vėliavos, emodžiai ir dar daugiau).
 - **Pritaikomi šriftai**: Windows šriftai ir šrifto failo importavimas,
@@ -113,14 +109,6 @@ niekas neapmokestinama.
 - **Fake Message**: redaguok žinutės išvaizdą tik savo ekrane, nieko nesiųsdamas
   į Discord.
 
-### Music Workspace
-
-- Muzikos mygtukas, kuris paslenka Discord į kairę ir atneša muzikos darbo erdvę
-  iš dešinės, su nuolatiniu mini grotuvu ir išsaugota būsena.
-- Lengvas YouTube kliento viduje: Google prisijungimas, Pradžia, paieška, prenumeratos,
-  istorija ir biblioteka, 720p numatytai, 1080p su įspėjimu apie suvartojimą ir
-  tik garso režimas, kad liktų lengvas.
-
 ### Kalbos
 
 - Naujos funkcijos gimsta išverstos į **visas programos kalbas**
@@ -148,20 +136,8 @@ niekas neapmokestinama.
   paspaudus, išvaizdos ir išdėstymo išsaugojimas/įkėlimas, žinutės dešinėje,
   kitų paskyrų pranešimai, 202 šalių ir teritorijų vėliavų piktogramos,
   stiklas pervadintas į „Estilo iOS 28“ ir wobbly animacija.
-
-## Kuriama: 0.9
-
-Didžiausias atnaujinimas iki šiol kuriamas:
-
-- Tik NyxCord išdėstymas, su **visais ekranais perdarytais** — net mažiausiais —
-  ir pertvarkytais Nustatymais, su nuosekliomis vietomis ir pavadinimais.
-- Animacija absoliučiai visame kame: mygtukai, hover, kategorijos, pop-up langai,
-  nutildymas/įgarsinimas, profilis — jokio sauso perėjimo, išlaikant suvartojimą
-  ramybėje arti nulio.
-- Music Workspace perdarytas ir tik su YouTube.
-- Avatarų talpyklos pataisymai, crossfade keičiant serverį ir skirtuką,
-  pritaikoma pavadinimo juosta visada juoda ir išdėstymų redaktorius, suderinamas
-  su nauju dizainu.
+- **0.9.1** — Visiškai nauja sąsaja, Rich Presence skydelis, atnaujinimai programoje ir diegimo programa 32 kalbomis.
+- **0.10.0** — Music Workspace visiškai pašalintas (muzika keliasi į atskirą **NyxSong** programą, netrukus); pokalbis nebešoka į viršų ir nebeužšąla; pritaikymai dabar išsaugomi teisingai; naujienų iššokantys langai rodomi tik kartą; supaprastintas skaidrumas ir suliejimas (trys valdikliai); neprivalomi automatiniai atnaujinimai, atsisiunčiantys savarankišką vykdomąjį failą (jungiklis skiltyje Apie); paleidimas su Windows.
 
 ## Licencija
 
