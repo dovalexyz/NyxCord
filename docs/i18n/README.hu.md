@@ -11,8 +11,7 @@
 
 **A Discord a te módodon: üvegkapszulák, lila neon és animáció mindenhol — igazán könnyű.**
 
-[![0.8 verzió](https://img.shields.io/badge/verzi%C3%B3-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 fejlesztés alatt](https://img.shields.io/badge/0.9-fejleszt%C3%A9s%20alatt-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![0.10.0 verzió](https://img.shields.io/badge/verzi%C3%B3-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![PolyForm Noncommercial licenc](https://img.shields.io/badge/licenc-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -59,11 +58,7 @@ vezet, a NyxCord-on belül semmit nem számolnak fel.
   igazi maximális színnel (a fekete tényleg `#000`).
 - **Háttérkép** külön a Beállításokhoz és a kezdőképernyőhöz (akár 8K-t is
   fogad, 4K ajánlott maximumra figyelmeztetve).
-- Kapszulák színe automatikusan a témából vagy kézzel, **neon a széleken**
-  színnel, RGB móddal és 0-tól 200%-ig terjedő erősséggel, külön
-  átlátszóság Cardhoz és Pop-Uphoz, valamint állítható blur a kártyákon és
-  kapszulákon.
-- Állítható kapszulamargó, minden értéknél megőrizve az igazítást.
+- Kapszulák színe automatikusan a témából vagy kézzel, **neon a széleken** színnel, RGB móddal és 0–200%-os erősséggel, valamint egyszerűsített átlátszóság és elmosás: csak három vezérlő — Átlátszóság, Háttér elmosása és Kapszulák margója.
 - Körülbelül 10 szerverikon-forma és **66 alkalmazásikon-változat**
   (alapértelmezett, színek, országzászlók, emojik és még több).
 - **Egyéni betűtípusok**: Windows betűtípusok és betűtípusfájl importálása,
@@ -120,14 +115,6 @@ vezet, a NyxCord-on belül semmit nem számolnak fel.
 - **Fake Message**: szerkeszd egy üzenet megjelenését csak a saját
   képernyődön, anélkül, hogy bármit elküldenél a Discordnak.
 
-### Music Workspace
-
-- Zene gomb, amely balra csúsztatja a Discordot és jobbról behozza a zenei
-  workspace-t, állandó mini-playerrel és megőrzött állapottal.
-- Karcsúsított YouTube a kliensen belül: Google bejelentkezés, Home,
-  keresés, feliratkozások, előzmények és könyvtár, 720p alapértelmezettként,
-  1080p fogyasztási figyelmeztetéssel és csak hang mód a könnyűségért.
-
 ### Nyelvek
 
 - Az új funkciók **az alkalmazás összes nyelvére** lefordítva születnek
@@ -156,21 +143,8 @@ vezet, a NyxCord-on belül semmit nem számolnak fel.
   kattintáskor, megjelenés és elrendezés mentése/betöltése, üzenetek
   jobbra, értesítések más fiókokról, 202 ország és terület zászlóikonjai,
   üveg átnevezve „Estilo iOS 28”-ra és wobbly animáció.
-
-## Fejlesztés alatt: 0.9
-
-Az eddigi legnagyobb frissítés készül:
-
-- Csak NyxCord elrendezés, **minden képernyő újratervezve** — még a
-  legkisebbek is — és átszervezett Beállítások, koherens helyekkel és
-  címekkel.
-- Animáció abszolút mindenhol: gombok, hover, kategóriák, pop-upok,
-  némítás/feloldás, profil — egyetlen száraz átmenet sem, miközben a
-  nyugalmi fogyasztás nulla közelében marad.
-- Music Workspace újratervezve és csak YouTube-bal.
-- Avatar cache javítások, crossfade szerver- és lapváltáskor, egyéni
-  címsor mindig feketén és az új designnal kompatibilis
-  elrendezésszerkesztő.
+- **0.9.1** — Teljesen új felület, Rich Presence panel, frissítések az alkalmazásban és telepítő 32 nyelven.
+- **0.10.0** — A Music Workspace teljesen eltávolítva (a zene a különálló **NyxSong** alkalmazásba költözik, hamarosan); a chat már nem ugrik fel és nem fagy le; a testreszabások most már megfelelően mentődnek; az újdonságok felugró ablakai csak egyszer jelennek meg; egyszerűsített átlátszóság és elmosás (három vezérlő); opcionális automatikus frissítések, amelyek az önálló futtatható fájlt töltik le (kapcsoló a Névjegyben); indítás a Windowszal.
 
 ## Licenc
 
