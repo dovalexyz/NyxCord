@@ -14,12 +14,11 @@
 [![Versija 0.8](https://img.shields.io/badge/versija-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![0.9 kuriama](https://img.shields.io/badge/0.9-kuriama-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![PolyForm Noncommercial licencija](https://img.shields.io/badge/licencija-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
-[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Lengva RAM](https://img.shields.io/badge/RAM-de%C5%A1imtys%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
 [![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
-[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
 
 </div>
 
@@ -30,6 +29,8 @@ procesoriaus ir lieka dešimčių MB RAM ribose.
 
 > Šaltinio kodas netrukus bus paskelbtas šiame saugykloje. Kol kas
 > šis puslapis dokumentuoja tai, ką NyxCord jau turi.
+
+> 🪟 **Windows 10/11 kol kas**
 
 ## Svarbus įspėjimas
 
@@ -171,5 +172,4 @@ Parduoti ar naudoti pinigams uždirbti neleidžiama.
 ## Nuorodos
 
 - **Hub do DoVale** — asmeninė Pedro svetainė: https://dovalexyz.github.io/DoValeHub/
-- **YouTube** — @dovalexyz kanalas: https://www.youtube.com/@dovalexyz
 - **GitHub** — kūrėjo profilis: https://github.com/dovalexyz

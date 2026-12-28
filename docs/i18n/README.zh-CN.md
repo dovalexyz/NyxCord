@@ -14,12 +14,11 @@
 [![版本 0.8](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![0.9 开发中](https://img.shields.io/badge/0.9-%E5%BC%80%E5%8F%91%E4%B8%AD-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![许可证 PolyForm Noncommercial](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
-[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![RAM 几十 MB](https://img.shields.io/badge/RAM-%E5%87%A0%E5%8D%81%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
 [![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
-[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
 
 </div>
 
@@ -28,6 +27,8 @@
 空闲时，NyxCord 几乎不占用处理器，RAM 也只有几十 MB。
 
 > 源代码即将发布到此仓库。目前，本页介绍 NyxCord 已经具备的功能。
+
+> 🪟 **Windows 10/11（目前）**
 
 ## 重要提示
 
@@ -149,5 +150,4 @@ NyxCord 内不会收取任何费用。
 ## 链接
 
 - **Hub do DoVale** — Pedro 的个人网站：https://dovalexyz.github.io/DoValeHub/
-- **YouTube** — @dovalexyz 频道：https://www.youtube.com/@dovalexyz
 - **GitHub** — 创建者主页：https://github.com/dovalexyz

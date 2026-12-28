@@ -14,12 +14,11 @@
 [![Versiunea 0.8](https://img.shields.io/badge/versiune-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![0.9 în dezvoltare](https://img.shields.io/badge/0.9-%C3%AEn%20dezvoltare-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licența PolyForm Noncommercial](https://img.shields.io/badge/licen%C8%9B%C4%83-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
-[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![RAM ușoară](https://img.shields.io/badge/RAM-zeci%20de%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
 [![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
-[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
 
 </div>
 
@@ -30,6 +29,8 @@ consumă aproape nimic din procesor și rămâne în zona zecilor de MB de RAM.
 
 > Codul-sursă va fi publicat în curând în acest depozit. Deocamdată, această
 > pagină documentează ce are deja NyxCord.
+
+> 🪟 **Windows 10/11 deocamdată**
 
 ## Avertisment important
 
@@ -176,5 +177,4 @@ câștiga bani nu este permisă.
 ## Linkuri
 
 - **Hub do DoVale** — site-ul personal al lui Pedro: https://dovalexyz.github.io/DoValeHub/
-- **YouTube** — canalul @dovalexyz: https://www.youtube.com/@dovalexyz
 - **GitHub** — profilul creatorului: https://github.com/dovalexyz

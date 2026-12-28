@@ -14,12 +14,11 @@
 [![phiên bản 0.8](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![0.9 đang phát triển](https://img.shields.io/badge/0.9-%C4%91ang%20ph%C3%A1t%20tri%E1%BB%83n-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![giấy phép PolyForm Noncommercial](https://img.shields.io/badge/gi%E1%BA%A5y%20ph%C3%A9p-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
-[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![RAM vài chục MB](https://img.shields.io/badge/RAM-v%C3%A0i%20ch%E1%BB%A5c%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
 [![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
-[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
 
 </div>
 
@@ -28,6 +27,8 @@ viên nang thủy tinh, góc bo tròn, neon tùy chỉnh được và hoạt ả
 
 > Mã nguồn sẽ sớm được công bố trong kho lưu trữ này. Hiện tại,
 > trang này giới thiệu những gì NyxCord đã có.
+
+> 🪟 **Windows 10/11 hiện tại**
 
 ## Thông báo quan trọng
 
@@ -153,5 +154,4 @@ chia sẻ được phép cho mục đích phi thương mại, giữ nguyên thô
 ## Liên kết
 
 - **Hub do DoVale** — trang web cá nhân của Pedro: https://dovalexyz.github.io/DoValeHub/
-- **YouTube** — kênh @dovalexyz: https://www.youtube.com/@dovalexyz
 - **GitHub** — hồ sơ người tạo: https://github.com/dovalexyz

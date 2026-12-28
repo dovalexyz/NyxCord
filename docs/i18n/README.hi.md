@@ -14,12 +14,11 @@
 [![संस्करण 0.8](https://img.shields.io/badge/%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%B0%E0%A4%A3-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![0.9 विकास में](https://img.shields.io/badge/0.9-%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B8%20%E0%A4%AE%E0%A5%87%E0%A4%82-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![लाइसेंस PolyForm Noncommercial](https://img.shields.io/badge/%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%B8-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
-[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![RAM कुछ दर्जन MB](https://img.shields.io/badge/RAM-%E0%A4%95%E0%A5%81%E0%A4%9B%20%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A4%A8%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
 [![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
-[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
 
 </div>
 
@@ -29,6 +28,8 @@ Rust में लिखा गया नेटिव Discord क्लाइं
 
 > सोर्स कोड जल्द ही इस रिपॉज़िटरी में प्रकाशित होगा। फिलहाल,
 > यह पेज बताता है कि NyxCord में पहले से क्या है।
+
+> 🪟 **Windows 10/11 फिलहाल**
 
 ## महत्वपूर्ण सूचना
 
@@ -153,5 +154,4 @@ Discord की भुगतान सुविधाएँ, जैसे Nitro, 
 ## लिंक
 
 - **Hub do DoVale** — Pedro की व्यक्तिगत साइट: https://dovalexyz.github.io/DoValeHub/
-- **YouTube** — @dovalexyz चैनल: https://www.youtube.com/@dovalexyz
 - **GitHub** — निर्माता प्रोफ़ाइल: https://github.com/dovalexyz

@@ -14,12 +14,11 @@
 [![เวอร์ชัน 0.8](https://img.shields.io/badge/%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%8A%E0%B8%B1%E0%B8%99-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![0.9 กำลังพัฒนา](https://img.shields.io/badge/0.9-%E0%B8%81%E0%B8%B3%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![ใบอนุญาต PolyForm Noncommercial](https://img.shields.io/badge/%E0%B9%83%E0%B8%9A%E0%B8%AD%E0%B8%99%E0%B8%B8%E0%B8%8D%E0%B8%B2%E0%B8%95-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
-[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![RAM หลักสิบ MB](https://img.shields.io/badge/RAM-%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B4%E0%B8%9A%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
 [![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
-[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
 
 </div>
 
@@ -28,6 +27,8 @@
 เมื่อไม่ได้ใช้งาน NyxCord แทบไม่ใช้โปรเซสเซอร์ และใช้ RAM เพียงหลักสิบ MB
 
 > ซอร์สโค้ดจะเผยแพร่ในที่เก็บนี้เร็ว ๆ นี้ ในระหว่างนี้ หน้านี้อธิบายสิ่งที่ NyxCord มีอยู่แล้ว
+
+> 🪟 **Windows 10/11 ในตอนนี้**
 
 ## คำเตือนสำคัญ
 
@@ -153,5 +154,4 @@ NyxCord เป็นไคลเอนต์**ไม่เป็นทางก�
 ## ลิงก์
 
 - **Hub do DoVale** — เว็บไซต์ส่วนตัวของ Pedro: https://dovalexyz.github.io/DoValeHub/
-- **YouTube** — ช่อง @dovalexyz: https://www.youtube.com/@dovalexyz
 - **GitHub** — โปรไฟล์ผู้สร้าง: https://github.com/dovalexyz

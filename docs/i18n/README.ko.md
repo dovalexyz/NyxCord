@@ -14,12 +14,11 @@
 [![버전 0.8](https://img.shields.io/badge/%EB%B2%84%EC%A0%84-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![0.9 개발 중](https://img.shields.io/badge/0.9-%EA%B0%9C%EB%B0%9C%20%EC%A4%91-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![라이선스 PolyForm Noncommercial](https://img.shields.io/badge/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
-[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![RAM 수십 MB](https://img.shields.io/badge/RAM-%EC%88%98%EC%8B%AD%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
 [![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
-[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
 
 </div>
 
@@ -30,6 +29,8 @@ RAM도 수십 MB 수준에 머뭅니다.
 
 > 소스 코드는 곧 이 저장소에 공개될 예정입니다. 그동안 이 페이지는
 > NyxCord에 이미 있는 기능을 설명합니다.
+
+> 🪟 **Windows 10/11 (현재)**
 
 ## 중요 안내
 
@@ -162,5 +163,4 @@ Nitro와 같은 Discord의 유료 기능은 계속 Discord가 판매합니다: �
 ## 링크
 
 - **Hub do DoVale** — Pedro의 개인 사이트: https://dovalexyz.github.io/DoValeHub/
-- **YouTube** — @dovalexyz 채널: https://www.youtube.com/@dovalexyz
 - **GitHub** — 제작자 프로필: https://github.com/dovalexyz

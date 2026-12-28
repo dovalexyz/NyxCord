@@ -14,12 +14,11 @@
 [![Versi 0.8](https://img.shields.io/badge/versi-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![0.9 dalam pengembangan](https://img.shields.io/badge/0.9-dalam%20pengembangan-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Lisensi PolyForm Noncommercial](https://img.shields.io/badge/lisensi-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
-[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![RAM ringan](https://img.shields.io/badge/RAM-puluhan%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
 [![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
-[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
 
 </div>
 
@@ -30,6 +29,8 @@ prosesor dan berada di kisaran puluhan MB RAM.
 
 > Kode sumber akan diterbitkan di repositori ini sebentar lagi. Untuk saat ini,
 > halaman ini mendokumentasikan apa yang sudah dimiliki NyxCord.
+
+> 🪟 **Windows 10/11 untuk saat ini**
 
 ## Peringatan penting
 
@@ -171,5 +172,4 @@ berbagi diizinkan untuk tujuan nonkomersial, dengan mempertahankan pemberitahuan
 ## Tautan
 
 - **Hub do DoVale** — situs pribadi Pedro: https://dovalexyz.github.io/DoValeHub/
-- **YouTube** — kanal @dovalexyz: https://www.youtube.com/@dovalexyz
 - **GitHub** — profil pembuatnya: https://github.com/dovalexyz

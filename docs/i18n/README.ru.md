@@ -14,12 +14,11 @@
 [![Версия 0.8](https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![0.9 в разработке](https://img.shields.io/badge/0.9-%D0%B2%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B5-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Лицензия PolyForm Noncommercial](https://img.shields.io/badge/%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
-[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Лёгкая RAM](https://img.shields.io/badge/RAM-%D0%B4%D0%B5%D1%81%D1%8F%D1%82%D0%BA%D0%B8%20%D0%9C%D0%91-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
 [![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
-[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
 
 </div>
 
@@ -30,6 +29,8 @@
 
 > Исходный код скоро будет опубликован в этом репозитории. Пока что
 > эта страница описывает то, что уже есть в NyxCord.
+
+> 🪟 **Windows 10/11 пока что**
 
 ## Важное предупреждение
 
@@ -171,5 +172,4 @@ Discord: любая кнопка покупки ведёт на официаль
 ## Ссылки
 
 - **Hub do DoVale** — личный сайт Pedro: https://dovalexyz.github.io/DoValeHub/
-- **YouTube** — канал @dovalexyz: https://www.youtube.com/@dovalexyz
 - **GitHub** — профиль создателя: https://github.com/dovalexyz

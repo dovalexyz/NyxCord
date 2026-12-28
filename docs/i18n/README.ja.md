@@ -14,12 +14,11 @@
 [![バージョン 0.8](https://img.shields.io/badge/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![0.9 開発中](https://img.shields.io/badge/0.9-%E9%96%8B%E7%99%BA%E4%B8%AD-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![ライセンス PolyForm Noncommercial](https://img.shields.io/badge/%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
-[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![RAM 数十MB](https://img.shields.io/badge/RAM-%E6%95%B0%E5%8D%81MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
 [![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
-[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
 
 </div>
 
@@ -28,6 +27,8 @@ Rustで書かれたネイティブなDiscordクライアント。軽量で高速
 
 > ソースコードは近日中にこのリポジトリで公開される予定です。現時点では、
 > このページでNyxCordにすでに搭載されている機能を紹介します。
+
+> 🪟 **Windows 10/11（現時点）**
 
 ## 重要なお知らせ
 
@@ -165,5 +166,4 @@ NitroなどのDiscordの有料機能は引き続きDiscordによって販売さ�
 ## リンク
 
 - **Hub do DoVale** — Pedroの個人サイト：https://dovalexyz.github.io/DoValeHub/
-- **YouTube** — @dovalexyzチャンネル：https://www.youtube.com/@dovalexyz
 - **GitHub** — 作成者のプロフィール：https://github.com/dovalexyz

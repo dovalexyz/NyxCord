@@ -14,12 +14,11 @@
 [![Version 0.8](https://img.shields.io/badge/version-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![0.9 in development](https://img.shields.io/badge/0.9-in%20development-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licence PolyForm Noncommercial](https://img.shields.io/badge/licence-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
-[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Lightweight RAM](https://img.shields.io/badge/RAM-dozens%20of%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
 [![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
-[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
 
 </div>
 
@@ -30,6 +29,8 @@ processor and stays in the range of just dozens of MB of RAM.
 
 > The source code will be published in this repository soon. For now,
 > this page documents what NyxCord already has.
+
+> 🪟 **Windows 10/11 for now**
 
 ## Important notice
 
@@ -171,5 +172,4 @@ sharing are allowed for non-commercial purposes, keeping the notices in the
 ## Links
 
 - **Hub do DoVale** — Pedro's personal website: https://dovalexyz.github.io/DoValeHub/
-- **YouTube** — @dovalexyz channel: https://www.youtube.com/@dovalexyz
 - **GitHub** — creator's profile: https://github.com/dovalexyz

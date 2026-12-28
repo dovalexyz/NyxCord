@@ -14,12 +14,11 @@
 [![Έκδοση 0.8](https://img.shields.io/badge/%CE%AD%CE%BA%CE%B4%CE%BF%CF%83%CE%B7-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![0.9 σε εξέλιξη](https://img.shields.io/badge/0.9-%CF%83%CE%B5%20%CE%B5%CE%BE%CE%AD%CE%BB%CE%B9%CE%BE%CE%B7-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Άδεια PolyForm Noncommercial](https://img.shields.io/badge/%CE%AC%CE%B4%CE%B5%CE%B9%CE%B1-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
-[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Ελαφριά RAM](https://img.shields.io/badge/RAM-%CE%B4%CE%B5%CE%BA%CE%AC%CE%B4%CE%B5%CF%82%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
 [![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
-[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
 
 </div>
 
@@ -30,6 +29,8 @@
 
 > Ο πηγαίος κώδικας θα δημοσιευτεί σε αυτό το αποθετήριο σύντομα. Προς το παρόν,
 > αυτή η σελίδα τεκμηριώνει όσα ήδη έχει το NyxCord.
+
+> 🪟 **Windows 10/11 προς το παρόν**
 
 ## Σημαντική προειδοποίηση
 
@@ -171,5 +172,4 @@ Discord: κάθε κουμπί αγοράς οδηγεί στον επίσημο
 ## Σύνδεσμοι
 
 - **Hub do DoVale** — προσωπικός ιστότοπος του Pedro: https://dovalexyz.github.io/DoValeHub/
-- **YouTube** — κανάλι @dovalexyz: https://www.youtube.com/@dovalexyz
 - **GitHub** — προφίλ του δημιουργού: https://github.com/dovalexyz

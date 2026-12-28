@@ -15,7 +15,7 @@
 Cliente Discord nativo, leve e personalizável para Windows — interface própria em vidro e neon roxo, animação em tudo e dezenas de MB de RAM.
 
 [![Versão](https://img.shields.io/badge/vers%C3%A3o-0.9.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest)
-[![Windows](https://img.shields.io/badge/Windows-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Gratuito](https://img.shields.io/badge/gratuito-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest)
 
@@ -26,6 +26,8 @@ Cliente Discord nativo, leve e personalizável para Windows — interface própr
 </div>
 
 ---
+
+> 🪟 **Windows 10/11 por enquanto**
 
 ## ⬇️ Download
 
@@ -105,6 +107,6 @@ O NyxCord fala **32 idiomas**, incluindo português brasileiro, inglês, espanho
 
 ### 🌙 NyxCord — feito por DoVale
 
-[🌐 Site oficial](https://dovalexyz.github.io/NyxCord-Website/) · [💬 Servidor no Discord](https://discord.gg/cRHD6FtTdC) · [▶️ YouTube @dovalexyz](https://www.youtube.com/@dovalexyz)
+[🌐 Site oficial](https://dovalexyz.github.io/NyxCord-Website/) · [💬 Servidor no Discord](https://discord.gg/cRHD6FtTdC)
 
 </div>

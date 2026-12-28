@@ -14,12 +14,11 @@
 [![0.8 verzió](https://img.shields.io/badge/verzi%C3%B3-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![0.9 fejlesztés alatt](https://img.shields.io/badge/0.9-fejleszt%C3%A9s%20alatt-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![PolyForm Noncommercial licenc](https://img.shields.io/badge/licenc-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
-[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Könnyű RAM](https://img.shields.io/badge/RAM-n%C3%A9h%C3%A1ny%20t%C3%ADz%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
 [![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
-[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
 
 </div>
 
@@ -31,6 +30,8 @@ környékén marad.
 
 > A forráskód hamarosan megjelenik ebben a repóban. Egyelőre ez az oldal
 > dokumentálja, amivel a NyxCord már rendelkezik.
+
+> 🪟 **Windows 10/11 egyelőre**
 
 ## Fontos figyelmeztetés
 
@@ -181,5 +182,4 @@ pénzkeresésre használni nem engedélyezett.
 ## Linkek
 
 - **Hub do DoVale** — Pedro személyes oldala: https://dovalexyz.github.io/DoValeHub/
-- **YouTube** — @dovalexyz csatorna: https://www.youtube.com/@dovalexyz
 - **GitHub** — az alkotó profilja: https://github.com/dovalexyz

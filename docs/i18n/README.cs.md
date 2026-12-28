@@ -14,12 +14,11 @@
 [![Verze 0.8](https://img.shields.io/badge/verze-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![0.9 ve vývoji](https://img.shields.io/badge/0.9-ve%20v%C3%BDvoji-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licence PolyForm Noncommercial](https://img.shields.io/badge/licence-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
-[![Windows](https://img.shields.io/badge/Windows-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Lehký na RAM](https://img.shields.io/badge/RAM-des%C3%ADtky%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
 [![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
-[![YouTube](https://img.shields.io/badge/YouTube-%40dovalexyz-3D00A8?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@dovalexyz)
 
 </div>
 
@@ -30,6 +29,8 @@ téměř žádný procesor a drží se v desítkách MB RAM.
 
 > Zdrojový kód bude brzy zveřejněn v tomto repozitáři. Prozatím tato
 > stránka dokumentuje, co už NyxCord umí.
+
+> 🪟 **Windows 10/11 prozatím**
 
 ## Důležité upozornění
 
@@ -175,5 +176,4 @@ povoleno.
 ## Odkazy
 
 - **Hub do DoVale** — osobní web Pedra: https://dovalexyz.github.io/DoValeHub/
-- **YouTube** — kanál @dovalexyz: https://www.youtube.com/@dovalexyz
 - **GitHub** — profil tvůrce: https://github.com/dovalexyz
