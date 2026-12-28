@@ -11,8 +11,7 @@
 
 **Discord your way: glass capsules, purple neon, and animation everywhere — truly lightweight.**
 
-[![Version 0.8](https://img.shields.io/badge/version-0.8-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![0.9 in development](https://img.shields.io/badge/0.9-in%20development-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Version 0.10.0](https://img.shields.io/badge/version-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![License PolyForm Noncommercial](https://img.shields.io/badge/license-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -58,10 +57,7 @@ inside NyxCord.
   color (black is really `#000`).
 - **Background image** set separately for Settings and for the home screen
   (supports up to 8K, with a warning that 4K is the recommended maximum).
-- Capsule color automatic from the theme or manual, **neon on the edges** with
-  color, RGB mode, and strength from 0 to 200%, separate transparency for Card and
-  Pop-Up, and adjustable blur on cards and capsules.
-- Adjustable capsule margin while keeping everything aligned at any value.
+- Capsule color automatic from the theme or manual, **neon on the edges** with color, RGB mode, and strength from 0 to 200%, and simplified transparency and blur: just three controls — Transparency, Background blur, and Capsule margin.
 - About 10 server icon shapes and **66 app icon variants**
   (default, colors, country flags, emojis, and more).
 - **Custom fonts**: Windows fonts and font file importing, plus custom
@@ -114,14 +110,6 @@ inside NyxCord.
 - **Fake Message**: edit how a message looks only on your screen, without
   sending anything to Discord.
 
-### Music Workspace
-
-- A music button that slides Discord to the left and brings in the music workspace
-  from the right, with a persistent mini-player and preserved state.
-- A lean YouTube inside the client: Google login, Home, search, subscriptions,
-  history, and library, 720p by default, 1080p with a usage warning, and
-  audio-only mode to stay lightweight.
-
 ### Languages
 
 - New features are born translated into **all of the app's languages**
@@ -148,20 +136,8 @@ inside NyxCord.
   on click, save/load appearance and layout, messages on the right,
   notifications from other accounts, flag icons for 202 countries and
   territories, glass renamed to "Estilo iOS 28", and wobbly animation.
-
-## In development: 0.9
-
-The biggest update so far is being built:
-
-- NyxCord layout only, with **every screen redesigned** — even the smallest ones —
-  and Settings reorganized, with coherent places and titles.
-- Animation on absolutely everything: buttons, hover, categories, pop-ups,
-  mute/unmute, profile — no dry transitions, while keeping idle
-  usage close to zero.
-- Music Workspace redesigned and YouTube-only.
-- Avatar cache fixes, crossfade when switching server and tab,
-  an always-black custom title bar, and a layout editor compatible
-  with the new design.
+- **0.9.1** — Brand-new full interface, Rich Presence panel, in-app updates, and an installer in 32 languages.
+- **0.10.0** — Music Workspace removed entirely (music moves to the separate **NyxSong** app, coming soon); chat no longer jumps up or freezes; customizations now save properly; news pop-ups show only once; simplified transparency and blur (three controls); optional automatic updates downloading the standalone executable (toggle in About); start with Windows.
 
 ## License
 
