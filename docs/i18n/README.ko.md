@@ -11,7 +11,7 @@
 
 **내 방식대로 쓰는 Discord: 유리 캡슐, 보라색 neon, 그리고 모든 곳의 애니메이션 — 정말로 가볍습니다.**
 
-[![버전 0.10.0](https://img.shields.io/badge/%EB%B2%84%EC%A0%84-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![버전 0.11.0](https://img.shields.io/badge/%EB%B2%84%EC%A0%84-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![라이선스 PolyForm Noncommercial](https://img.shields.io/badge/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -152,7 +152,7 @@ Nitro와 같은 Discord의 유료 기능은 계속 Discord가 판매합니다: �
   202개 국가 및 지역의 깃발 아이콘, "Estilo iOS 28"로 이름이 바뀐 유리 효과,
   그리고 wobbly 애니메이션.
 - **0.9.1** — 완전히 새로운 인터페이스, Rich Presence 패널, 앱 내 업데이트, 32개 언어 설치 프로그램.
-- **0.10.0** — Music Workspace 완전 제거(음악은 별도 **NyxSong** 앱으로 이동, 곧 출시); 채팅이 더 이상 위로 튀거나 멈추지 않음; 사용자 지정이 이제 제대로 저장됨; 새 소식 팝업은 한 번만 표시; 단순해진 투명도와 블러(컨트롤 세 개); 독립 실행 파일을 다운로드하는 선택적 자동 업데이트(정보의 토글); Windows와 함께 시작.
+- **0.11.0** — Music Workspace 완전 제거(음악은 별도 **NyxSong** 앱으로 이동, 곧 출시); 채팅이 더 이상 위로 튀거나 멈추지 않음; 사용자 지정이 이제 제대로 저장됨; 새 소식 팝업은 한 번만 표시; 단순해진 투명도와 블러(컨트롤 세 개); 독립 실행 파일을 다운로드하는 선택적 자동 업데이트(정보의 토글); Windows와 함께 시작.
 
 ## 라이선스
 
