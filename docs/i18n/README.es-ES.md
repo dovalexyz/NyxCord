@@ -39,6 +39,14 @@
 
 <em>Configuración</em>
 
+<img src="../../assets/preview/planeta.png" alt="NyxCord — Planeta 3D" width="100%">
+
+<em>🌍 Tus servidores orbitando un planeta 3D que giras con el ratón: haz clic en un servidor y mira los canales con mensajes nuevos.</em>
+
+<img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Tienda de temas" width="100%">
+
+<em>🎨 Tienda de temas: elige un aspecto y aplícalo al instante, con un clic: todo NyxCord cambia de cara.</em>
+
 </div>
 
 ---

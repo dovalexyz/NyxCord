@@ -39,6 +39,14 @@
 
 <em>設定</em>
 
+<img src="../../assets/preview/planeta.png" alt="NyxCord — 3Dプラネット" width="100%">
+
+<em>🌍 サーバーが、マウスで回せる3D惑星の周りを周回 — サーバーをクリックすると、新着メッセージのあるチャンネルが見られます。</em>
+
+<img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — テーマストア" width="100%">
+
+<em>🎨 テーマストア：見た目を選んでワンクリックで即適用 — NyxCord全体の顔が変わります。</em>
+
 </div>
 
 ---

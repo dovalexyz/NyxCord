@@ -39,6 +39,14 @@
 
 <em>Paramètres</em>
 
+<img src="../../assets/preview/planeta.png" alt="NyxCord — Planète 3D" width="100%">
+
+<em>🌍 Tes serveurs en orbite autour d'une planète 3D que tu fais tourner à la souris — clique sur un serveur pour voir ses salons avec de nouveaux messages.</em>
+
+<img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Boutique de thèmes" width="100%">
+
+<em>🎨 Boutique de thèmes : choisis un style et applique-le instantanément, en un clic — tout NyxCord change de visage.</em>
+
 </div>
 
 ---

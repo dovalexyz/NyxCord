@@ -39,6 +39,14 @@
 
 <em>Postavke</em>
 
+<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D planet" width="100%">
+
+<em>🌍 Tvoji poslužitelji kruže oko 3D planeta koji okrećeš mišem — klikni poslužitelj i pogledaj kanale s novim porukama.</em>
+
+<img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Trgovina tema" width="100%">
+
+<em>🎨 Trgovina tema: odaberi izgled i primijeni ga odmah, jednim klikom — cijeli NyxCord mijenja lice.</em>
+
 </div>
 
 ---

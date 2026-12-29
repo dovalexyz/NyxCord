@@ -39,6 +39,14 @@
 
 <em>設定</em>
 
+<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D 星球" width="100%">
+
+<em>🌍 你的伺服器環繞著一顆可用滑鼠旋轉的 3D 星球——點擊伺服器即可查看有新訊息的頻道。</em>
+
+<img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — 主題商店" width="100%">
+
+<em>🎨 主題商店：選一個外觀，一鍵立即套用——整個 NyxCord 換一張臉。</em>
+
 </div>
 
 ---

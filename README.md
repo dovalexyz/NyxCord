@@ -43,6 +43,14 @@ Cliente Discord nativo, leve e personalizável para Windows — interface própr
 
 <em>Configurações</em>
 
+<img src="assets/preview/planeta.png" alt="NyxCord — Planeta 3D" width="100%">
+
+<em>🌍 Seus servidores orbitando um planeta 3D que você gira com o mouse — clique num servidor e veja os canais com mensagens novas.</em>
+
+<img src="assets/preview/loja-de-temas.png" alt="NyxCord — Loja de Temas" width="100%">
+
+<em>🎨 Loja de Temas: escolha um visual e aplique na hora, com um clique — o NyxCord inteiro muda de cara.</em>
+
 </div>
 
 ---

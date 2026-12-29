@@ -39,6 +39,14 @@
 
 <em>Asetukset</em>
 
+<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D-planeetta" width="100%">
+
+<em>🌍 Palvelimesi kiertävät 3D-planeettaa, jota pyörität hiirellä — klikkaa palvelinta ja näe kanavat, joissa on uusia viestejä.</em>
+
+<img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Teemakauppa" width="100%">
+
+<em>🎨 Teemakauppa: valitse ulkoasu ja ota se käyttöön heti, yhdellä klikkauksella — koko NyxCord vaihtaa ilmettä.</em>
+
 </div>
 
 ---

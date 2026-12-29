@@ -39,6 +39,14 @@
 
 <em>Nastavení</em>
 
+<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D planeta" width="100%">
+
+<em>🌍 Tvé servery obíhají 3D planetu, kterou otáčíš myší — klikni na server a uvidíš kanály s novými zprávami.</em>
+
+<img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Obchod s motivy" width="100%">
+
+<em>🎨 Obchod s motivy: vyber si vzhled a použij ho hned, jedním kliknutím — celý NyxCord změní tvář.</em>
+
 </div>
 
 ---

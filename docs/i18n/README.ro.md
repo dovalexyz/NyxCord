@@ -39,6 +39,14 @@
 
 <em>Setări</em>
 
+<img src="../../assets/preview/planeta.png" alt="NyxCord — Planetă 3D" width="100%">
+
+<em>🌍 Serverele tale orbitează o planetă 3D pe care o rotești cu mouse-ul — dă clic pe un server și vezi canalele cu mesaje noi.</em>
+
+<img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Magazin de teme" width="100%">
+
+<em>🎨 Magazin de teme: alege un aspect și aplică-l instant, cu un clic — tot NyxCord își schimbă fața.</em>
+
 </div>
 
 ---

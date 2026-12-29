@@ -39,6 +39,14 @@
 
 <em>Pengaturan</em>
 
+<img src="../../assets/preview/planeta.png" alt="NyxCord — Planet 3D" width="100%">
+
+<em>🌍 Servermu mengorbit planet 3D yang kamu putar dengan mouse — klik server dan lihat channel dengan pesan baru.</em>
+
+<img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Toko Tema" width="100%">
+
+<em>🎨 Toko Tema: pilih tampilan dan terapkan seketika, sekali klik — seluruh NyxCord berganti wajah.</em>
+
 </div>
 
 ---

@@ -39,6 +39,14 @@
 
 <em>Instellingen</em>
 
+<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D-planeet" width="100%">
+
+<em>🌍 Je servers in een baan om een 3D-planeet die je met de muis draait — klik op een server en zie de kanalen met nieuwe berichten.</em>
+
+<img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Themawinkel" width="100%">
+
+<em>🎨 Themawinkel: kies een look en pas hem meteen toe, met één klik — heel NyxCord krijgt een nieuw gezicht.</em>
+
 </div>
 
 ---

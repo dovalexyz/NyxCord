@@ -39,6 +39,14 @@
 
 <em>Cài đặt</em>
 
+<img src="../../assets/preview/planeta.png" alt="NyxCord — Hành tinh 3D" width="100%">
+
+<em>🌍 Các máy chủ của bạn quay quanh một hành tinh 3D mà bạn xoay bằng chuột — nhấp vào máy chủ để xem các kênh có tin nhắn mới.</em>
+
+<img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Cửa hàng chủ đề" width="100%">
+
+<em>🎨 Cửa hàng chủ đề: chọn một giao diện và áp dụng ngay, chỉ một cú nhấp — toàn bộ NyxCord đổi diện mạo.</em>
+
 </div>
 
 ---

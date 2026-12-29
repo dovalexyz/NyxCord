@@ -39,6 +39,14 @@
 
 <em>设置</em>
 
+<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D 星球" width="100%">
+
+<em>🌍 你的服务器环绕着一颗可用鼠标旋转的 3D 星球——点击服务器即可查看有新消息的频道。</em>
+
+<img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — 主题商店" width="100%">
+
+<em>🎨 主题商店：选一个外观，一键立即应用——整个 NyxCord 换一张脸。</em>
+
 </div>
 
 ---

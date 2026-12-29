@@ -39,6 +39,14 @@
 
 <em>Ayarlar</em>
 
+<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D Gezegen" width="100%">
+
+<em>🌍 Sunucuların, fareyle döndürdüğün bir 3D gezegenin yörüngesinde — bir sunucuya tıkla ve yeni mesajlı kanalları gör.</em>
+
+<img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Tema Mağazası" width="100%">
+
+<em>🎨 Tema Mağazası: bir görünüm seç ve tek tıkla anında uygula — NyxCord'un tamamı yüz değiştirir.</em>
+
 </div>
 
 ---

@@ -39,6 +39,14 @@
 
 <em>Indstillinger</em>
 
+<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D-planet" width="100%">
+
+<em>🌍 Dine servere kredser om en 3D-planet, du drejer med musen — klik på en server og se kanalerne med nye beskeder.</em>
+
+<img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Tema-butik" width="100%">
+
+<em>🎨 Tema-butik: vælg et look og anvend det med det samme, med ét klik — hele NyxCord skifter ansigt.</em>
+
 </div>
 
 ---

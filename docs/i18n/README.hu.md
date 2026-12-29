@@ -39,6 +39,14 @@
 
 <em>Beállítások</em>
 
+<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D bolygó" width="100%">
+
+<em>🌍 A szervereid egy 3D bolygó körül keringenek, amit egérrel forgatsz — kattints egy szerverre, és lásd az új üzenetes csatornákat.</em>
+
+<img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Témaáruház" width="100%">
+
+<em>🎨 Témaáruház: válassz egy megjelenést, és alkalmazd azonnal, egy kattintással — az egész NyxCord arculata megváltozik.</em>
+
 </div>
 
 ---

@@ -39,6 +39,14 @@
 
 <em>Nustatymai</em>
 
+<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D planeta" width="100%">
+
+<em>🌍 Tavo serveriai skrieja aplink 3D planetą, kurią suki pele — spustelėk serverį ir pamatyk kanalus su naujomis žinutėmis.</em>
+
+<img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Temų parduotuvė" width="100%">
+
+<em>🎨 Temų parduotuvė: pasirink išvaizdą ir pritaikyk iš karto, vienu spustelėjimu — visas NyxCord pakeičia veidą.</em>
+
 </div>
 
 ---
