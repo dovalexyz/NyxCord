@@ -11,7 +11,7 @@
 
 **Το Discord όπως το θέλεις: γυάλινες κάψουλες, μοβ νέον και κίνηση παντού — πραγματικά ελαφρύ.**
 
-[![Έκδοση 0.10.0](https://img.shields.io/badge/%CE%AD%CE%BA%CE%B4%CE%BF%CF%83%CE%B7-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Έκδοση 0.11.0](https://img.shields.io/badge/%CE%AD%CE%BA%CE%B4%CE%BF%CF%83%CE%B7-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Άδεια PolyForm Noncommercial](https://img.shields.io/badge/%CE%AC%CE%B4%CE%B5%CE%B9%CE%B1-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -160,7 +160,7 @@ Discord: κάθε κουμπί αγοράς οδηγεί στον επίσημο
   ειδοποιήσεις άλλων λογαριασμών, εικονίδια σημαιών 202 χωρών και
   εδαφών, γυαλί μετονομασμένο σε «Estilo iOS 28» και animation wobbly.
 - **0.9.1** — Εντελώς νέα διεπαφή, πίνακας Rich Presence, ενημερώσεις μέσα στην εφαρμογή και πρόγραμμα εγκατάστασης σε 32 γλώσσες.
-- **0.10.0** — Το Music Workspace αφαιρέθηκε εντελώς (η μουσική μεταφέρεται στη ξεχωριστή εφαρμογή **NyxSong**, σύντομα); η συνομιλία δεν πηδάει πλέον προς τα πάνω ούτε παγώνει· οι προσαρμογές αποθηκεύονται πλέον σωστά· τα αναδυόμενα παράθυρα νέων εμφανίζονται μόνο μία φορά· απλοποιημένη διαφάνεια και θόλωμα (τρία χειριστήρια)· προαιρετικές αυτόματες ενημερώσεις που κατεβάζουν το αυτόνομο εκτελέσιμο (διακόπτης στο «Σχετικά»)· εκκίνηση με τα Windows.
+- **0.11.0** — Το Music Workspace αφαιρέθηκε εντελώς (η μουσική μεταφέρεται στη ξεχωριστή εφαρμογή **NyxSong**, σύντομα); η συνομιλία δεν πηδάει πλέον προς τα πάνω ούτε παγώνει· οι προσαρμογές αποθηκεύονται πλέον σωστά· τα αναδυόμενα παράθυρα νέων εμφανίζονται μόνο μία φορά· απλοποιημένη διαφάνεια και θόλωμα (τρία χειριστήρια)· προαιρετικές αυτόματες ενημερώσεις που κατεβάζουν το αυτόνομο εκτελέσιμο (διακόπτης στο «Σχετικά»)· εκκίνηση με τα Windows.
 
 ## Άδεια
 
