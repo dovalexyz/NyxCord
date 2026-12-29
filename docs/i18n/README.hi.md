@@ -11,7 +11,7 @@
 
 **Discord आपके तरीके से: कांच के कैप्सूल, बैंगनी neon और हर जगह एनिमेशन — सच में हल्का।**
 
-[![संस्करण 0.10.0](https://img.shields.io/badge/%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%B0%E0%A4%A3-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![संस्करण 0.11.0](https://img.shields.io/badge/%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%B0%E0%A4%A3-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![लाइसेंस PolyForm Noncommercial](https://img.shields.io/badge/%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%B8-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -144,7 +144,7 @@ Discord की भुगतान सुविधाएँ, जैसे Nitro, 
   दाईं ओर संदेश, अन्य खातों की सूचनाएँ, 202 देशों और क्षेत्रों के झंडा आइकन,
   कांच का नाम बदलकर "Estilo iOS 28" और wobbly एनिमेशन।
 - **0.9.1** — बिल्कुल नया इंटरफ़ेस, Rich Presence पैनल, ऐप के अंदर अपडेट और 32 भाषाओं में इंस्टॉलर।
-- **0.10.0** — Music Workspace पूरी तरह हटाया गया (संगीत अलग **NyxSong** ऐप में जाएगा, जल्द आ रहा है); चैट अब ऊपर नहीं कूदती और न ही जमती है; कस्टमाइज़ेशन अब ठीक से सहेजे जाते हैं; समाचार पॉप-अप सिर्फ़ एक बार दिखते हैं; सरल पारदर्शिता और ब्लर (तीन नियंत्रण); वैकल्पिक स्वचालित अपडेट जो अलग एक्ज़ीक्यूटेबल डाउनलोड करते हैं (About में टॉगल); Windows के साथ शुरू करें।
+- **0.11.0** — Music Workspace पूरी तरह हटाया गया (संगीत अलग **NyxSong** ऐप में जाएगा, जल्द आ रहा है); चैट अब ऊपर नहीं कूदती और न ही जमती है; कस्टमाइज़ेशन अब ठीक से सहेजे जाते हैं; समाचार पॉप-अप सिर्फ़ एक बार दिखते हैं; सरल पारदर्शिता और ब्लर (तीन नियंत्रण); वैकल्पिक स्वचालित अपडेट जो अलग एक्ज़ीक्यूटेबल डाउनलोड करते हैं (About में टॉगल); Windows के साथ शुरू करें।
 
 ## लाइसेंस
 
