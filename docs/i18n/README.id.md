@@ -11,7 +11,7 @@
 
 **Discord dengan caramu: kapsul kaca, neon ungu, dan animasi di mana-mana — benar-benar ringan.**
 
-[![Versi 0.10.0](https://img.shields.io/badge/versi-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versi 0.11.0](https://img.shields.io/badge/versi-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Lisensi PolyForm Noncommercial](https://img.shields.io/badge/lisensi-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -160,7 +160,7 @@ di dalam NyxCord.
   notifikasi akun lain, ikon bendera 202 negara dan
   wilayah, kaca berganti nama menjadi "Estilo iOS 28", dan animasi wobbly.
 - **0.9.1** — Antarmuka yang benar-benar baru, panel Rich Presence, pembaruan di dalam aplikasi, dan penginstal dalam 32 bahasa.
-- **0.10.0** — Music Workspace dihapus sepenuhnya (musik pindah ke aplikasi terpisah **NyxSong**, segera hadir); chat tidak lagi melompat ke atas atau membeku; kustomisasi kini tersimpan dengan benar; pop-up berita hanya muncul sekali; transparansi dan blur yang disederhanakan (tiga kontrol); pembaruan otomatis opsional yang mengunduh executable mandiri (sakelar di Tentang); mulai bersama Windows.
+- **0.11.0** — Music Workspace dihapus sepenuhnya (musik pindah ke aplikasi terpisah **NyxSong**, segera hadir); chat tidak lagi melompat ke atas atau membeku; kustomisasi kini tersimpan dengan benar; pop-up berita hanya muncul sekali; transparansi dan blur yang disederhanakan (tiga kontrol); pembaruan otomatis opsional yang mengunduh executable mandiri (sakelar di Tentang); mulai bersama Windows.
 
 ## Lisensi
 
