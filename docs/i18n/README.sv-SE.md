@@ -11,7 +11,7 @@
 
 **Discord på ditt sätt: glaskapslar, lila neon och animation överallt — verkligt lätt.**
 
-[![Version 0.10.0](https://img.shields.io/badge/version-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Version 0.11.0](https://img.shields.io/badge/version-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licens PolyForm Noncommercial](https://img.shields.io/badge/licens-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -161,7 +161,7 @@ NyxCord.
   andra konton, flaggikoner för 202 länder och territorier, glas omdöpt
   till "Estilo iOS 28" och wobbly-animation.
 - **0.9.1** — Helt nytt gränssnitt, Rich Presence-panel, uppdateringar i appen och ett installationsprogram på 32 språk.
-- **0.10.0** — Music Workspace helt borttaget (musiken flyttar till den separata **NyxSong**-appen, kommer snart); chatten hoppar inte längre upp eller fryser; anpassningar sparas nu korrekt; nyhetspopup-fönster visas bara en gång; förenklad genomskinlighet och oskärpa (tre kontroller); valfria automatiska uppdateringar som laddar ned den fristående körbara filen (reglage i Om); starta med Windows.
+- **0.11.0** — Music Workspace helt borttaget (musiken flyttar till den separata **NyxSong**-appen, kommer snart); chatten hoppar inte längre upp eller fryser; anpassningar sparas nu korrekt; nyhetspopup-fönster visas bara en gång; förenklad genomskinlighet och oskärpa (tre kontroller); valfria automatiska uppdateringar som laddar ned den fristående körbara filen (reglage i Om); starta med Windows.
 
 ## Licens
 
