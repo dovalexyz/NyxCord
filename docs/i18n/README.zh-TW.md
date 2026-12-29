@@ -11,7 +11,7 @@
 
 **用你的方式使用 Discord：玻璃膠囊、紫色 neon，以及無處不在的動畫 — 真正輕量。**
 
-[![版本 0.10.0](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![版本 0.11.0](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![授權 PolyForm Noncommercial](https://img.shields.io/badge/%E6%8E%88%E6%AC%8A-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -143,7 +143,7 @@ NyxCord 內不會收取任何費用。
   其他帳號通知、202 個國家和地區的旗幟圖示、玻璃更名為「Estilo iOS 28」，
   以及 wobbly 動畫。
 - **0.9.1** — 全新介面、Rich Presence 面板、應用程式內更新，以及 32 種語言的安裝程式。
-- **0.10.0** — 完全移除了 Music Workspace（音樂將遷移到獨立應用程式 **NyxSong**，即將推出）；聊天不再向上跳或卡住；自訂現在可以正確儲存；新聞彈出視窗只顯示一次；透明度和模糊已簡化（三個控制項）；可選的自動更新，下載獨立執行檔（在「關於」中切換）；隨 Windows 啟動。
+- **0.11.0** — 完全移除了 Music Workspace（音樂將遷移到獨立應用程式 **NyxSong**，即將推出）；聊天不再向上跳或卡住；自訂現在可以正確儲存；新聞彈出視窗只顯示一次；透明度和模糊已簡化（三個控制項）；可選的自動更新，下載獨立執行檔（在「關於」中切換）；隨 Windows 啟動。
 
 ## 授權
 
