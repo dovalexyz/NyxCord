@@ -169,7 +169,8 @@ dentro de NyxCord.
   notificaciones de otras cuentas, íconos de banderas de 202 países y
   territorios, vidrio renombrado a "Estilo iOS 28" y animación wobbly.
 - **0.9.1** — Interfaz completamente nueva, panel de Rich Presence, actualizaciones dentro de la aplicación e instalador en 32 idiomas.
-- **0.11.0** — Music Workspace eliminado por completo (la música pasa a la aplicación separada **NyxSong**, próximamente); el chat ya no salta hacia arriba ni se congela; las personalizaciones ahora se guardan bien; las ventanas emergentes de novedades aparecen solo una vez; transparencia y desenfoque simplificados (tres controles); actualizaciones automáticas opcionales que descargan el ejecutable suelto (interruptor en Acerca de); iniciar con Windows.
+- **0.10.0** — Music Workspace eliminado por completo (la música pasa a la aplicación separada **NyxSong**, próximamente); el chat ya no salta hacia arriba ni se congela; las personalizaciones ahora se guardan bien; las ventanas emergentes de novedades aparecen solo una vez; transparencia y desenfoque simplificados (tres controles); actualizaciones automáticas opcionales que descargan el ejecutable suelto (interruptor en Acerca de); iniciar con Windows.
+- **0.11.0** — Reproductor de música de la actividad (buscar, siguiente/anterior, pausar y copiar enlace); burbuja **Importante** para menciones; línea de tiempo y medios de la conversación; **Planeta 3D** con tus servidores en órbita; **tienda de temas** con aplicación inmediata; editor de fotos en adjuntos; actividad personalizada con logo oficial y modo Prueba sin ID; guardar diseño solo con el nombre elegido; chat vacío, cierre al responder, morado fijo en temas y silencio directo permanente corregidos; la cápsula se convirtió en tarjeta.
 
 ## Licencia
 

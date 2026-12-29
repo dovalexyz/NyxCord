@@ -168,7 +168,8 @@ di dalam NyxCord.
   notifikasi akun lain, ikon bendera 202 negara dan
   wilayah, kaca berganti nama menjadi "Estilo iOS 28", dan animasi wobbly.
 - **0.9.1** — Antarmuka yang benar-benar baru, panel Rich Presence, pembaruan di dalam aplikasi, dan penginstal dalam 32 bahasa.
-- **0.11.0** — Music Workspace dihapus sepenuhnya (musik pindah ke aplikasi terpisah **NyxSong**, segera hadir); chat tidak lagi melompat ke atas atau membeku; kustomisasi kini tersimpan dengan benar; pop-up berita hanya muncul sekali; transparansi dan blur yang disederhanakan (tiga kontrol); pembaruan otomatis opsional yang mengunduh executable mandiri (sakelar di Tentang); mulai bersama Windows.
+- **0.10.0** — Music Workspace dihapus sepenuhnya (musik pindah ke aplikasi terpisah **NyxSong**, segera hadir); chat tidak lagi melompat ke atas atau membeku; kustomisasi kini tersimpan dengan benar; pop-up berita hanya muncul sekali; transparansi dan blur yang disederhanakan (tiga kontrol); pembaruan otomatis opsional yang mengunduh executable mandiri (sakelar di Tentang); mulai bersama Windows.
+- **0.11.0** — Pemutar musik aktivitas (geser, berikutnya/sebelumnya, jeda, dan salin tautan); gelembung **Penting** untuk sebutan; linimasa dan media percakapan; **Planet 3D** dengan server Anda mengorbit; **toko tema** dengan penerapan instan; editor foto di lampiran; aktivitas kustom dengan logo resmi dan mode Tes tanpa ID; simpan tata letak hanya dengan nama pilihan; chat kosong, crash saat membalas, ungu tetap di tema, dan bisu permanen langsung diperbaiki; kapsul menjadi kartu.
 
 ## Lisensi
 

@@ -168,7 +168,8 @@ inside NyxCord.
   notifications from other accounts, flag icons for 202 countries and
   territories, glass renamed to "Estilo iOS 28" and wobbly animation.
 - **0.9.1** — Brand-new full interface, Rich Presence panel, in-app updates, and an installer in 32 languages.
-- **0.11.0** — Music Workspace removed entirely (music moves to the separate **NyxSong** app, coming soon); chat no longer jumps up or freezes; customisations now save properly; news pop-ups show only once; simplified transparency and blur (three controls); optional automatic updates downloading the standalone executable (toggle in About); start with Windows.
+- **0.10.0** — Music Workspace removed entirely (music moves to the separate **NyxSong** app, coming soon); chat no longer jumps up or freezes; customisations now save properly; news pop-ups show only once; simplified transparency and blur (three controls); optional automatic updates downloading the standalone executable (toggle in About); start with Windows.
+- **0.11.0** — Activity music player (seek, next/previous, pause, and copy link); **Important** bubble for mentions; conversation timeline and media; **3D Planet** with your servers in orbit; **theme store** with instant apply; photo editor in attachments; custom activity with official logo and Test mode without an ID; save layouts with only the chosen name; empty chat, crash when replying, fixed purple in themes, and direct permanent mute fixed; capsule became card.
 
 ## Licence
 

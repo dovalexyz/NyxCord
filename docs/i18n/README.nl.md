@@ -174,7 +174,8 @@ binnen NyxCord in rekening gebracht.
   andere accounts, vlagpictogrammen van 202 landen en gebieden, glas
   hernoemd naar "Estilo iOS 28" en wobbly-animatie.
 - **0.9.1** — Volledig nieuwe interface, Rich Presence-paneel, updates in de app en een installatieprogramma in 32 talen.
-- **0.11.0** — Music Workspace volledig verwijderd (muziek verhuist naar de aparte **NyxSong**-app, binnenkort); chat springt niet meer omhoog en bevriest niet meer; aanpassingen worden nu goed opgeslagen; nieuwspop-ups verschijnen maar één keer; vereenvoudigde transparantie en vervaging (drie bedieningselementen); optionele automatische updates die het losse uitvoerbare bestand downloaden (schakelaar in Over); starten met Windows.
+- **0.10.0** — Music Workspace volledig verwijderd (muziek verhuist naar de aparte **NyxSong**-app, binnenkort); chat springt niet meer omhoog en bevriest niet meer; aanpassingen worden nu goed opgeslagen; nieuwspop-ups verschijnen maar één keer; vereenvoudigde transparantie en vervaging (drie bedieningselementen); optionele automatische updates die het losse uitvoerbare bestand downloaden (schakelaar in Over); starten met Windows.
+- **0.11.0** — Muziekspeler van activiteit (zoeken, volgende/vorige, pauzeren en link kopiëren); **Belangrijk**-bubbel voor vermeldingen; tijdlijn en media van gesprek; **3D-planeet** met je servers in een baan; **themashop** met direct toepassen; foto-editor in bijlagen; aangepaste activiteit met officieel logo en Testmodus zonder ID; lay-out opslaan met alleen de gekozen naam; lege chat, crash bij antwoorden, vast paars in thema's en direct permanent dempen opgelost; capsule werd kaart.
 
 ## Licentie
 

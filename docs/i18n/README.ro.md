@@ -172,7 +172,8 @@ oficial, nimic nu este taxat în interiorul NyxCord.
   la alte conturi, pictograme cu steaguri a 202 țări și teritorii, sticla
   redenumită „Estilo iOS 28” și animație wobbly.
 - **0.9.1** — Interfață complet nouă, panou Rich Presence, actualizări în aplicație și program de instalare în 32 de limbi.
-- **0.11.0** — Music Workspace eliminat complet (muzica trece în aplicația separată **NyxSong**, în curând); chatul nu mai sare în sus și nu se mai blochează; personalizările se salvează acum corect; ferestrele pop-up cu noutăți apar o singură dată; transparență și estompare simplificate (trei controale); actualizări automate opționale care descarcă executabilul de sine stătător (comutator în Despre); pornire odată cu Windows.
+- **0.10.0** — Music Workspace eliminat complet (muzica trece în aplicația separată **NyxSong**, în curând); chatul nu mai sare în sus și nu se mai blochează; personalizările se salvează acum corect; ferestrele pop-up cu noutăți apar o singură dată; transparență și estompare simplificate (trei controale); actualizări automate opționale care descarcă executabilul de sine stătător (comutator în Despre); pornire odată cu Windows.
+- **0.11.0** — Player muzical din activitate (căutare, următoarea/anterioara, pauză și copiere link); bulă **Important** pentru mențiuni; cronologie și media conversației; **Planetă 3D** cu serverele tale pe orbită; **magazin de teme** cu aplicare imediată; editor foto în atașamente; activitate personalizată cu logo oficial și mod Test fără ID; salvare aspect doar cu numele ales; chat gol, blocare la răspuns, mov fix în teme și mut direct permanent corectate; capsula a devenit card.
 
 ## Licență
 

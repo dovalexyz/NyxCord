@@ -168,7 +168,8 @@ købsknap fører til den officielle hjemmeside, intet opkræves inde i NyxCord.
   andre konti, flagikoner for 202 lande og territorier, glas omdøbt til
   "Estilo iOS 28" og wobbly-animation.
 - **0.9.1** — Helt ny grænseflade, Rich Presence-panel, opdateringer i appen og et installationsprogram på 32 sprog.
-- **0.11.0** — Music Workspace er fjernet helt (musik flytter til den separate **NyxSong**-app, kommer snart); chatten hopper ikke længere op eller fryser; tilpasninger gemmes nu korrekt; nyheds-pop-ups vises kun én gang; forenklet gennemsigtighed og sløring (tre kontroller); valgfrie automatiske opdateringer, der downloader den selvstændige eksekverbare fil (kontakt i Om); start med Windows.
+- **0.10.0** — Music Workspace er fjernet helt (musik flytter til den separate **NyxSong**-app, kommer snart); chatten hopper ikke længere op eller fryser; tilpasninger gemmes nu korrekt; nyheds-pop-ups vises kun én gang; forenklet gennemsigtighed og sløring (tre kontroller); valgfrie automatiske opdateringer, der downloader den selvstændige eksekverbare fil (kontakt i Om); start med Windows.
+- **0.11.0** — Musikafspiller fra aktivitet (søg, næste/forrige, pause og kopiér link); **Vigtigt**-boble til omtaler; tidslinje og medier for samtalen; **3D-planet** med dine servere i kredsløb; **temabutik** med øjeblikkelig anvendelse; fotoredigering i vedhæftede filer; brugerdefineret aktivitet med officielt logo og Test-tilstand uden ID; gem layout kun med det valgte navn; tom chat, nedbrud ved svar, fast lilla i temaer og direkte permanent lydløs rettet; kapsel blev til kort.
 
 ## Licens
 

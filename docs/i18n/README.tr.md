@@ -164,7 +164,8 @@ hiçbir ücret alınmaz.
   diğer hesap bildirimleri, 202 ülke ve bölgenin bayrak simgeleri,
   camın "Estilo iOS 28" olarak yeniden adlandırılması ve wobbly animasyonu.
 - **0.9.1** — Tamamen yeni arayüz, Rich Presence paneli, uygulama içi güncellemeler ve 32 dilde yükleyici.
-- **0.11.0** — Music Workspace tamamen kaldırıldı (müzik ayrı **NyxSong** uygulamasına taşınıyor, yakında); sohbet artık yukarı zıplamıyor ve donmuyor; kişiselleştirmeler artık doğru kaydediliyor; yenilik açılır pencereleri yalnızca bir kez görünüyor; sadeleştirilmiş saydamlık ve bulanıklık (üç denetim); bağımsız çalıştırılabilir dosyayı indiren isteğe bağlı otomatik güncellemeler (Hakkında bölümünde anahtar); Windows ile başlat.
+- **0.10.0** — Music Workspace tamamen kaldırıldı (müzik ayrı **NyxSong** uygulamasına taşınıyor, yakında); sohbet artık yukarı zıplamıyor ve donmuyor; kişiselleştirmeler artık doğru kaydediliyor; yenilik açılır pencereleri yalnızca bir kez görünüyor; sadeleştirilmiş saydamlık ve bulanıklık (üç denetim); bağımsız çalıştırılabilir dosyayı indiren isteğe bağlı otomatik güncellemeler (Hakkında bölümünde anahtar); Windows ile başlat.
+- **0.11.0** — Etkinlik müzik çaları (ileri/geri sarma, sonraki/önceki, duraklatma ve bağlantıyı kopyalama); bahsetmeler için **Önemli** baloncuğu; konuşma zaman çizelgesi ve medyası; sunucularınızın yörüngede olduğu **3D Gezegen**; anında uygulanan **tema mağazası**; eklerde fotoğraf düzenleyici; resmi logolu özel etkinlik ve ID olmadan Test modu; düzeni yalnızca seçilen adla kaydetme; boş sohbet, yanıtlarken çökme, temalarda sabit mor ve doğrudan kalıcı sessize alma düzeltildi; kapsül karta dönüştü.
 
 ## Lisans
 

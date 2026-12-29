@@ -175,7 +175,8 @@ vezet, a NyxCord-on belül semmit nem számolnak fel.
   jobbra, értesítések más fiókokról, 202 ország és terület zászlóikonjai,
   üveg átnevezve „Estilo iOS 28”-ra és wobbly animáció.
 - **0.9.1** — Teljesen új felület, Rich Presence panel, frissítések az alkalmazásban és telepítő 32 nyelven.
-- **0.11.0** — A Music Workspace teljesen eltávolítva (a zene a különálló **NyxSong** alkalmazásba költözik, hamarosan); a chat már nem ugrik fel és nem fagy le; a testreszabások most már megfelelően mentődnek; az újdonságok felugró ablakai csak egyszer jelennek meg; egyszerűsített átlátszóság és elmosás (három vezérlő); opcionális automatikus frissítések, amelyek az önálló futtatható fájlt töltik le (kapcsoló a Névjegyben); indítás a Windowszal.
+- **0.10.0** — A Music Workspace teljesen eltávolítva (a zene a különálló **NyxSong** alkalmazásba költözik, hamarosan); a chat már nem ugrik fel és nem fagy le; a testreszabások most már megfelelően mentődnek; az újdonságok felugró ablakai csak egyszer jelennek meg; egyszerűsített átlátszóság és elmosás (három vezérlő); opcionális automatikus frissítések, amelyek az önálló futtatható fájlt töltik le (kapcsoló a Névjegyben); indítás a Windowszal.
+- **0.11.0** — Aktivitás zenelejátszó (keresés, következő/előző, szünet és link másolása); **Fontos** buborék az említésekhez; beszélgetés idővonala és médiája; **3D bolygó** a szervereiddel keringve; **témabolt** azonnali alkalmazással; fotószerkesztő a mellékletekben; egyéni aktivitás hivatalos logóval és Teszt mód ID nélkül; elrendezés mentése csak a választott névvel; üres chat, összeomlás válaszoláskor, rögzített lila a témákban és közvetlen állandó némítás javítva; a kapszulából kártya lett.
 
 ## Licenc
 
