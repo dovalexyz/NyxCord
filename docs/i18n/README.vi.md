@@ -11,7 +11,7 @@
 
 **Discord theo cách của bạn: viên nang thủy tinh, neon tím và hoạt ảnh ở mọi nơi — nhẹ thật sự.**
 
-[![phiên bản 0.10.0](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![phiên bản 0.11.0](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![giấy phép PolyForm Noncommercial](https://img.shields.io/badge/gi%E1%BA%A5y%20ph%C3%A9p-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -144,7 +144,7 @@ Các tính năng trả phí của Discord, như Nitro, vẫn do Discord bán: m�
   thông báo tài khoản khác, biểu tượng cờ của 202 quốc gia và vùng lãnh thổ,
   thủy tinh đổi tên thành "Estilo iOS 28" và hoạt ảnh wobbly.
 - **0.9.1** — Giao diện hoàn toàn mới, bảng Rich Presence, cập nhật trong ứng dụng và trình cài đặt bằng 32 ngôn ngữ.
-- **0.10.0** — Music Workspace bị loại bỏ hoàn toàn (âm nhạc chuyển sang ứng dụng riêng **NyxSong**, sắp ra mắt); trò chuyện không còn nhảy lên hay bị treo; tùy chỉnh giờ được lưu đúng; cửa sổ bật lên tin tức chỉ hiện một lần; độ trong suốt và làm mờ được đơn giản hóa (ba điều khiển); cập nhật tự động tùy chọn tải xuống tệp thực thi độc lập (công tắc trong Giới thiệu); khởi động cùng Windows.
+- **0.11.0** — Music Workspace bị loại bỏ hoàn toàn (âm nhạc chuyển sang ứng dụng riêng **NyxSong**, sắp ra mắt); trò chuyện không còn nhảy lên hay bị treo; tùy chỉnh giờ được lưu đúng; cửa sổ bật lên tin tức chỉ hiện một lần; độ trong suốt và làm mờ được đơn giản hóa (ba điều khiển); cập nhật tự động tùy chọn tải xuống tệp thực thi độc lập (công tắc trong Giới thiệu); khởi động cùng Windows.
 
 ## Giấy phép
 
