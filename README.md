@@ -14,12 +14,12 @@
 
 Cliente Discord nativo, leve e personalizável para Windows — interface própria em vidro e neon roxo, animação em tudo e dezenas de MB de RAM.
 
-[![Versão](https://img.shields.io/badge/vers%C3%A3o-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest)
+[![Versão](https://img.shields.io/badge/vers%C3%A3o-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Gratuito](https://img.shields.io/badge/gratuito-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest)
 
-[![⬇️ Baixar o NyxCord](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Baixar%20o%20NyxCord-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/download/v0.10.0/NyxCord-Setup.exe)
+[![⬇️ Baixar o NyxCord](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Baixar%20o%20NyxCord-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/download/v0.11.0/NyxCord-Setup.exe)
 [![🌐 Site oficial](https://img.shields.io/badge/%F0%9F%8C%90%20Site%20oficial-8B3DFF?style=for-the-badge)](https://dovalexyz.github.io/NyxCord-Website/)
 [![💬 Servidor no Discord](https://img.shields.io/badge/%F0%9F%92%AC%20Servidor%20no%20Discord-3D00A8?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/cRHD6FtTdC)
 
@@ -54,7 +54,7 @@ Cliente Discord nativo, leve e personalizável para Windows — interface própr
 
 ## ⬇️ Download
 
-**[Baixar o instalador NyxCord-Setup.exe](https://github.com/dovalexyz/NyxCord/releases/download/v0.10.0/NyxCord-Setup.exe)**
+**[Baixar o instalador NyxCord-Setup.exe](https://github.com/dovalexyz/NyxCord/releases/download/v0.11.0/NyxCord-Setup.exe)**
 
 1. Baixe o instalador.
 2. Execute e siga os passos — leva menos de um minuto.
@@ -106,7 +106,7 @@ O NyxCord fala **32 idiomas**, incluindo português brasileiro, inglês, espanho
 
 ## 🚀 Histórico de versões
 
-- **0.10.0** — Music Workspace removido por completo (a música vai para o aplicativo separado **NyxSong**, em breve); chat não sobe nem congela mais; personalizações salvam de verdade; pop-ups de novidades só uma vez; transparência e desfoque simplificados (três controles); atualização automática opcional baixando o executável solto (toggle em Sobre); iniciar com o Windows.
+- **0.11.0** — Music Workspace removido por completo (a música vai para o aplicativo separado **NyxSong**, em breve); chat não sobe nem congela mais; personalizações salvam de verdade; pop-ups de novidades só uma vez; transparência e desfoque simplificados (três controles); atualização automática opcional baixando o executável solto (toggle em Sobre); iniciar com o Windows.
 - **0.9.1** — Nova interface completa, Music Workspace redesenhado, painel de Rich Presence, atualização pelo próprio aplicativo e instalador em 32 idiomas.
 - **0.8** — Neon RGB em tudo, Music Workspace, salvar/carregar aparência e layout, mensagens à direita e bandeiras de 202 países.
 - **0.7** — Fake Voice, Fake Message, fontes personalizadas e 66 ícones do aplicativo.
