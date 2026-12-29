@@ -11,7 +11,7 @@
 
 **Discord ในแบบของคุณ: แคปซูลแก้ว neon สีม่วง และแอนิเมชันทุกที่ — เบาจริง**
 
-[![เวอร์ชัน 0.10.0](https://img.shields.io/badge/%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%8A%E0%B8%B1%E0%B8%99-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![เวอร์ชัน 0.11.0](https://img.shields.io/badge/%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%8A%E0%B8%B1%E0%B8%99-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![ใบอนุญาต PolyForm Noncommercial](https://img.shields.io/badge/%E0%B9%83%E0%B8%9A%E0%B8%AD%E0%B8%99%E0%B8%B8%E0%B8%8D%E0%B8%B2%E0%B8%95-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -145,7 +145,7 @@ NyxCord เป็นไคลเอนต์**ไม่เป็นทางก�
   ข้อความทางขวา การแจ้งเตือนบัญชีอื่น ไอคอนธง 202 ประเทศและดินแดน
   แก้วเปลี่ยนชื่อเป็น "Estilo iOS 28" และแอนิเมชัน wobbly
 - **0.9.1** — อินเทอร์เฟซใหม่ทั้งหมด แผง Rich Presence การอัปเดตในแอป และตัวติดตั้งใน 32 ภาษา
-- **0.10.0** — ลบ Music Workspace ออกทั้งหมด (เพลงจะย้ายไปแอปแยก **NyxSong** เร็ว ๆ นี้); แชทไม่กระโดดขึ้นหรือค้างอีกต่อไป; การปรับแต่งบันทึกได้อย่างถูกต้องแล้ว; ป๊อปอัปข่าวแสดงเพียงครั้งเดียว; ความโปร่งใสและการเบลอที่เรียบง่ายขึ้น (ตัวควบคุมสามตัว); การอัปเดตอัตโนมัติแบบเลือกได้ที่ดาวน์โหลดไฟล์ปฏิบัติการเดี่ยว (สวิตช์ในเกี่ยวกับ); เริ่มพร้อม Windows
+- **0.11.0** — ลบ Music Workspace ออกทั้งหมด (เพลงจะย้ายไปแอปแยก **NyxSong** เร็ว ๆ นี้); แชทไม่กระโดดขึ้นหรือค้างอีกต่อไป; การปรับแต่งบันทึกได้อย่างถูกต้องแล้ว; ป๊อปอัปข่าวแสดงเพียงครั้งเดียว; ความโปร่งใสและการเบลอที่เรียบง่ายขึ้น (ตัวควบคุมสามตัว); การอัปเดตอัตโนมัติแบบเลือกได้ที่ดาวน์โหลดไฟล์ปฏิบัติการเดี่ยว (สวิตช์ในเกี่ยวกับ); เริ่มพร้อม Windows
 
 ## ใบอนุญาต
 
