@@ -11,7 +11,7 @@
 
 **Discord sinun tavallasi: lasikapseleita, violettia neonia ja animaatiota kaikkialla — todella kevyt.**
 
-[![Versio 0.10.0](https://img.shields.io/badge/versio-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versio 0.11.0](https://img.shields.io/badge/versio-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Lisenssi PolyForm Noncommercial](https://img.shields.io/badge/lisenssi-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -165,7 +165,7 @@ veloiteta mitään.
   muiden tilien ilmoitukset, 202 maan ja alueen lippukuvakkeet, lasi
   nimetty uudelleen "Estilo iOS 28" ja wobbly-animaatio.
 - **0.9.1** — Täysin uusi käyttöliittymä, Rich Presence -paneeli, päivitykset sovelluksessa ja asennusohjelma 32 kielellä.
-- **0.10.0** — Music Workspace poistettu kokonaan (musiikki siirtyy erilliseen **NyxSong**-sovellukseen, tulossa pian); chat ei enää hyppää ylös eikä jumiudu; mukautukset tallentuvat nyt oikein; uutisponnahdusikkunat näkyvät vain kerran; yksinkertaistettu läpinäkyvyys ja sumennus (kolme säädintä); valinnaiset automaattiset päivitykset, jotka lataavat itsenäisen suoritettavan tiedoston (kytkin Tietoja-osiossa); käynnistys Windowsin mukana.
+- **0.11.0** — Music Workspace poistettu kokonaan (musiikki siirtyy erilliseen **NyxSong**-sovellukseen, tulossa pian); chat ei enää hyppää ylös eikä jumiudu; mukautukset tallentuvat nyt oikein; uutisponnahdusikkunat näkyvät vain kerran; yksinkertaistettu läpinäkyvyys ja sumennus (kolme säädintä); valinnaiset automaattiset päivitykset, jotka lataavat itsenäisen suoritettavan tiedoston (kytkin Tietoja-osiossa); käynnistys Windowsin mukana.
 
 ## Lisenssi
 
