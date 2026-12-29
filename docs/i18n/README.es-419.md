@@ -11,7 +11,7 @@
 
 **Discord a tu manera: cápsulas de vidrio, neón morado y animación en todo — ligero de verdad.**
 
-[![Versión 0.10.0](https://img.shields.io/badge/versi%C3%B3n-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versión 0.11.0](https://img.shields.io/badge/versi%C3%B3n-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licencia PolyForm Noncommercial](https://img.shields.io/badge/licencia-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -161,7 +161,7 @@ dentro de NyxCord.
   notificaciones de otras cuentas, íconos de banderas de 202 países y
   territorios, vidrio renombrado a "Estilo iOS 28" y animación wobbly.
 - **0.9.1** — Interfaz completamente nueva, panel de Rich Presence, actualizaciones dentro de la aplicación e instalador en 32 idiomas.
-- **0.10.0** — Music Workspace eliminado por completo (la música pasa a la aplicación separada **NyxSong**, próximamente); el chat ya no salta hacia arriba ni se congela; las personalizaciones ahora se guardan bien; las ventanas emergentes de novedades aparecen solo una vez; transparencia y desenfoque simplificados (tres controles); actualizaciones automáticas opcionales que descargan el ejecutable suelto (interruptor en Acerca de); iniciar con Windows.
+- **0.11.0** — Music Workspace eliminado por completo (la música pasa a la aplicación separada **NyxSong**, próximamente); el chat ya no salta hacia arriba ni se congela; las personalizaciones ahora se guardan bien; las ventanas emergentes de novedades aparecen solo una vez; transparencia y desenfoque simplificados (tres controles); actualizaciones automáticas opcionales que descargan el ejecutable suelto (interruptor en Acerca de); iniciar con Windows.
 
 ## Licencia
 
