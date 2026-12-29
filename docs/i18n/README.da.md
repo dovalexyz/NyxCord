@@ -11,7 +11,7 @@
 
 **Discord på din måde: glaskapsler, lilla neon og animation overalt — virkelig let.**
 
-[![Version 0.10.0](https://img.shields.io/badge/version-0.10.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Version 0.11.0](https://img.shields.io/badge/version-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licens PolyForm Noncommercial](https://img.shields.io/badge/licens-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -160,7 +160,7 @@ købsknap fører til den officielle hjemmeside, intet opkræves inde i NyxCord.
   andre konti, flagikoner for 202 lande og territorier, glas omdøbt til
   "Estilo iOS 28" og wobbly-animation.
 - **0.9.1** — Helt ny grænseflade, Rich Presence-panel, opdateringer i appen og et installationsprogram på 32 sprog.
-- **0.10.0** — Music Workspace er fjernet helt (musik flytter til den separate **NyxSong**-app, kommer snart); chatten hopper ikke længere op eller fryser; tilpasninger gemmes nu korrekt; nyheds-pop-ups vises kun én gang; forenklet gennemsigtighed og sløring (tre kontroller); valgfrie automatiske opdateringer, der downloader den selvstændige eksekverbare fil (kontakt i Om); start med Windows.
+- **0.11.0** — Music Workspace er fjernet helt (musik flytter til den separate **NyxSong**-app, kommer snart); chatten hopper ikke længere op eller fryser; tilpasninger gemmes nu korrekt; nyheds-pop-ups vises kun én gang; forenklet gennemsigtighed og sløring (tre kontroller); valgfrie automatiske opdateringer, der downloader den selvstændige eksekverbare fil (kontakt i Om); start med Windows.
 
 ## Licens
 
