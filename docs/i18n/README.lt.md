@@ -21,6 +21,11 @@
 
 </div>
 
+> [!NOTE]
+> **⚠️ Pastaba apie našumą**
+>
+> Dabartinė NyxCord versija dėl **rust-glass** tikro stiklo efektų gali būti šiek tiek sunkesnė, tačiau vis tiek yra lengvesnė už originalų Discord. Netrukus — ir tai neužtruks ilgai — išleisime **NyxCord Lite**, kiek įmanoma optimizuotą versiją tiems, kuriems našumas svarbiausias. Ji bus mažiau graži ir stilinga, bet sukurta veikti kuo lengviau.
+
 ## 📸 Peržiūra
 
 🎨 **Padaryk savaip: pritaikyk temą, spalvas ir sąsają pagal savo skonį.**

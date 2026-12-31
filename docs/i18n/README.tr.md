@@ -21,6 +21,11 @@
 
 </div>
 
+> [!NOTE]
+> **⚠️ Performans bildirimi**
+>
+> NyxCord’un mevcut sürümü, **rust-glass** gerçek cam efektleri nedeniyle biraz daha ağır olabilir; ancak yine de orijinal Discord’dan daha hafiftir. Yakında —çok uzun sürmeyecek— performansı her şeyin önünde tutanlar için olabildiğince optimize edilmiş **NyxCord Lite** sürümünü yayınlayacağız. Daha az güzel ve şık olacak, ancak mümkün olan en hafif şekilde çalışmak üzere tasarlanacak.
+
 ## 📸 Önizlemeler
 
 🎨 **Kendi tarzına göre kişiselleştir: tema, renkler ve arayüz tamamen sana kalmış.**

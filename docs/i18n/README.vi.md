@@ -21,6 +21,11 @@
 
 </div>
 
+> [!NOTE]
+> **⚠️ Lưu ý về hiệu năng**
+>
+> Phiên bản NyxCord hiện tại có thể nặng hơn một chút do hiệu ứng kính thật của **rust-glass**, nhưng vẫn nhẹ hơn Discord gốc. Sắp tới — và sẽ không lâu đâu — chúng tôi sẽ phát hành **NyxCord Lite**, phiên bản được tối ưu tối đa cho những ai đặt hiệu năng lên hàng đầu. Nó sẽ kém đẹp và ít phong cách hơn, nhưng được tạo ra để chạy nhẹ nhất có thể.
+
 ## 📸 Xem trước
 
 🎨 **Tùy chỉnh theo cách của bạn: chủ đề, màu sắc và giao diện do bạn quyết định.**

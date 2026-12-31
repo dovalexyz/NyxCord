@@ -21,6 +21,11 @@
 
 </div>
 
+> [!NOTE]
+> **⚠️ Pemberitahuan performa**
+>
+> Versi NyxCord saat ini mungkin sedikit lebih berat karena efek kaca asli **rust-glass**, tetapi tetap lebih ringan daripada Discord asli. Segera — dan tidak akan lama — kami akan merilis **NyxCord Lite**, versi yang dioptimalkan semaksimal mungkin untuk mereka yang mengutamakan performa. Versi ini akan kurang cantik dan bergaya, tetapi dibuat agar berjalan seringan mungkin.
+
 ## 📸 Pratinjau
 
 🎨 **Jadikan milikmu: sesuaikan tema, warna, dan antarmuka dengan caramu.**

@@ -25,6 +25,11 @@ Cliente Discord nativo, leve e personalizável para Windows — interface própr
 
 </div>
 
+> [!NOTE]
+> **⚠️ Aviso sobre desempenho**
+>
+> A versão atual do NyxCord pode pesar um pouco mais por causa dos efeitos de vidro real do **rust-glass**, mas ainda continua mais leve que o Discord original. Em breve — e não vai demorar muito — lançaremos o **NyxCord Lite**, uma versão otimizada ao máximo para quem prioriza desempenho acima de tudo. Ela será menos bonita e estilosa, mas feita para rodar o mais leve possível.
+
 ## 📸 Prévias
 
 🎨 **Personalize do seu jeito: o tema, as cores e a interface são você quem manda.**

@@ -21,6 +21,11 @@
 
 </div>
 
+> [!NOTE]
+> **⚠️ Huomautus suorituskyvystä**
+>
+> NyxCordin nykyinen versio voi olla hieman raskaampi **rust-glass**-aidon lasiefektin vuoksi, mutta se on silti alkuperäistä Discordia kevyempi. Pian — eikä siinä kestä kauan — julkaisemme **NyxCord Liten**, mahdollisimman pitkälle optimoidun version niille, joille suorituskyky on tärkeintä. Se on vähemmän kaunis ja tyylikäs, mutta tehty toimimaan mahdollisimman kevyesti.
+
 ## 📸 Esikatselu
 
 🎨 **Tee siitä omasi: mukauta teema, värit ja käyttöliittymä tyylisi mukaan.**

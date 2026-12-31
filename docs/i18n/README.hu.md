@@ -21,6 +21,11 @@
 
 </div>
 
+> [!NOTE]
+> **⚠️ Teljesítményre vonatkozó megjegyzés**
+>
+> A NyxCord jelenlegi verziója a **rust-glass** valódi üvegeffektusai miatt kissé nehezebb lehet, de még így is könnyebb az eredeti Discordnál. Hamarosan — és nem fog sokáig tartani — kiadjuk a **NyxCord Lite** verziót, amelyet a lehető legjobban optimalizálunk azoknak, akiknek a teljesítmény az első. Kevésbé lesz szép és stílusos, de úgy készül, hogy a lehető legkönnyebben fusson.
+
 ## 📸 Előnézet
 
 🎨 **Tedd a magadévá: szabd testre a témát, a színeket és a felületet a saját ízlésed szerint.**
