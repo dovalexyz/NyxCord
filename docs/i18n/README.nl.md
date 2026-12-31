@@ -11,7 +11,7 @@
 
 **Discord op jouw manier: glascapsules, paarse neon en animatie overal — echt licht.**
 
-[![Versie 0.11.0](https://img.shields.io/badge/versie-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versie 0.12.1](https://img.shields.io/badge/versie-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licentie PolyForm Noncommercial](https://img.shields.io/badge/licentie-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -183,7 +183,7 @@ binnen NyxCord in rekening gebracht.
   hernoemd naar "Estilo iOS 28" en wobbly-animatie.
 - **0.9.1** — Volledig nieuwe interface, Rich Presence-paneel, updates in de app en een installatieprogramma in 32 talen.
 - **0.10.0** — Music Workspace volledig verwijderd (muziek verhuist naar de aparte **NyxSong**-app, binnenkort); chat springt niet meer omhoog en bevriest niet meer; aanpassingen worden nu goed opgeslagen; nieuwspop-ups verschijnen maar één keer; vereenvoudigde transparantie en vervaging (drie bedieningselementen); optionele automatische updates die het losse uitvoerbare bestand downloaden (schakelaar in Over); starten met Windows.
-- **0.11.0** — Muziekspeler van activiteit (zoeken, volgende/vorige, pauzeren en link kopiëren); **Belangrijk**-bubbel voor vermeldingen; tijdlijn en media van gesprek; **3D-planeet** met je servers in een baan; **themashop** met direct toepassen; foto-editor in bijlagen; aangepaste activiteit met officieel logo en Testmodus zonder ID; lay-out opslaan met alleen de gekozen naam; lege chat, crash bij antwoorden, vast paars in thema's en direct permanent dempen opgelost; capsule werd kaart.
+- **0.12.1** — Muziekspeler van activiteit (zoeken, volgende/vorige, pauzeren en link kopiëren); **Belangrijk**-bubbel voor vermeldingen; tijdlijn en media van gesprek; **3D-planeet** met je servers in een baan; **themashop** met direct toepassen; foto-editor in bijlagen; aangepaste activiteit met officieel logo en Testmodus zonder ID; lay-out opslaan met alleen de gekozen naam; lege chat, crash bij antwoorden, vast paars in thema's en direct permanent dempen opgelost; capsule werd kaart.
 
 ## Licentie
 
