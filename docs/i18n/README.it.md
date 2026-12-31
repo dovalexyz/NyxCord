@@ -11,7 +11,7 @@
 
 **Discord a modo tuo: capsule di vetro, neon viola e animazione ovunque — leggero davvero.**
 
-[![Versione 0.11.0](https://img.shields.io/badge/versione-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versione 0.12.1](https://img.shields.io/badge/versione-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licenza PolyForm Noncommercial](https://img.shields.io/badge/licenza-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -178,7 +178,7 @@ dentro NyxCord.
   territori, vetro rinominato "Estilo iOS 28" e animazione wobbly.
 - **0.9.1** — Interfaccia completamente nuova, pannello Rich Presence, aggiornamenti nell'app e programma di installazione in 32 lingue.
 - **0.10.0** — Music Workspace rimosso del tutto (la musica passa all'app separata **NyxSong**, in arrivo); la chat non salta più in alto né si blocca; le personalizzazioni ora si salvano correttamente; i pop-up delle novità compaiono solo una volta; trasparenza e sfocatura semplificate (tre controlli); aggiornamenti automatici opzionali che scaricano l'eseguibile autonomo (interruttore in Informazioni); avvio con Windows.
-- **0.11.0** — Player musicale dell'attività (cerca, successiva/precedente, pausa e copia link); bolla **Importante** per le menzioni; cronologia e media della conversazione; **Pianeta 3D** con i tuoi server in orbita; **negozio di temi** con applicazione immediata; editor foto negli allegati; attività personalizzata con logo ufficiale e modalità Test senza ID; salva layout solo con il nome scelto; chat vuota, crash rispondendo, viola fisso nei temi e silenzia diretto permanente corretti; la capsula è diventata scheda.
+- **0.12.1** — Player musicale dell'attività (cerca, successiva/precedente, pausa e copia link); bolla **Importante** per le menzioni; cronologia e media della conversazione; **Pianeta 3D** con i tuoi server in orbita; **negozio di temi** con applicazione immediata; editor foto negli allegati; attività personalizzata con logo ufficiale e modalità Test senza ID; salva layout solo con il nome scelto; chat vuota, crash rispondendo, viola fisso nei temi e silenzia diretto permanente corretti; la capsula è diventata scheda.
 
 ## Licenza
 
