@@ -8,32 +8,36 @@
 [Português (Brasil)](../../README.md) · [English (US)](../../README.en-US.md) · [English (UK)](README.en-GB.md) · [Español (España)](README.es-ES.md) · [Español (Latinoamérica)](README.es-419.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Ελληνικά](README.el.md) · **Suomi** · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Lietuvių](README.lt.md) · [Norsk](README.no.md) · [Română](README.ro.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md)
 
 </div>
+
 <div align="center">
 
 <img src="../../assets/logo.png" alt="NyxCord-logo" width="180">
 
-# NyxCord
+# 🌙 NyxCord
 
-**Discord sinun tavallasi: lasikapseleita, violettia neonia ja animaatiota kaikkialla — todella kevyt.**
+**Discord sinun näköisenäsi.**
 
-[![Versio 0.11.0](https://img.shields.io/badge/versio-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![Lisenssi PolyForm Noncommercial](https://img.shields.io/badge/lisenssi-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
-[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
-[![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
-[![Kevyt RAM](https://img.shields.io/badge/RAM-kymmeni%C3%A4%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+Natiivi, kevyt ja muokattava Discord-asiakasohjelma Windowsille — oma lasi- ja violetti neon -käyttöliittymä, animaatiota kaikkialla ja vain kymmeniä MB RAM-muistia.
 
-[![🌐 Website](https://img.shields.io/badge/%F0%9F%8C%90%20Website-8B3DFF?style=for-the-badge)](https://dovalexyz.github.io/NyxCord-Website/)
-[![💬 Discord](https://img.shields.io/badge/%F0%9F%92%AC%20Discord-3D00A8?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/cRHD6FtTdC)
+[![versio 0.11.0](https://img.shields.io/badge/versio-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![ilmainen](https://img.shields.io/badge/ilmainen-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+
+[![⬇️ Lataa NyxCord](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Lataa%20NyxCord-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![🌐 Virallinen sivusto](https://img.shields.io/badge/%F0%9F%8C%90%20Virallinen%20sivusto-8B3DFF?style=for-the-badge)](https://dovalexyz.github.io/NyxCord-Website/)
+[![💬 Discord-palvelin](https://img.shields.io/badge/%F0%9F%92%AC%20Discord-palvelin-3D00A8?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/cRHD6FtTdC)
+
 </div>
 
 > [!NOTE]
 > **⚠️ Huomautus suorituskyvystä**
 >
-> NyxCordin nykyinen versio voi olla hieman raskaampi **rust-glass**-aidon lasiefektin vuoksi, mutta se on silti alkuperäistä Discordia kevyempi. Pian — eikä siinä kestä kauan — julkaisemme **NyxCord Liten**, mahdollisimman pitkälle optimoidun version niille, joille suorituskyky on tärkeintä. Se on vähemmän kaunis ja tyylikäs, mutta tehty toimimaan mahdollisimman kevyesti.
+> NyxCordin nykyinen versio voi olla hieman raskaampi **rust-glassin** aidon lasin efektien vuoksi, mutta se on silti kevyempi kuin alkuperäinen Discord. Pian — eikä siihen mene kauan — julkaisemme **NyxCord Liten**, mahdollisimman optimoidun version niille, joille suorituskyky on kaiken edellä. Se on vähemmän kaunis ja tyylikäs, mutta tehty toimimaan mahdollisimman kevyesti.
 
-## 📸 Esikatselu
+## 📸 Esikatselut
 
-🎨 **Tee siitä omasi: mukauta teema, värit ja käyttöliittymä tyylisi mukaan.**
+🎨 **Muokkaa omalla tavallasi: teema, värit ja käyttöliittymä ovat sinun päätettävissäsi.**
 
 <div align="center">
 
@@ -51,158 +55,101 @@
 
 <h3>3D-planeetta</h3>
 
-<p><em>🌍 Palvelimesi kiertävät 3D-planeettaa, jota pyörität hiirellä — klikkaa palvelinta ja näe kanavat, joissa on uusia viestejä.</em></p>
+<p><em>🌍 Palvelimesi kiertävät 3D-planeettaa, jota pyörität hiirellä — napsauta palvelinta ja näe kanavat, joissa on uusia viestejä.</em></p>
 
 <img src="../../assets/preview/planeta-3d.png" alt="NyxCord — 3D-planeetta" width="100%">
 
 <h3>Teemakauppa</h3>
 
-<p><em>🎨 Teemakauppa: valitse ulkoasu ja ota se käyttöön heti, yhdellä klikkauksella — koko NyxCord vaihtaa ilmettä.</em></p>
+<p><em>🎨 Teemakauppa: valitse ulkoasu ja ota se käyttöön heti yhdellä napsautuksella — koko NyxCord vaihtaa ilmettä.</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Teemakauppa" width="100%">
 
-<h3>Oletusteeman esimerkki</h3>
+<h3>Esimerkki oletusteemasta</h3>
 
-<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Oletusteeman esimerkki" width="100%">
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Esimerkki oletusteemasta" width="100%">
 
 </div>
 
 ---
 
 
-Natiivi Discord-asiakasohjelma, kirjoitettu Rustilla, kevyt, nopea ja
-omalla designillaan: lasikapseleita, pyöristettyjä kulmia, muokattavaa
-neonia ja animaatiota kaikkialla — muuttumatta taakaksi tietokoneelle.
-Levossa NyxCord kuluttaa lähes lainkaan prosessoria ja pysyy kymmenissä
-MB:ssa RAM-muistia.
-
-> Lähdekoodi julkaistaan pian tässä repositoriossa. Toistaiseksi tämä sivu
-> dokumentoi, mitä NyxCordissa jo on.
+---
 
 > 🪟 **Windows 10/11 toistaiseksi**
 
-## Tärkeä varoitus
+## ⬇️ Lataus
 
-NyxCord on **epävirallinen** asiakasohjelma eikä sillä ole mitään yhteyttä
-Discord Inc:iin. Epävirallisten asiakasohjelmien käyttö voi rikkoa
-Discordin käyttöehtoja ja voi johtaa tilin rajoittamiseen tai
-kieltoon. Käytä omalla vastuullasi.
+**[Lataa NyxCord-Setup.exe-asennusohjelma](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)**
 
-Projekti on ilmainen ja ilman kaupallisia tarkoituksia (katso [lisenssi](../../LICENSE)).
-Discordin maksullisia ominaisuuksia, kuten Nitroa, myy edelleen Discord:
-jokainen ostonappi vie viralliselle sivustolle, NyxCordin sisällä ei
-veloiteta mitään.
+1. Lataa asennusohjelma.
+2. Suorita se ja seuraa vaiheita — se kestää alle minuutin.
+3. Avaa NyxCord ja kirjaudu Discord-tililläsi.
 
-## Mitä NyxCordissa on
+Sinun ei tarvitse purkaa mitään tai asentaa muuta. Asennusohjelma on saatavilla **32 kielellä**, ja asennuksen jälkeen poista **Päivitä automaattisesti** käytöstä kohdassa **Asetukset > Tietoja**, kun 0.12.1:tä tutkitaan.
 
-### Design ja mukautus
+> ⚠️ NyxCord on **epävirallinen** asiakasohjelma, jolla ei ole yhteyttä Discord Inc:iin. Epäviralliset asiakasohjelmat voivat rikkoa Discordin käyttöehtoja ja johtaa tilin rajoittamiseen tai estämiseen. Käytä omalla vastuullasi.
 
-- Oma käyttöliittymä **lasikapseleissa** blurilla, palvelimet vaakasuunnassa
-  ylhäällä ja **selaimen tyyliset välilehdet** (kuvake, otsikko ja X
-  jokaisessa välilehdessä, "+"-napilla uuden avaamiseen).
-- **Estilo iOS 28**: käyttöliittymän lasivaihtoehto, erillään asettelusta.
-- Valkoiset, harmaat, tummat, Onyx- ja Violet-teemat koko
-  asiakasohjelmassa, värikkäät teemat ja **oman teeman rakentaja** enintään
-  10 värillä pienissä ympyröissä, liukuväri vinolla, pystysuoralla tai
-  vaakasuoralla suunnalla ja aito maksimiväri (musta on todella `#000`).
-- **Taustakuva** erikseen Asetuksille ja aloitusnäytölle (enintään 8K,
-  varoituksella suositellusta 4K:n maksimista).
-- Kapselien väri automaattisesti teemasta tai manuaalisesti, **neon reunoilla** värillä, RGB-tilalla ja voimakkuudella 0–200 % sekä yksinkertaistettu läpinäkyvyys ja sumennus: vain kolme säädintä — Läpinäkyvyys, Taustan sumennus ja Kapselien marginaali.
-- Noin 10 muotoa palvelinkuvakkeille ja **66 varianttia sovelluskuvakkeesta**
-  (oletus, värejä, maiden lippuja, emojeita ja muuta).
-- **Omat fontit**: Windows-fontit ja fonttitiedoston tuonti, sekä oma väri
-  teksteille.
-- Pop-upit lasikapselina, teemaa seuraava vierityspalkki, hyvin pyöreä
-  tekstilaatikko ja selkeä kontrasti luetun ja lukemattoman kanavan välillä.
-- Kirjautuminen omalla tummanvioletilla ilmeellä Discordin virallisen
-  kirjautumissivun päällä (lomake, QR, captcha ja MFA ehjinä).
-- Tallenna ja lataa ulkoasu ja asettelu tiedostoon viedäksesi ilmeesi
-  toiselle tietokoneelle.
+---
 
-### Asettelueditori ("Siirrä asetteluja")
+## ✨ Kohokohdat
 
-- Valitse mikä tahansa kapseli tai card ja siirrä sitä, muuta sen kokoa ja
-  vaihda kyseisen osan väriä livenä, muokkauspaneelilla näytön keskellä.
-- Siirtäminen siirtää piirroksen **ja** klikattavan alueen yhdessä; osa
-  pysyy ankkuroituna oikeassa suhteessa eikä katoa zoomin tai marginaalin
-  muuttuessa.
-- Koskee aloitusnäyttöä, Asetuksia, profiilia, palvelinta ja tärkeimpiä
-  pop-upeja. Pikanäppäin: `Ctrl+Shift+L`.
+| | |
+|---|---|
+| 🎨 **Oma käyttöliittymä** | Lasia, violettia neonia, pyöristettyjä kulmia ja animaatiota kaikkialla — ei näytä alkuperäiseltä Discordilta |
+| 🪶 **Todella kevyt** | Natiivi Rustilla, kymmeniä MB RAM-muistia, levossa lähes ei lainkaan prosessoria |
+| 🌍 **32 kieltä** | Uudet toiminnot syntyvät käännettyinä kaikille sovelluksen kielille |
+| 🆓 **Ilmainen** | Ei maksuja sovelluksessa; Nitro pysyy Discordin virallisella sivustolla |
 
-### Liike ja animaatio
+---
 
-- **wobbly**-efekti compiz-tyylillä ikkunoissa ja kapseleissa, omalla togglella.
-- Pehmeät animaatiot näytön, välilehden ja tilin vaihdossa, jotka pysyvät
-  sujuvina nopeillakin klikeillä.
-- Vaihtoehto poistaa kaikki animaatiot niille, jotka pitävät kaiken kuivana.
+## 🎨 Ulkoasu ja muokkaus
 
-### Arjen toiminnot
+- **Lasikapseleita** sumennuksella, palvelimet vaakasuoraan ylhäällä ja **selaimen tyyliset välilehdet**.
+- Vaalea, harmaa, tumma, Onyx- ja Violet-teemat, värilliset teemat ja **oman teeman luoja** liukuvärillä ja aidolla enimmäisvärillä.
+- Erillinen **taustakuva** Asetuksille ja aloitusnäytölle.
+- **Neon reunoilla** omalla värillä, RGB-tilalla ja voimakkuudella 0–200 %.
+- Yksinkertaistettu läpinäkyvyys ja sumennus: vain kolme säädintä — Läpinäkyvyys, Taustan sumennus ja Kapseleiden marginaali.
+- Palvelinkuvakkeiden muodot ja **66 sovelluskuvakkeen varianttia**, mukaan lukien 202 maan liput.
+- **Omat kirjasimet** ja tekstin väri makusi mukaan.
+- **Ulkoasun ja asettelun** tallennus ja lataus tiedostoon, jotta voit viedä ilmeesi toiselle tietokoneelle.
+- **Asettelueditori** (`Ctrl+Shift+L`): siirrä, muuta kokoa ja väritä mikä tahansa käyttöliittymän osa reaaliajassa.
 
-- **Suosikit ilman rajaa** (vaihtoehto "Riko suosikkiraja", vain paikallisesti):
-  kiinnitä ihmisiä, kanavia ja calleja; kiinnitetty DM voi nousta ja laskea
-  listassa.
-- **Nopea tilinvaihto** omassa kapselissaan, myös sen päällä vierittämällä,
-  ilmoitus-cardilla muiden tilien DM:istä ja maininnoista.
-- Lähetetyt viestit **oikealla**, messenger-tyylillä, kohdistetulla kuvalla,
-  nickillä, palvelintagilla ja ajalla (toggle Ulkoasussa).
-- Nuoli alas chatissa palauttaa viimeisen lähettämäsi viestin.
-- Mykistä palvelin yhdellä klikillä, Palvelinasetukset suoraan
-  vasemmalla klikillä ja saapuneet NyxCord-asettelussa.
-- "bloop"-ääni klikatessa, oman äänen tuonnilla.
-- **Prosessien katselu** uudistettuna, Yksinkertaisella tilalla ja Nörttitilalla.
-- Sovellusten testitila Kehittäjässä (liitä ID ja vahvista).
-- Piilotettuja easter eggejä niille, jotka klikkaavat logoa liikaa tai
-  kirjoittavat oikean sanan.
+## ⚡ Jokapäiväiset toiminnot
 
-### Ääni ja viestit
+- **Nopea tilinvaihto**, DM- ja mainintailmoituksilla muilta tileiltä.
+- **Suosikit** ihmisille, kanaville ja puheluille.
+- Lähetetyt viestit **oikealla**, viestisovellusten tyyliin.
+- **Oma Rich Presence** (`Ctrl+Shift+R`): rakenna toimintasi kuvalla, teksteillä, painikkeilla ja ajalla.
+- Natiivi **Fake Voice** ja **Fake Message** vain omalla näytölläsi.
+- Muokattava napsautusääni, prosessien katseluohjelma ja piilotettuja easter eggejä.
 
-- **Natiivi Fake Voice**: Fake Mute ja Fake Deafen yhdessä ja
-  synkronoituna mikrofonin ja kuulokkeiden pop-upeissa, ohjeella
-  Asetuksissa ja valinnaisella pikanäppäimellä.
-- **Fake Message**: muokkaa viestin ulkoasua vain omalla näytölläsi,
-  lähettämättä mitään Discordille.
+## 🌍 Kielet
 
-### Kielet
+NyxCord puhuu **32 kieltä**, mukaan lukien brasilianportugali, englanti, espanja, ranska, saksa, japani ja korea — ja jokainen uusi toiminto saapuu käännettynä kaikille niille samassa versiossa.
 
-- Uudet toiminnot syntyvät käännettyinä **kaikille sovelluksen kielille**
-  samassa versiossa, tilille asetetun kielen mukaan. Brasilian portugali
-  on projektin lähdekieli.
+---
 
-## Versiohistoria
+## 🚀 Versiohistoria
 
-- **0.2** — NyxCord syntyy: oma nimi, logo ja suoritettava tiedosto,
-  selaimen tyyliset välilehdet, palvelimet vaakasuunnassa, Violet-teema
-  ja paikalliset merkit.
-- **0.3** — Lasia Asetuksissa ja NyxCord-asettelu kapseleissa.
-- **0.4** — Teemat, taustakuva, säädettävä blur ja neon, pillerinmuotoinen
-  tekstilaatikko, kapselipop-upit ja värikäs teeman rakentaja.
-- **0.5** — Erilliset taustat, oletusmarginaali 14px, Ystävät kolmessa
-  kapselissa, kapselien väri ja liukuväri, palvelinkuvakkeiden muodot,
-  RGB-neon, nopea tilinvaihto ja paikalliset suosikit ilman rajaa.
-- **0.6** — Asettelueditori, täysi väri omassa teemassa, Liitä-nappi,
-  saapuneet, pyöristetyt headerit, luetun kanavan kontrasti ja
-  prosessien katselu.
-- **0.7** — Natiivi Fake Voice, Fake Message, omat fontit, oma tekstiväri,
-  66 varianttia sovelluskuvakkeesta, neonin voimakkuus 0–200 % ja
-  erilliset läpinäkyvyydet Cardille ja Pop-Upille.
-- **0.8** — RGB-neon kaikissa neoneissa, ilmoituspallo neonin edessä,
-  pyöristetty palvelin-header, Music Workspace YouTubella, bloop
-  klikatessa, ulkoasun ja asettelun tallennus/lataus, viestit oikealla,
-  muiden tilien ilmoitukset, 202 maan ja alueen lippukuvakkeet, lasi
-  nimetty uudelleen "Estilo iOS 28" ja wobbly-animaatio.
-- **0.9.1** — Täysin uusi käyttöliittymä, Rich Presence -paneeli, päivitykset sovelluksessa ja asennusohjelma 32 kielellä.
-- **0.10.0** — Music Workspace poistettu kokonaan (musiikki siirtyy erilliseen **NyxSong**-sovellukseen, tulossa pian); chat ei enää hyppää ylös eikä jumiudu; mukautukset tallentuvat nyt oikein; uutisponnahdusikkunat näkyvät vain kerran; yksinkertaistettu läpinäkyvyys ja sumennus (kolme säädintä); valinnaiset automaattiset päivitykset, jotka lataavat itsenäisen suoritettavan tiedoston (kytkin Tietoja-osiossa); käynnistys Windowsin mukana.
-- **0.12.1** — Aktiviteetin musiikkisoitin (kelaus, seuraava/edellinen, tauko ja linkin kopiointi); **Tärkeää**-kupla maininnoille; keskustelun aikajana ja media; **3D-planeetta**, jonka kiertoradalla palvelimesi ovat; **teemakauppa** välittömällä käyttöönotolla; kuvanmuokkaus liitteissä; mukautettu aktiviteetti virallisella logolla ja Testi-tila ilman tunnusta; tallenna asettelu vain valitulla nimellä; tyhjä chat, kaatuminen vastatessa, kiinteä violetti teemoissa ja suora pysyvä mykistys korjattu; kapselista tuli kortti.
-- **0.11.0** — Aktiviteetin musiikkisoitin (kelaus, seuraava/edellinen, tauko ja linkin kopiointi); **Tärkeää**-kupla maininnoille; keskustelun aikajana ja media; **3D-planeetta**, jonka kiertoradalla palvelimesi ovat; **teemakauppa** välittömällä käyttöönotolla; kuvanmuokkaus liitteissä; mukautettu aktiviteetti virallisella logolla ja Testi-tila ilman tunnusta; tallenna asettelu vain valitulla nimellä; tyhjä chat, kaatuminen vastatessa, kiinteä violetti teemoissa ja suora pysyvä mykistys korjattu; kapselista tuli kortti.
+- **0.12.1** — Toiminnon musiikkisoitin (seek, seuraava/edellinen, tauko ja linkin kopiointi); **Tärkeää**-kupla maininnoille; keskustelun aikajana ja mediat; **3D-planeetta** palvelimesi kiertoradalla; **teemakauppa** välittömällä käyttöönotolla; kuvanmuokkaus liitteessä; oma toiminto virallisella logolla ja Testi-tila ilman ID:tä; asettelun tallennus vain valitulla nimellä; korjattu tyhjä keskustelu, kaatuminen vastattaessa, kiinteä violetti teemoissa ja pysyvä suora mykistys; kapselista tuli kortti.
+- **0.11.0** — Toiminnon musiikkisoitin (seek, seuraava/edellinen, tauko ja linkin kopiointi); **Tärkeää**-kupla maininnoille; keskustelun aikajana ja mediat; **3D-planeetta** palvelimesi kiertoradalla; **teemakauppa** välittömällä käyttöönotolla; kuvanmuokkaus liitteessä; oma toiminto virallisella logolla ja Testi-tila ilman ID:tä; asettelun tallennus vain valitulla nimellä; korjattu tyhjä keskustelu, kaatuminen vastattaessa, kiinteä violetti teemoissa ja pysyvä suora mykistys; kapselista tuli kortti.
+- **0.10.0** — Music Workspace poistettu kokonaan (musiikki siirtyy erilliseen **NyxSong**-sovellukseen, pian); keskustelu ei enää hyppää tai jäädy; muokkaukset tallentuvat todella; uutuuksien ponnahdusikkunat vain kerran; yksinkertaistettu läpinäkyvyys ja sumennus (kolme säädintä); valinnainen automaattinen päivitys lataamalla erillinen suoritettava tiedosto (kytkin Tietoja-kohdassa); käynnistys Windowsin mukana.
+- **0.9.1** — Uusi täydellinen käyttöliittymä, uudistettu Music Workspace, Rich Presence -paneeli, päivitys sovelluksesta itsestään ja asennusohjelma 32 kielellä.
+- **0.8** — RGB-neon kaikkialla, Music Workspace, ulkoasun ja asettelun tallennus/lataus, viestit oikealla ja 202 maan liput.
+- **0.7** — Fake Voice, Fake Message, omat kirjasimet ja 66 sovelluskuvaketta.
+- **0.6** — Asettelueditori ja täydellinen teemaluoja.
+- **0.5** — Erilliset taustat, RGB-neon, nopea tilinvaihto ja suosikit.
+- **0.4** — Teemat, taustakuva, säädettävä sumennus ja neon.
+- **0.3** — Lasi Asetuksissa.
+- **0.2** — NyxCord syntyy: nimi, logo, selaimen tyyliset välilehdet ja Violet-teema.
 
-## Lisenssi
+---
 
-Jaettu **PolyForm Noncommercial License 1.0.0** -lisenssillä — käyttö,
-muuttaminen ja jakaminen sallittu ei-kaupallisiin tarkoituksiin,
-säilyttäen [lisenssin](../../LICENSE) ilmoitukset. Myyminen tai rahan
-ansaitsemiseen käyttäminen ei ole sallittua.
+<div align="center">
 
-## Linkit
+### 🌙 NyxCord — tekijänä DoVale
 
-- **🌐 Website** — https://dovalexyz.github.io/NyxCord-Website/
-- **💬 Discord** — https://discord.gg/cRHD6FtTdC
+[🌐 Virallinen sivusto](https://dovalexyz.github.io/NyxCord-Website/) · [💬 Discord-palvelin](https://discord.gg/cRHD6FtTdC)
+
+</div>

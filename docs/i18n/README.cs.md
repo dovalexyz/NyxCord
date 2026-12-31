@@ -8,38 +8,42 @@
 [Português (Brasil)](../../README.md) · [English (US)](../../README.en-US.md) · [English (UK)](README.en-GB.md) · [Español (España)](README.es-ES.md) · [Español (Latinoamérica)](README.es-419.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Български](README.bg.md) · **Čeština** · [Dansk](README.da.md) · [Ελληνικά](README.el.md) · [Suomi](README.fi.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Lietuvių](README.lt.md) · [Norsk](README.no.md) · [Română](README.ro.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md)
 
 </div>
+
 <div align="center">
 
 <img src="../../assets/logo.png" alt="Logo NyxCord" width="180">
 
-# NyxCord
+# 🌙 NyxCord
 
-**Discord podle vás: skleněné kapsle, fialový neon a animace všude — opravdu lehký.**
+**Discord podle tebe.**
 
-[![Verze 0.11.0](https://img.shields.io/badge/verze-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![Licence PolyForm Noncommercial](https://img.shields.io/badge/licence-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
-[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
-[![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
-[![Lehký na RAM](https://img.shields.io/badge/RAM-des%C3%ADtky%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+Nativní, lehký a přizpůsobitelný klient Discordu pro Windows — vlastní rozhraní ze skla a fialového neonu, animace všude a jen desítky MB RAM.
 
-[![🌐 Website](https://img.shields.io/badge/%F0%9F%8C%90%20Website-8B3DFF?style=for-the-badge)](https://dovalexyz.github.io/NyxCord-Website/)
-[![💬 Discord](https://img.shields.io/badge/%F0%9F%92%AC%20Discord-3D00A8?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/cRHD6FtTdC)
+[![verze 0.11.0](https://img.shields.io/badge/verze-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![zdarma](https://img.shields.io/badge/zdarma-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+
+[![⬇️ Stáhnout NyxCord](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20St%C3%A1hnout%20NyxCord-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![🌐 Oficiální web](https://img.shields.io/badge/%F0%9F%8C%90%20Ofici%C3%A1ln%C3%AD%20web-8B3DFF?style=for-the-badge)](https://dovalexyz.github.io/NyxCord-Website/)
+[![💬 Discord server](https://img.shields.io/badge/%F0%9F%92%AC%20Discord%20server-3D00A8?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/cRHD6FtTdC)
+
 </div>
 
 > [!NOTE]
-> **⚠️ Upozornění k výkonu**
+> **⚠️ Poznámka k výkonu**
 >
-> Aktuální verze NyxCord může být kvůli efektům skutečného skla **rust-glass** o něco náročnější, ale stále je lehčí než původní Discord. Brzy — a nebude to trvat dlouho — vydáme **NyxCord Lite**, verzi maximálně optimalizovanou pro ty, kteří kladou výkon na první místo. Bude méně hezká a stylová, ale navržená tak, aby běžela co nejlehčeji.
+> Aktuální verze NyxCord může být o něco náročnější kvůli efektům skutečného skla z **rust-glass**, ale stále zůstává lehčí než původní Discord. Brzy — a nebude to trvat dlouho — vydáme **NyxCord Lite**, maximálně optimalizovanou verzi pro ty, kteří upřednostňují výkon nade vše. Bude méně krásná a stylová, ale vytvořená tak, aby běžela co nejlehčeji.
 
 ## 📸 Náhledy
 
-🎨 **Přizpůsob si to po svém: téma, barvy i rozhraní jsou na tobě.**
+🎨 **Přizpůsob si to podle sebe: téma, barvy a rozhraní máš ve svých rukou.**
 
 <div align="center">
 
-<h3>Domovská obrazovka</h3>
+<h3>Úvodní obrazovka</h3>
 
-<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — Domovská obrazovka" width="100%">
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — Úvodní obrazovka" width="100%">
 
 <h3>Server</h3>
 
@@ -55,152 +59,97 @@
 
 <img src="../../assets/preview/planeta-3d.png" alt="NyxCord — 3D planeta" width="100%">
 
-<h3>Obchod s motivy</h3>
+<h3>Obchod s tématy</h3>
 
-<p><em>🎨 Obchod s motivy: vyber si vzhled a použij ho hned, jedním kliknutím — celý NyxCord změní tvář.</em></p>
+<p><em>🎨 Obchod s tématy: vyber si vzhled a použij ho hned jedním kliknutím — celý NyxCord změní tvář.</em></p>
 
-<img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Obchod s motivy" width="100%">
+<img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Obchod s tématy" width="100%">
 
-<h3>Příklad výchozího motivu</h3>
+<h3>Ukázka výchozího tématu</h3>
 
-<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Příklad výchozího motivu" width="100%">
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Ukázka výchozího tématu" width="100%">
 
 </div>
 
 ---
 
 
-Nativní klient Discordu napsaný v Rustu, lehký, rychlý a s vlastním
-designem: skleněné kapsle, zaoblené rohy, přizpůsobitelný neon a animace
-všude — aniž by se stal zátěží pro počítač. V klidu NyxCord spotřebuje
-téměř žádný procesor a drží se v desítkách MB RAM.
+---
 
-> Zdrojový kód bude brzy zveřejněn v tomto repozitáři. Prozatím tato
-> stránka dokumentuje, co už NyxCord umí.
+> 🪟 **Zatím Windows 10/11**
 
-> 🪟 **Windows 10/11 prozatím**
+## ⬇️ Stažení
 
-## Důležité upozornění
+**[Stáhnout instalační program NyxCord-Setup.exe](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)**
 
-NyxCord je **neoficiální** klient a nemá žádnou vazbu na Discord Inc.
-Používání neoficiálních klientů může porušovat Podmínky služby Discordu a
-může vést k omezení nebo zablokování účtu. Používejte na vlastní
-nebezpečí.
+1. Stáhni instalační program.
+2. Spusť ho a postupuj podle kroků — trvá to méně než minutu.
+3. Otevři NyxCord a přihlas se svým účtem Discord.
 
-Projekt je zdarma a nekomerční (viz [licenci](../../LICENSE)). Placený
-obsah Discordu, jako je Nitro, nadále prodává Discord: každé tlačítko pro
-nákup vede na oficiální web, uvnitř NyxCord se nic neúčtuje.
+Nemusíš nic rozbalovat ani instalovat další věci. Instalační program je k dispozici ve **32 jazycích** a po instalaci vypni **Aktualizovat automaticky** v **Nastavení > O mně**, dokud se 0.12.1 vyšetřuje.
 
-## Co NyxCord umí
+> ⚠️ NyxCord je **neoficiální** klient bez vazby na Discord Inc. Neoficiální klienti mohou porušovat podmínky služby Discordu a vést k omezení nebo zablokování účtu. Používej na vlastní riziko.
 
-### Design a přizpůsobení
+---
 
-- Vlastní rozhraní ve **skleněných kapslích** s blur, servery vodorovně
-  nahoře a **karty ve stylu prohlížeče** (ikona, nadpis a X na každé kartě,
-  s tlačítkem „+“ pro otevření nové).
-- **Estilo iOS 28**: skleněná možnost rozhraní, oddělená od rozložení.
-- Motivy bílý, šedý, tmavý, Onyx a Violet použité v celém klientovi,
-  barevné motivy a **tvůrce vlastního motivu** až s 10 barvami v kuličkách,
-  gradientem s diagonálním, svislým nebo vodorovným směrem a skutečnou
-  maximální barvou (černá je opravdu `#000`).
-- **Obrázek na pozadí** zvlášť pro Nastavení a domovskou obrazovku
-  (zvládne až 8K, s upozorněním na doporučené maximum 4K).
-- Barva kapslí automaticky podle motivu nebo ručně, **neon na okrajích** s barvou, režimem RGB a sílou 0 až 200 % a zjednodušená průhlednost a rozmazání: jen tři ovládací prvky — Průhlednost, Rozmazání pozadí a Okraj kapslí.
-- Asi 10 tvarů ikony serveru a **66 variant ikony aplikace** (výchozí,
-  barvy, vlajky zemí, emoji a další).
-- **Vlastní písma**: písma Windows a import souboru písma, navíc vlastní
-  barva textů.
-- Pop-upy ve skleněné kapsli, posuvník podle motivu, hodně kulaté textové
-  pole a jasný kontrast mezi přečteným a nepřečteným kanálem.
-- Přihlášení s vlastním tmavě fialovým vzhledem nad oficiální
-  přihlašovací stránkou Discordu (formulář, QR, captcha a MFA nedotčené).
-- Uložení a načtení vzhledu a rozložení do souboru, abyste si svůj vzhled
-  vzali na jiný PC.
+## ✨ Hlavní přednosti
 
-### Editor rozložení („Přesunout rozložení“)
+| | |
+|---|---|
+| 🎨 **Vlastní rozhraní** | Sklo, fialový neon, zaoblené rohy a animace všude — nevypadá jako původní Discord |
+| 🪶 **Opravdu lehký** | Nativní v Rustu, desítky MB RAM, v klidu téměř žádný procesor |
+| 🌍 **32 jazyků** | Nové funkce se rodí přeložené do všech jazyků aplikace |
+| 🆓 **Zdarma** | Žádné platby v aplikaci; Nitro zůstává na oficiálním webu Discordu |
 
-- Vyberte jakoukoli kapsli nebo kartu a posouvejte, měňte velikost a barvu
-  toho dílu naživo, s editačním panelem uprostřed obrazovky.
-- Přesun pohybuje kresbou **i** klikací oblastí společně; díl zůstává
-  ukotvený ve správném poměru a nezmizí při změně zoomu nebo okraje.
-- Platí pro domovskou obrazovku, Nastavení, profil, server a hlavní
-  pop-upy. Zkratka: `Ctrl+Shift+L`.
+---
 
-### Pohyb a animace
+## 🎨 Design a přizpůsobení
 
-- Efekt **wobbly** ve stylu compiz na oknech a kapslích, s vlastním
-  přepínačem.
-- Plynulé animace přepnutí obrazovky, karty a účtu, které zůstanou plynulé
-  i při rychlém klikání.
-- Možnost odstranit všechny animace pro ty, kdo mají raději vše nasucho.
+- **Skleněné kapsle** s rozmazáním, servery vodorovně nahoře a **karty ve stylu prohlížeče**.
+- Témata světlé, šedé, tmavé, Onyx a Violet, barevná témata a **tvůrce vlastního tématu** s přechodem a skutečnou maximální barvou.
+- Samostatný **obrázek na pozadí** pro Nastavení a pro úvodní obrazovku.
+- **Neon na okrajích** s vlastní barvou, režimem RGB a silou 0 až 200 %.
+- Zjednodušená průhlednost a rozmazání: jen tři ovládací prvky — Průhlednost, Rozmazání pozadí a Okraj kapslí.
+- Tvary ikon serverů a **66 variant ikony aplikace**, včetně vlajek 202 zemí.
+- **Vlastní písma** a barva textu podle tebe.
+- Uložení a načtení **vzhledu a rozložení** do souboru, abys svůj vzhled přenesl na jiný počítač.
+- **Editor rozložení** (`Ctrl+Shift+L`): přesouvej, měň velikost a přebarvuj jakoukoli část rozhraní naživo.
 
-### Každodenní funkce
+## ⚡ Každodenní funkce
 
-- **Oblíbené bez limitu** (možnost „Prolomit limit oblíbených“, jen
-  lokálně): připněte lidi, kanály a hovory; připnutá DM může stoupat a
-  klesat v seznamu.
-- **Rychlé přepnutí účtu** ve vlastní kapsli, včetně rolování scrollu nad
-  ní, s kartou oznámení DM a zmínek z ostatních účtů.
-- Odeslané zprávy **vpravo**, ve stylu messengeru, s fotkou, nickem, tagem
-  serveru a časem zarovnanými (přepínač ve Vzhledu).
-- Šipka dolů v chatu obnoví poslední zprávu, kterou jste odeslali.
-- Ztlumení serveru jedním kliknutím, Nastavení serveru přímo levým
-  kliknutím a doručená pošta v rozložení NyxCord.
-- Zvuk „bloop“ při kliknutí, s importem vlastního zvuku.
-- Přepracovaný **prohlížeč procesů**, s Jednoduchým režimem a Nerd režimem.
-- Režim testování aplikací ve Vývojáři (vložte ID a potvrďte).
-- Skryté easter eggy pro ty, kdo kliknou příliš mnohokrát na logo nebo
-  napíšou správné slovo.
+- **Rychlé přepínání účtů**, s oznámeními o DM a zmínkách z ostatních účtů.
+- **Oblíbené** pro lidi, kanály a hovory.
+- Odeslané zprávy **vpravo**, ve stylu messengeru.
+- **Vlastní Rich Presence** (`Ctrl+Shift+R`): sestav si aktivitu s obrázkem, texty, tlačítky a časem.
+- Nativní **Fake Voice** a **Fake Message** jen na tvé obrazovce.
+- Přizpůsobitelný zvuk kliknutí, prohlížeč procesů a skryté easter eggy.
 
-### Hlas a zprávy
+## 🌍 Jazyky
 
-- **Nativní Fake Voice**: Fake Mute a Fake Deafen společně a
-  synchronizované v pop-upech mikrofonu a sluchátek, s návodem v
-  Nastavení a volitelnou zkratkou.
-- **Fake Message**: upravte vzhled zprávy jen na své obrazovce, aniž byste
-  cokoli odeslali Discordu.
+NyxCord mluví **32 jazyky**, včetně brazilské portugalštiny, angličtiny, španělštiny, francouzštiny, němčiny, japonštiny a korejštiny — a každá nová funkce dorazí přeložená do všech z nich ve stejné verzi.
 
-### Jazyky
+---
 
-- Nové funkce se rodí přeložené do **všech jazyků aplikace** ve stejné
-  verzi, podle jazyka nastaveného na účtu. Brazilská portugalština je
-  zdrojovým jazykem projektu.
+## 🚀 Historie verzí
 
-## Historie verzí
+- **0.12.1** — Hudební přehrávač aktivity (seek, další/předchozí, pauza a kopírování odkazu); bublina **Důležité** pro zmínky; časová osa a média konverzace; **3D planeta** s tvými servery na oběžné dráze; **obchod s tématy** s okamžitým použitím; editor fotek v příloze; vlastní aktivita s oficiálním logem a režim Test bez ID; ukládání rozložení jen se zvoleným názvem; opraven prázdný chat, pád při odpovídání, pevná fialová v tématech a trvalé přímé ztlumení; kapsle se stala kartou.
+- **0.11.0** — Hudební přehrávač aktivity (seek, další/předchozí, pauza a kopírování odkazu); bublina **Důležité** pro zmínky; časová osa a média konverzace; **3D planeta** s tvými servery na oběžné dráze; **obchod s tématy** s okamžitým použitím; editor fotek v příloze; vlastní aktivita s oficiálním logem a režim Test bez ID; ukládání rozložení jen se zvoleným názvem; opraven prázdný chat, pád při odpovídání, pevná fialová v tématech a trvalé přímé ztlumení; kapsle se stala kartou.
+- **0.10.0** — Music Workspace zcela odstraněn (hudba jde do samostatné aplikace **NyxSong**, brzy); chat už neskáče ani nemrzne; přizpůsobení se opravdu ukládají; vyskakovací okna s novinkami jen jednou; zjednodušená průhlednost a rozmazání (tři ovládací prvky); volitelná automatická aktualizace stahující samostatný spustitelný soubor (přepínač v O mně); spuštění s Windows.
+- **0.9.1** — Nové kompletní rozhraní, přepracovaný Music Workspace, panel Rich Presence, aktualizace z aplikace a instalační program ve 32 jazycích.
+- **0.8** — RGB neon všude, Music Workspace, ukládání/načítání vzhledu a rozložení, zprávy vpravo a vlajky 202 zemí.
+- **0.7** — Fake Voice, Fake Message, vlastní písma a 66 ikon aplikace.
+- **0.6** — Editor rozložení a kompletní tvůrce témat.
+- **0.5** — Samostatná pozadí, RGB neon, rychlé přepínání účtů a oblíbené.
+- **0.4** — Témata, obrázek na pozadí, nastavitelné rozmazání a neon.
+- **0.3** — Sklo v Nastavení.
+- **0.2** — NyxCord se rodí: jméno, logo, karty ve stylu prohlížeče a téma Violet.
 
-- **0.2** — NyxCord se rodí: vlastní název, logo a spustitelný soubor,
-  karty ve stylu prohlížeče, servery vodorovně, motiv Violet a lokální
-  odznaky.
-- **0.3** — Sklo v Nastavení a rozložení NyxCord v kapslích.
-- **0.4** — Motivy, obrázek na pozadí, nastavitelný blur a neon, textové
-  pole ve tvaru pilulky, pop-upy v kapslích a tvůrce barevného motivu.
-- **0.5** — Oddělená pozadí, výchozí okraj 14px, Přátelé ve třech
-  kapslích, barva a gradient kapslí, tvary ikon serverů, neon RGB, rychlé
-  přepnutí účtu a lokální oblíbené bez limitu.
-- **0.6** — Editor rozložení, plná barva ve vlastním motivu, tlačítko
-  Vložit, doručená pošta, zaoblené hlavičky, kontrast přečteného kanálu a
-  prohlížeč procesů.
-- **0.7** — Nativní Fake Voice, Fake Message, vlastní písma, vlastní barva
-  textů, 66 variant ikony aplikace, síla neonu od 0 do 200 % a oddělené
-  průhlednosti Card a Pop-Up.
-- **0.8** — Neon RGB ve všech neonech, tečka oznámení před neonem,
-  zaoblená hlavička serveru, Music Workspace s YouTube, bloop při
-  kliknutí, uložení/načtení vzhledu a rozložení, zprávy vpravo, oznámení z
-  ostatních účtů, ikony vlajek 202 zemí a území, sklo přejmenované na
-  „Estilo iOS 28“ a animace wobbly.
-- **0.9.1** — Zcela nové rozhraní, panel Rich Presence, aktualizace v aplikaci a instalátor ve 32 jazycích.
-- **0.10.0** — Music Workspace byl zcela odstraněn (hudba se přesouvá do samostatné aplikace **NyxSong**, již brzy); chat už neskáče nahoru ani nezamrzá; přizpůsobení se nyní správně ukládají; vyskakovací okna s novinkami se zobrazí jen jednou; zjednodušená průhlednost a rozmazání (tři ovládací prvky); volitelné automatické aktualizace stahující samostatný spustitelný soubor (přepínač v sekci O aplikaci); spuštění s Windows.
-- **0.12.1** — Hudební přehrávač z aktivity (posun, další/předchozí, pauza a kopírování odkazu); bublina **Důležité** pro zmínky; časová osa a média konverzace; **3D planeta** s vašimi servery na oběžné dráze; **obchod s motivy** s okamžitým použitím; editor fotek v přílohách; vlastní aktivita s oficiálním logem a testovací režim bez ID; ukládání rozvržení jen se zvoleným názvem; prázdný chat, pád při odpovídání, pevná fialová v motivech a přímé trvalé ztlumení opraveny; kapsle se stala kartou.
-- **0.11.0** — Hudební přehrávač z aktivity (posun, další/předchozí, pauza a kopírování odkazu); bublina **Důležité** pro zmínky; časová osa a média konverzace; **3D planeta** s vašimi servery na oběžné dráze; **obchod s motivy** s okamžitým použitím; editor fotek v přílohách; vlastní aktivita s oficiálním logem a testovací režim bez ID; ukládání rozvržení jen se zvoleným názvem; prázdný chat, pád při odpovídání, pevná fialová v motivech a přímé trvalé ztlumení opraveny; kapsle se stala kartou.
+---
 
-## Licence
+<div align="center">
 
-Distribuováno pod **PolyForm Noncommercial License 1.0.0** — použití,
-úpravy a sdílení povolené pro nekomerční účely, se zachováním upozornění z
-[licence](../../LICENSE). Prodej nebo použití pro vydělávání peněz není
-povoleno.
+### 🌙 NyxCord — vytvořil DoVale
 
-## Odkazy
+[🌐 Oficiální web](https://dovalexyz.github.io/NyxCord-Website/) · [💬 Discord server](https://discord.gg/cRHD6FtTdC)
 
-- **🌐 Website** — https://dovalexyz.github.io/NyxCord-Website/
-- **💬 Discord** — https://discord.gg/cRHD6FtTdC
+</div>

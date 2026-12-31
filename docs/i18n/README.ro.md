@@ -8,32 +8,36 @@
 [Português (Brasil)](../../README.md) · [English (US)](../../README.en-US.md) · [English (UK)](README.en-GB.md) · [Español (España)](README.es-ES.md) · [Español (Latinoamérica)](README.es-419.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Ελληνικά](README.el.md) · [Suomi](README.fi.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Lietuvių](README.lt.md) · [Norsk](README.no.md) · **Română** · [Svenska](README.sv-SE.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md)
 
 </div>
+
 <div align="center">
 
 <img src="../../assets/logo.png" alt="Logo-ul NyxCord" width="180">
 
-# NyxCord
+# 🌙 NyxCord
 
-**Discord în felul tău: capsule de sticlă, neon violet și animație peste tot — cu adevărat ușor.**
+**Un Discord cu fața ta.**
 
-[![Versiunea 0.11.0](https://img.shields.io/badge/versiune-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
-[![Licența PolyForm Noncommercial](https://img.shields.io/badge/licen%C8%9B%C4%83-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
-[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
-[![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
-[![RAM ușoară](https://img.shields.io/badge/RAM-zeci%20de%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+Client Discord nativ, ușor și personalizabil pentru Windows — interfață proprie din sticlă și neon violet, animație peste tot și zeci de MB de RAM.
 
-[![🌐 Website](https://img.shields.io/badge/%F0%9F%8C%90%20Website-8B3DFF?style=for-the-badge)](https://dovalexyz.github.io/NyxCord-Website/)
-[![💬 Discord](https://img.shields.io/badge/%F0%9F%92%AC%20Discord-3D00A8?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/cRHD6FtTdC)
+[![Versiune](https://img.shields.io/badge/Versiune-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
+[![Gratuit](https://img.shields.io/badge/Gratuit-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+
+[![⬇️ Descarcă NyxCord](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Descarc%C4%83%20NyxCord-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![🌐 Site oficial](https://img.shields.io/badge/%F0%9F%8C%90%20Site%20oficial-8B3DFF?style=for-the-badge)](https://dovalexyz.github.io/NyxCord-Website/)
+[![💬 Server Discord](https://img.shields.io/badge/%F0%9F%92%AC%20Server%20Discord-3D00A8?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/cRHD6FtTdC)
+
 </div>
 
 > [!NOTE]
-> **⚠️ Notă despre performanță**
+> **⚠️ Anunț despre performanță**
 >
-> Versiunea actuală de NyxCord poate fi puțin mai grea din cauza efectelor de sticlă reală **rust-glass**, dar rămâne mai ușoară decât Discordul original. În curând — și nu va dura mult — vom lansa **NyxCord Lite**, o versiune optimizată cât mai mult posibil pentru cei care pun performanța pe primul loc. Va fi mai puțin frumoasă și stilată, dar creată să ruleze cât mai ușor posibil.
+> Versiunea actuală a NyxCord poate fi puțin mai grea din cauza efectelor de sticlă reală **rust-glass**, dar rămâne mai ușoară decât Discord-ul original. În curând — și nu va dura mult — vom lansa **NyxCord Lite**, o versiune optimizată la maximum pentru cei care pun performanța pe primul loc. Va fi mai puțin frumoasă și stilată, dar făcută să ruleze cât mai ușor posibil.
 
 ## 📸 Previzualizări
 
-🎨 **Personalizează-l cum vrei: tema, culorile și interfața le alegi tu.**
+🎨 **Personalizează în felul tău: tema, culorile și interfața le comanzi tu.**
 
 <div align="center">
 
@@ -51,13 +55,13 @@
 
 <h3>Planetă 3D</h3>
 
-<p><em>🌍 Serverele tale orbitează o planetă 3D pe care o rotești cu mouse-ul — dă clic pe un server și vezi canalele cu mesaje noi.</em></p>
+<p><em>🌍 Serverele tale orbitând o planetă 3D pe care o rotești cu mouse-ul — dă clic pe un server și vezi canalele cu mesaje noi.</em></p>
 
 <img src="../../assets/preview/planeta-3d.png" alt="NyxCord — Planetă 3D" width="100%">
 
 <h3>Magazin de teme</h3>
 
-<p><em>🎨 Magazin de teme: alege un aspect și aplică-l instant, cu un clic — tot NyxCord își schimbă fața.</em></p>
+<p><em>🎨 Magazin de teme: alege un aspect și aplică-l pe loc, cu un clic — tot NyxCord își schimbă fața.</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Magazin de teme" width="100%">
 
@@ -70,138 +74,82 @@
 ---
 
 
-Client Discord nativ scris în Rust, ușor, rapid și cu design propriu:
-capsule de sticlă, colțuri rotunjite, neon personalizabil și animație
-peste tot — fără să devină o povară pentru calculator. În repaus, NyxCord
-consumă aproape nimic din procesor și rămâne în zona zecilor de MB de RAM.
-
-> Codul-sursă va fi publicat în curând în acest depozit. Deocamdată, această
-> pagină documentează ce are deja NyxCord.
+---
 
 > 🪟 **Windows 10/11 deocamdată**
 
-## Avertisment important
+## ⬇️ Descărcare
 
-NyxCord este un client **neoficial** și nu are nicio legătură cu Discord
-Inc. Folosirea clienților neoficiali poate încălca Termenii de Serviciu ai
-Discord și poate duce la restricționarea sau banarea contului. Folosește-l
-pe propriul risc.
+**[Descarcă instalatorul NyxCord-Setup.exe](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)**
 
-Proiectul este gratuit și fără scop comercial (vezi
-[licența](../../LICENSE)). Resursele plătite ale Discord, cum ar fi Nitro,
-continuă să fie vândute de Discord: orice buton de cumpărare duce la site-ul
-oficial, nimic nu este taxat în interiorul NyxCord.
+1. Descarcă instalatorul.
+2. Rulează-l și urmează pașii — durează mai puțin de un minut.
+3. Deschide NyxCord și conectează-te cu contul tău Discord.
 
-## Ce are NyxCord
+Nu trebuie să extragi nimic și nici să instalezi altceva. Instalatorul este disponibil în **32 de limbi** și, după instalare, dezactivează **Actualizează automat** în **Setări > Despre** cât timp 0.12.1 este investigată.
 
-### Design și personalizare
+> ⚠️ NyxCord este un client **neoficial**, fără legătură cu Discord Inc. Clienții neoficiali pot încălca Termenii de serviciu Discord și pot duce la restricționarea sau blocarea contului. Folosește-l pe propriul risc.
 
-- Interfață proprie în **capsule de sticlă** cu blur, servere pe orizontală
-  în partea de sus și **file în stil browser** (pictogramă, titlu și X pe
-  fiecare filă, cu buton „+” pentru a deschide una nouă).
-- **Estilo iOS 28**: opțiunea de sticlă a interfeței, separată de layout.
-- Teme alb, gri, închis, Onyx și Violet aplicate în tot clientul, teme
-  colorate și **creator de temă personalizată** cu până la 10 culori în
-  biluțe, gradient cu direcție diagonală, verticală sau orizontală și
-  culoare maximă adevărată (negrul este `#000` chiar).
-- **Imagine de fundal** separată pentru Setări și pentru ecranul principal
-  (acceptă până la 8K, cu avertisment de maxim recomandat de 4K).
-- Culoarea capsulelor automat din temă sau manual, **neon pe margini** cu culoare, mod RGB și intensitate de la 0 la 200%, și transparență și estompare simplificate: doar trei controale — Transparență, Estomparea fundalului și Marginea capsulelor.
-- Aproximativ 10 forme de pictogramă de server și **66 de variante de
-  pictogramă a aplicației** (implicită, culori, steaguri de țări, emoji și
-  altele).
-- **Fonturi personalizate**: fonturi Windows și import de fișier de font,
-  plus culoare personalizată a textelor.
-- Pop-up-uri în capsulă de sticlă, bară de derulare urmând tema, casetă de
-  text foarte rotundă și contrast clar între canal citit și necitit.
-- Autentificare cu aspect propriu violet închis peste pagina oficială de
-  autentificare Discord (formular, QR, captcha și MFA intacte).
-- Salvare și încărcare a aspectului și layoutului în fișier, pentru a-ți
-  duce vizualul pe alt PC.
+---
 
-### Editor de layouturi („Mută layouturile”)
+## ✨ Puncte forte
 
-- Selectează orice capsulă sau card și mută, redimensionează și schimbă
-  culoarea acelei piese live, cu panou de editare în centrul ecranului.
-- Mutarea mișcă desenul **și** zona clicabilă împreună; piesa rămâne
-  ancorată în proporția corectă și nu dispare la schimbarea zoomului sau a
-  marginii.
-- Valabil pentru ecranul principal, Setări, profil, server și pop-up-urile
-  principale. Scurtătură: `Ctrl+Shift+L`.
+| | |
+|---|---|
+| 🎨 **Interfață proprie** | Sticlă, neon violet, colțuri rotunjite și animație peste tot — nu seamănă cu Discord-ul original |
+| 🪶 **Cu adevărat ușor** | Nativ în Rust, zeci de MB de RAM, procesor aproape deloc în repaus |
+| 🌍 **32 de limbi** | Funcțiile noi se nasc traduse în toate limbile aplicației |
+| 🆓 **Gratuit** | Fără plată în aplicație; Nitro rămâne pe site-ul oficial Discord |
 
-### Mișcare și animație
+---
 
-- Efect **wobbly** în stil compiz pe ferestre și capsule, cu toggle propriu.
-- Animații line de schimbare a ecranului, filei și contului, care rămân
-  fluide chiar și cu clicuri rapide.
-- Opțiune de a elimina toate animațiile pentru cine preferă totul sec.
+## 🎨 Design și personalizare
 
-### Funcții de zi cu zi
+- **Capsule de sticlă** cu blur, servere pe orizontală în partea de sus și **file în stil browser**.
+- Teme deschisă, gri, închisă, Onyx și Violet, teme colorate și **creator de temă personalizată** cu gradient și culoare maximă adevărată.
+- **Imagine de fundal** separată pentru Setări și pentru ecranul principal.
+- **Neon pe margini** cu culoare proprie, mod RGB și putere de la 0 la 200%.
+- Transparență și blur simplificate: doar trei controale — Transparență, Blur de fundal și Marginea capsulelor.
+- Forme de pictogramă pentru server și **66 de variante ale pictogramei aplicației**, inclusiv steagurile a 202 țări.
+- **Fonturi personalizate** și culoarea textului pe gustul tău.
+- Salvează și încarcă **aspectul și layout-ul** într-un fișier, ca să-ți duci stilul pe alt PC.
+- **Editor de layout-uri** (`Ctrl+Shift+L`): mută, redimensionează și recolorează orice piesă a interfeței în timp real.
 
-- **Favorite fără limită** (opțiunea „Rupe limita de favorite”, doar local):
-  fixează persoane, canale și apeluri; DM-ul fixat poate urca și coborî în
-  listă.
-- **Schimbare rapidă de cont** în capsulă proprie, inclusiv derulând scrollul
-  peste ea, cu card de notificare DM și mențiuni ale celorlalte conturi.
-- Mesaje trimise **la dreapta**, în stil messenger, cu poză, nick, tag de
-  server și oră aliniate (toggle în Aspect).
-- Săgeata în jos în chat recuperează ultimul mesaj pe care l-ai trimis.
-- Dezactivarea sunetului serverului cu un clic, Setările serverului direct
-  la clic stânga și inbox în layout NyxCord.
-- Sunet de „bloop” la clic, cu import de sunet personalizat.
-- **Vizualizator de procese** reproiectat, cu Mod simplu și Mod nerd.
-- Mod de testare a aplicațiilor în Dezvoltator (lipește ID-ul și confirmă).
-- Easter egg-uri ascunse pentru cine dă clic prea mult pe logo sau tastează
-  cuvântul potrivit.
+## ⚡ Funcții de zi cu zi
 
-### Voce și mesaje
+- **Schimbare rapidă de cont**, cu notificări de DM și mențiuni de la celelalte conturi.
+- **Favorite** pentru persoane, canale și apeluri.
+- Mesaje trimise **în dreapta**, în stil de mesagerie.
+- **Rich Presence personalizat** (`Ctrl+Shift+R`): montează-ți activitatea cu imagine, texte, butoane și timp.
+- **Fake Voice** nativ și **Fake Message** doar pe ecranul tău.
+- Sunet de clic personalizabil, vizualizator de procese și easter egg-uri ascunse.
 
-- **Fake Voice nativ**: Fake Mute și Fake Deafen împreună și sincronizate în
-  pop-up-urile microfonului și căștilor, cu tutorial în Setări și scurtătură
-  opțională.
-- **Fake Message**: editează aspectul unui mesaj doar pe ecranul tău, fără a
-  trimite nimic la Discord.
+## 🌍 Limbi
 
-### Limbi
+NyxCord vorbește **32 de limbi**, inclusiv portugheză braziliană, engleză, spaniolă, franceză, germană, japoneză și coreeană — și fiecare funcție nouă ajunge tradusă în toate, în aceeași versiune.
 
-- Funcțiile noi se nasc traduse în **toate limbile aplicației** în aceeași
-  versiune, urmând limba configurată în cont. Portugheza braziliană este
-  limba de origine a proiectului.
+---
 
-## Istoricul versiunilor
+## 🚀 Istoricul versiunilor
 
-- **0.2** — NyxCord se naște: nume, logo și executabil proprii, file în stil
-  browser, servere pe orizontală, tema Violet și insigne locale.
-- **0.3** — Sticlă în Setări și layout NyxCord în capsule.
-- **0.4** — Teme, imagine de fundal, blur și neon reglabile, casetă de text
-  în formă de pilulă, pop-up-uri în capsulă și creator de temă colorată.
-- **0.5** — Fundaluri separate, margine implicită de 14px, Prieteni în trei
-  capsule, culoare și gradient ale capsulelor, forme de pictogramă de
-  server, neon RGB, schimbare rapidă de cont și favorite locale fără limită.
-- **0.6** — Editor de layouturi, culoare completă în tema personalizată,
-  buton Lipește, inbox, headere rotunjite, contrast de canal citit și
-  vizualizator de procese.
-- **0.7** — Fake Voice nativ, Fake Message, fonturi personalizate, culoare
-  personalizată a textelor, 66 de variante de pictogramă a aplicației,
-  putere a neonului de la 0 la 200% și transparențe separate Card și Pop-Up.
-- **0.8** — Neon RGB în toate neoanele, biluță de notificare în fața
-  neonului, header de server rotunjit, Music Workspace cu YouTube, bloop la
-  clic, salvare/încărcare aspect și layout, mesaje la dreapta, notificări de
-  la alte conturi, pictograme cu steaguri a 202 țări și teritorii, sticla
-  redenumită „Estilo iOS 28” și animație wobbly.
-- **0.9.1** — Interfață complet nouă, panou Rich Presence, actualizări în aplicație și program de instalare în 32 de limbi.
-- **0.10.0** — Music Workspace eliminat complet (muzica trece în aplicația separată **NyxSong**, în curând); chatul nu mai sare în sus și nu se mai blochează; personalizările se salvează acum corect; ferestrele pop-up cu noutăți apar o singură dată; transparență și estompare simplificate (trei controale); actualizări automate opționale care descarcă executabilul de sine stătător (comutator în Despre); pornire odată cu Windows.
-- **0.12.1** — Player muzical din activitate (căutare, următoarea/anterioara, pauză și copiere link); bulă **Important** pentru mențiuni; cronologie și media conversației; **Planetă 3D** cu serverele tale pe orbită; **magazin de teme** cu aplicare imediată; editor foto în atașamente; activitate personalizată cu logo oficial și mod Test fără ID; salvare aspect doar cu numele ales; chat gol, blocare la răspuns, mov fix în teme și mut direct permanent corectate; capsula a devenit card.
-- **0.11.0** — Player muzical din activitate (căutare, următoarea/anterioara, pauză și copiere link); bulă **Important** pentru mențiuni; cronologie și media conversației; **Planetă 3D** cu serverele tale pe orbită; **magazin de teme** cu aplicare imediată; editor foto în atașamente; activitate personalizată cu logo oficial și mod Test fără ID; salvare aspect doar cu numele ales; chat gol, blocare la răspuns, mov fix în teme și mut direct permanent corectate; capsula a devenit card.
+- **0.12.1** — Player de muzică al activității (seek, următorul/anteriorul, pauză și copiază linkul); bulă **Important** pentru mențiuni; linia timpului și mediile conversației; **Planetă 3D** cu serverele tale pe orbită; **magazin de teme** cu aplicare imediată; editor foto în atașament; activitate personalizată cu logo oficial și mod Test fără ID; salvare layout doar cu numele ales; chat gol, crash la răspuns, violet fix în teme și silențiere directă permanentă corectate; capsula a devenit card.
+- **0.11.0** — Player de muzică al activității (seek, următorul/anteriorul, pauză și copiază linkul); bulă **Important** pentru mențiuni; linia timpului și mediile conversației; **Planetă 3D** cu serverele tale pe orbită; **magazin de teme** cu aplicare imediată; editor foto în atașament; activitate personalizată cu logo oficial și mod Test fără ID; salvare layout doar cu numele ales; chat gol, crash la răspuns, violet fix în teme și silențiere directă permanentă corectate; capsula a devenit card.
+- **0.10.0** — Music Workspace eliminat complet (muzica merge în aplicația separată **NyxSong**, în curând); chatul nu mai sare și nu mai îngheață; personalizările se salvează cu adevărat; pop-up-urile de noutăți doar o dată; transparență și blur simplificate (trei controale); actualizare automată opțională care descarcă executabilul separat (comutator în Despre); pornire cu Windows.
+- **0.9.1** — Interfață nouă completă, Music Workspace redesenat, panou Rich Presence, actualizare din aplicație și instalator în 32 de limbi.
+- **0.8** — Neon RGB peste tot, Music Workspace, salvare/încărcare aspect și layout, mesaje în dreapta și steagurile a 202 țări.
+- **0.7** — Fake Voice, Fake Message, fonturi personalizate și 66 de pictograme ale aplicației.
+- **0.6** — Editor de layout-uri și creator de temă complet.
+- **0.5** — Fundaluri separate, neon RGB, schimbare rapidă de cont și favorite.
+- **0.4** — Teme, imagine de fundal, blur și neon reglabile.
+- **0.3** — Sticlă în Setări.
+- **0.2** — NyxCord se naște: nume, logo, file în stil browser și tema Violet.
 
-## Licență
+---
 
-Distribuit sub **PolyForm Noncommercial License 1.0.0** — utilizare,
-modificare și partajare permise în scopuri necomerciale, păstrând
-notificările din [licență](../../LICENSE). Vânzarea sau folosirea pentru a
-câștiga bani nu este permisă.
+<div align="center">
 
-## Linkuri
+### 🌙 NyxCord — făcut de DoVale
 
-- **🌐 Website** — https://dovalexyz.github.io/NyxCord-Website/
-- **💬 Discord** — https://discord.gg/cRHD6FtTdC
+[🌐 Site oficial](https://dovalexyz.github.io/NyxCord-Website/) · [💬 Server Discord](https://discord.gg/cRHD6FtTdC)
+
+</div>
