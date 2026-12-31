@@ -1,3 +1,8 @@
+<a id="downloads-indisponiveis"></a>
+
+> [!WARNING]
+> ⚠️ **Downloads temporariamente indisponíveis** — estamos investigando um problema na versão 0.12.1. Não baixe nem use a 0.12.1 por enquanto. Aguarde um novo aviso aqui.
+
 <div align="center">
 
 **Português (Brasil)** · [English (US)](README.en-US.md) · [English (UK)](docs/i18n/README.en-GB.md) · [Español (España)](docs/i18n/README.es-ES.md) · [Español (Latinoamérica)](docs/i18n/README.es-419.md) · [Français](docs/i18n/README.fr.md) · [Deutsch](docs/i18n/README.de.md) · [Italiano](docs/i18n/README.it.md) · [Nederlands](docs/i18n/README.nl.md) · [Polski](docs/i18n/README.pl.md) · [Русский](docs/i18n/README.ru.md) · [Українська](docs/i18n/README.uk.md) · [Türkçe](docs/i18n/README.tr.md) · [日本語](docs/i18n/README.ja.md) · [한국어](docs/i18n/README.ko.md) · [简体中文](docs/i18n/README.zh-CN.md) · [繁體中文](docs/i18n/README.zh-TW.md) · [Български](docs/i18n/README.bg.md) · [Čeština](docs/i18n/README.cs.md) · [Dansk](docs/i18n/README.da.md) · [Ελληνικά](docs/i18n/README.el.md) · [Suomi](docs/i18n/README.fi.md) · [हिन्दी](docs/i18n/README.hi.md) · [Hrvatski](docs/i18n/README.hr.md) · [Magyar](docs/i18n/README.hu.md) · [Bahasa Indonesia](docs/i18n/README.id.md) · [Lietuvių](docs/i18n/README.lt.md) · [Norsk](docs/i18n/README.no.md) · [Română](docs/i18n/README.ro.md) · [Svenska](docs/i18n/README.sv-SE.md) · [ไทย](docs/i18n/README.th.md) · [Tiếng Việt](docs/i18n/README.vi.md)
@@ -14,12 +19,12 @@
 
 Cliente Discord nativo, leve e personalizável para Windows — interface própria em vidro e neon roxo, animação em tudo e dezenas de MB de RAM.
 
-[![Versão](https://img.shields.io/badge/vers%C3%A3o-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest)
-[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest)
+[![Versão](https://img.shields.io/badge/vers%C3%A3o-0.12.1-5B00FF?style=for-the-badge)](#downloads-indisponiveis)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](#downloads-indisponiveis)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
-[![Gratuito](https://img.shields.io/badge/gratuito-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest)
+[![Gratuito](https://img.shields.io/badge/gratuito-5B00FF?style=for-the-badge)](#downloads-indisponiveis)
 
-[![⬇️ Baixar o NyxCord](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Baixar%20o%20NyxCord-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/download/v0.12.1/NyxCord-Setup.exe)
+[![⬇️ Baixar o NyxCord](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Baixar%20o%20NyxCord-5B00FF?style=for-the-badge)](#downloads-indisponiveis)
 [![🌐 Site oficial](https://img.shields.io/badge/%F0%9F%8C%90%20Site%20oficial-8B3DFF?style=for-the-badge)](https://dovalexyz.github.io/NyxCord-Website/)
 [![💬 Servidor no Discord](https://img.shields.io/badge/%F0%9F%92%AC%20Servidor%20no%20Discord-3D00A8?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/cRHD6FtTdC)
 
@@ -75,7 +80,7 @@ Cliente Discord nativo, leve e personalizável para Windows — interface própr
 
 ## ⬇️ Download
 
-**[Baixar o instalador NyxCord-Setup.exe](https://github.com/dovalexyz/NyxCord/releases/download/v0.12.1/NyxCord-Setup.exe)**
+**[Baixar o instalador NyxCord-Setup.exe](#downloads-indisponiveis)**
 
 1. Baixe o instalador.
 2. Execute e siga os passos — leva menos de um minuto.
