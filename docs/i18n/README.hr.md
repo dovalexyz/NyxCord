@@ -11,7 +11,7 @@
 
 **Discord na tvoj način: staklene kapsule, ljubičasti neon i animacija posvuda — stvarno lagan.**
 
-[![Verzija 0.11.0](https://img.shields.io/badge/verzija-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Verzija 0.12.1](https://img.shields.io/badge/verzija-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licenca PolyForm Noncommercial](https://img.shields.io/badge/licenca-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -184,7 +184,7 @@ NyxCorda.
   u „Estilo iOS 28” i wobbly animacija.
 - **0.9.1** — Potpuno novo sučelje, ploča Rich Presence, ažuriranja u aplikaciji i instalacijski program na 32 jezika.
 - **0.10.0** — Music Workspace potpuno uklonjen (glazba prelazi u zasebnu aplikaciju **NyxSong**, uskoro); chat više ne skače gore niti se smrzava; prilagodbe se sada ispravno spremaju; skočni prozori s novostima prikazuju se samo jednom; pojednostavljena prozirnost i zamućenje (tri kontrole); neobavezna automatska ažuriranja koja preuzimaju samostalnu izvršnu datoteku (prekidač u odjeljku O aplikaciji); pokretanje s Windowsima.
-- **0.11.0** — Glazbeni player iz aktivnosti (traženje, sljedeća/prethodna, pauza i kopiranje poveznice); mjehurić **Važno** za spominjanja; vremenska crta i mediji razgovora; **3D planet** s vašim poslužiteljima u orbiti; **trgovina tema** s trenutačnom primjenom; uređivač fotografija u privicima; prilagođena aktivnost sa službenim logotipom i način Test bez ID-a; spremanje rasporeda samo s odabranim nazivom; prazan chat, rušenje pri odgovaranju, fiksna ljubičasta u temama i izravno trajno utišavanje ispravljeni; kapsula je postala kartica.
+- **0.12.1** — Glazbeni player iz aktivnosti (traženje, sljedeća/prethodna, pauza i kopiranje poveznice); mjehurić **Važno** za spominjanja; vremenska crta i mediji razgovora; **3D planet** s vašim poslužiteljima u orbiti; **trgovina tema** s trenutačnom primjenom; uređivač fotografija u privicima; prilagođena aktivnost sa službenim logotipom i način Test bez ID-a; spremanje rasporeda samo s odabranim nazivom; prazan chat, rušenje pri odgovaranju, fiksna ljubičasta u temama i izravno trajno utišavanje ispravljeni; kapsula je postala kartica.
 
 ## Licenca
 
