@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Màn hình chính" width="100%">
+<h3>Màn hình chính</h3>
 
-<em>Màn hình chính</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — Màn hình chính" width="100%">
+
+<h3>Máy chủ</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Máy chủ" width="100%">
 
-<em>Máy chủ</em>
+<h3>Cài đặt</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Cài đặt" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — Cài đặt" width="100%">
 
-<em>Cài đặt</em>
+<h3>Hành tinh 3D</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — Hành tinh 3D" width="100%">
+<p><em>🌍 Các máy chủ của bạn quay quanh một hành tinh 3D mà bạn xoay bằng chuột — nhấp vào máy chủ để xem các kênh có tin nhắn mới.</em></p>
 
-<em>🌍 Các máy chủ của bạn quay quanh một hành tinh 3D mà bạn xoay bằng chuột — nhấp vào máy chủ để xem các kênh có tin nhắn mới.</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — Hành tinh 3D" width="100%">
+
+<h3>Cửa hàng chủ đề</h3>
+
+<p><em>🎨 Cửa hàng chủ đề: chọn một giao diện và áp dụng ngay, chỉ một cú nhấp — toàn bộ NyxCord đổi diện mạo.</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Cửa hàng chủ đề" width="100%">
 
-<em>🎨 Cửa hàng chủ đề: chọn một giao diện và áp dụng ngay, chỉ một cú nhấp — toàn bộ NyxCord đổi diện mạo.</em>
+<h3>Ví dụ về chủ đề mặc định</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Ví dụ về chủ đề mặc định" width="100%">
 
 </div>
 

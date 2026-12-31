@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Начален екран" width="100%">
+<h3>Начален екран</h3>
 
-<em>Начален екран</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — Начален екран" width="100%">
+
+<h3>Сървър</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Сървър" width="100%">
 
-<em>Сървър</em>
+<h3>Настройки</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Настройки" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — Настройки" width="100%">
 
-<em>Настройки</em>
+<h3>3D планета</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D планета" width="100%">
+<p><em>🌍 Сървърите ти обикалят около 3D планета, която въртиш с мишката — кликни сървър и виж каналите с нови съобщения.</em></p>
 
-<em>🌍 Сървърите ти обикалят около 3D планета, която въртиш с мишката — кликни сървър и виж каналите с нови съобщения.</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — 3D планета" width="100%">
+
+<h3>Магазин за теми</h3>
+
+<p><em>🎨 Магазин за теми: избери визия и я приложи веднага, с един клик — целият NyxCord сменя лицето си.</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Магазин за теми" width="100%">
 
-<em>🎨 Магазин за теми: избери визия и я приложи веднага, с един клик — целият NyxCord сменя лицето си.</em>
+<h3>Пример за тема по подразбиране</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Пример за тема по подразбиране" width="100%">
 
 </div>
 

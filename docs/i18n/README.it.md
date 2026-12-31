@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Schermata iniziale" width="100%">
+<h3>Schermata iniziale</h3>
 
-<em>Schermata iniziale</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — Schermata iniziale" width="100%">
+
+<h3>Server</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Server" width="100%">
 
-<em>Server</em>
+<h3>Impostazioni</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Impostazioni" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — Impostazioni" width="100%">
 
-<em>Impostazioni</em>
+<h3>Pianeta 3D</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — Pianeta 3D" width="100%">
+<p><em>🌍 I tuoi server in orbita attorno a un pianeta 3D che ruoti con il mouse: clicca un server e guarda i canali con nuovi messaggi.</em></p>
 
-<em>🌍 I tuoi server in orbita attorno a un pianeta 3D che ruoti con il mouse: clicca un server e guarda i canali con nuovi messaggi.</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — Pianeta 3D" width="100%">
+
+<h3>Negozio di temi</h3>
+
+<p><em>🎨 Negozio di temi: scegli un look e applicalo subito, con un clic — tutto NyxCord cambia faccia.</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Negozio di temi" width="100%">
 
-<em>🎨 Negozio di temi: scegli un look e applicalo subito, con un clic — tutto NyxCord cambia faccia.</em>
+<h3>Esempio di tema predefinito</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Esempio di tema predefinito" width="100%">
 
 </div>
 

@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Početni zaslon" width="100%">
+<h3>Početni zaslon</h3>
 
-<em>Početni zaslon</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — Početni zaslon" width="100%">
+
+<h3>Poslužitelj</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Poslužitelj" width="100%">
 
-<em>Poslužitelj</em>
+<h3>Postavke</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Postavke" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — Postavke" width="100%">
 
-<em>Postavke</em>
+<h3>3D planet</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D planet" width="100%">
+<p><em>🌍 Tvoji poslužitelji kruže oko 3D planeta koji okrećeš mišem — klikni poslužitelj i pogledaj kanale s novim porukama.</em></p>
 
-<em>🌍 Tvoji poslužitelji kruže oko 3D planeta koji okrećeš mišem — klikni poslužitelj i pogledaj kanale s novim porukama.</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — 3D planet" width="100%">
+
+<h3>Trgovina tema</h3>
+
+<p><em>🎨 Trgovina tema: odaberi izgled i primijeni ga odmah, jednim klikom — cijeli NyxCord mijenja lice.</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Trgovina tema" width="100%">
 
-<em>🎨 Trgovina tema: odaberi izgled i primijeni ga odmah, jednim klikom — cijeli NyxCord mijenja lice.</em>
+<h3>Primjer zadane teme</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Primjer zadane teme" width="100%">
 
 </div>
 

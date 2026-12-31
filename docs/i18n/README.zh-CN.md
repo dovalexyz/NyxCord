@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — 主屏幕" width="100%">
+<h3>主屏幕</h3>
 
-<em>主屏幕</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — 主屏幕" width="100%">
+
+<h3>服务器</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — 服务器" width="100%">
 
-<em>服务器</em>
+<h3>设置</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — 设置" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — 设置" width="100%">
 
-<em>设置</em>
+<h3>3D 星球</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D 星球" width="100%">
+<p><em>🌍 你的服务器环绕着一颗可用鼠标旋转的 3D 星球——点击服务器即可查看有新消息的频道。</em></p>
 
-<em>🌍 你的服务器环绕着一颗可用鼠标旋转的 3D 星球——点击服务器即可查看有新消息的频道。</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — 3D 星球" width="100%">
+
+<h3>主题商店</h3>
+
+<p><em>🎨 主题商店：选一个外观，一键立即应用——整个 NyxCord 换一张脸。</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — 主题商店" width="100%">
 
-<em>🎨 主题商店：选一个外观，一键立即应用——整个 NyxCord 换一张脸。</em>
+<h3>默认主题示例</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — 默认主题示例" width="100%">
 
 </div>
 

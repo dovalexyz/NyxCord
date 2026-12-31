@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Domovská obrazovka" width="100%">
+<h3>Domovská obrazovka</h3>
 
-<em>Domovská obrazovka</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — Domovská obrazovka" width="100%">
+
+<h3>Server</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Server" width="100%">
 
-<em>Server</em>
+<h3>Nastavení</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Nastavení" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — Nastavení" width="100%">
 
-<em>Nastavení</em>
+<h3>3D planeta</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D planeta" width="100%">
+<p><em>🌍 Tvé servery obíhají 3D planetu, kterou otáčíš myší — klikni na server a uvidíš kanály s novými zprávami.</em></p>
 
-<em>🌍 Tvé servery obíhají 3D planetu, kterou otáčíš myší — klikni na server a uvidíš kanály s novými zprávami.</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — 3D planeta" width="100%">
+
+<h3>Obchod s motivy</h3>
+
+<p><em>🎨 Obchod s motivy: vyber si vzhled a použij ho hned, jedním kliknutím — celý NyxCord změní tvář.</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Obchod s motivy" width="100%">
 
-<em>🎨 Obchod s motivy: vyber si vzhled a použij ho hned, jedním kliknutím — celý NyxCord změní tvář.</em>
+<h3>Příklad výchozího motivu</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Příklad výchozího motivu" width="100%">
 
 </div>
 

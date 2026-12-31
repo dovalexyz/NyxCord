@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Pradžios ekranas" width="100%">
+<h3>Pradžios ekranas</h3>
 
-<em>Pradžios ekranas</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — Pradžios ekranas" width="100%">
+
+<h3>Serveris</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Serveris" width="100%">
 
-<em>Serveris</em>
+<h3>Nustatymai</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Nustatymai" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — Nustatymai" width="100%">
 
-<em>Nustatymai</em>
+<h3>3D planeta</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D planeta" width="100%">
+<p><em>🌍 Tavo serveriai skrieja aplink 3D planetą, kurią suki pele — spustelėk serverį ir pamatyk kanalus su naujomis žinutėmis.</em></p>
 
-<em>🌍 Tavo serveriai skrieja aplink 3D planetą, kurią suki pele — spustelėk serverį ir pamatyk kanalus su naujomis žinutėmis.</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — 3D planeta" width="100%">
+
+<h3>Temų parduotuvė</h3>
+
+<p><em>🎨 Temų parduotuvė: pasirink išvaizdą ir pritaikyk iš karto, vienu spustelėjimu — visas NyxCord pakeičia veidą.</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Temų parduotuvė" width="100%">
 
-<em>🎨 Temų parduotuvė: pasirink išvaizdą ir pritaikyk iš karto, vienu spustelėjimu — visas NyxCord pakeičia veidą.</em>
+<h3>Numatytosios temos pavyzdys</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Numatytosios temos pavyzdys" width="100%">
 
 </div>
 

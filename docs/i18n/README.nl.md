@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Startscherm" width="100%">
+<h3>Startscherm</h3>
 
-<em>Startscherm</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — Startscherm" width="100%">
+
+<h3>Server</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Server" width="100%">
 
-<em>Server</em>
+<h3>Instellingen</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Instellingen" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — Instellingen" width="100%">
 
-<em>Instellingen</em>
+<h3>3D-planeet</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D-planeet" width="100%">
+<p><em>🌍 Je servers in een baan om een 3D-planeet die je met de muis draait — klik op een server en zie de kanalen met nieuwe berichten.</em></p>
 
-<em>🌍 Je servers in een baan om een 3D-planeet die je met de muis draait — klik op een server en zie de kanalen met nieuwe berichten.</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — 3D-planeet" width="100%">
+
+<h3>Themawinkel</h3>
+
+<p><em>🎨 Themawinkel: kies een look en pas hem meteen toe, met één klik — heel NyxCord krijgt een nieuw gezicht.</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Themawinkel" width="100%">
 
-<em>🎨 Themawinkel: kies een look en pas hem meteen toe, met één klik — heel NyxCord krijgt een nieuw gezicht.</em>
+<h3>Voorbeeld van standaardthema</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Voorbeeld van standaardthema" width="100%">
 
 </div>
 

@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Aloitusnäyttö" width="100%">
+<h3>Aloitusnäyttö</h3>
 
-<em>Aloitusnäyttö</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — Aloitusnäyttö" width="100%">
+
+<h3>Palvelin</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Palvelin" width="100%">
 
-<em>Palvelin</em>
+<h3>Asetukset</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Asetukset" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — Asetukset" width="100%">
 
-<em>Asetukset</em>
+<h3>3D-planeetta</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D-planeetta" width="100%">
+<p><em>🌍 Palvelimesi kiertävät 3D-planeettaa, jota pyörität hiirellä — klikkaa palvelinta ja näe kanavat, joissa on uusia viestejä.</em></p>
 
-<em>🌍 Palvelimesi kiertävät 3D-planeettaa, jota pyörität hiirellä — klikkaa palvelinta ja näe kanavat, joissa on uusia viestejä.</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — 3D-planeetta" width="100%">
+
+<h3>Teemakauppa</h3>
+
+<p><em>🎨 Teemakauppa: valitse ulkoasu ja ota se käyttöön heti, yhdellä klikkauksella — koko NyxCord vaihtaa ilmettä.</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Teemakauppa" width="100%">
 
-<em>🎨 Teemakauppa: valitse ulkoasu ja ota se käyttöön heti, yhdellä klikkauksella — koko NyxCord vaihtaa ilmettä.</em>
+<h3>Oletusteeman esimerkki</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Oletusteeman esimerkki" width="100%">
 
 </div>
 

@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — 홈 화면" width="100%">
+<h3>홈 화면</h3>
 
-<em>홈 화면</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — 홈 화면" width="100%">
+
+<h3>서버</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — 서버" width="100%">
 
-<em>서버</em>
+<h3>설정</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — 설정" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — 설정" width="100%">
 
-<em>설정</em>
+<h3>3D 행성</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D 행성" width="100%">
+<p><em>🌍 마우스로 돌리는 3D 행성 주위를 서버들이 공전합니다 — 서버를 클릭하면 새 메시지가 있는 채널을 볼 수 있어요.</em></p>
 
-<em>🌍 마우스로 돌리는 3D 행성 주위를 서버들이 공전합니다 — 서버를 클릭하면 새 메시지가 있는 채널을 볼 수 있어요.</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — 3D 행성" width="100%">
+
+<h3>테마 상점</h3>
+
+<p><em>🎨 테마 상점: 원하는 룩을 골라 한 번의 클릭으로 바로 적용 — NyxCord 전체의 얼굴이 바뀝니다.</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — 테마 상점" width="100%">
 
-<em>🎨 테마 상점: 원하는 룩을 골라 한 번의 클릭으로 바로 적용 — NyxCord 전체의 얼굴이 바뀝니다.</em>
+<h3>기본 테마 예시</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — 기본 테마 예시" width="100%">
 
 </div>
 

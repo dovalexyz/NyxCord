@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Layar utama" width="100%">
+<h3>Layar utama</h3>
 
-<em>Layar utama</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — Layar utama" width="100%">
+
+<h3>Server</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Server" width="100%">
 
-<em>Server</em>
+<h3>Pengaturan</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Pengaturan" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — Pengaturan" width="100%">
 
-<em>Pengaturan</em>
+<h3>Planet 3D</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — Planet 3D" width="100%">
+<p><em>🌍 Servermu mengorbit planet 3D yang kamu putar dengan mouse — klik server dan lihat channel dengan pesan baru.</em></p>
 
-<em>🌍 Servermu mengorbit planet 3D yang kamu putar dengan mouse — klik server dan lihat channel dengan pesan baru.</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — Planet 3D" width="100%">
+
+<h3>Toko Tema</h3>
+
+<p><em>🎨 Toko Tema: pilih tampilan dan terapkan seketika, sekali klik — seluruh NyxCord berganti wajah.</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Toko Tema" width="100%">
 
-<em>🎨 Toko Tema: pilih tampilan dan terapkan seketika, sekali klik — seluruh NyxCord berganti wajah.</em>
+<h3>Contoh Tema Bawaan</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Contoh Tema Bawaan" width="100%">
 
 </div>
 

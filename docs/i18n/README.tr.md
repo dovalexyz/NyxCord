@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Ana ekran" width="100%">
+<h3>Ana ekran</h3>
 
-<em>Ana ekran</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — Ana ekran" width="100%">
+
+<h3>Sunucu</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Sunucu" width="100%">
 
-<em>Sunucu</em>
+<h3>Ayarlar</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Ayarlar" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — Ayarlar" width="100%">
 
-<em>Ayarlar</em>
+<h3>3D Gezegen</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D Gezegen" width="100%">
+<p><em>🌍 Sunucuların, fareyle döndürdüğün bir 3D gezegenin yörüngesinde — bir sunucuya tıkla ve yeni mesajlı kanalları gör.</em></p>
 
-<em>🌍 Sunucuların, fareyle döndürdüğün bir 3D gezegenin yörüngesinde — bir sunucuya tıkla ve yeni mesajlı kanalları gör.</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — 3D Gezegen" width="100%">
+
+<h3>Tema Mağazası</h3>
+
+<p><em>🎨 Tema Mağazası: bir görünüm seç ve tek tıkla anında uygula — NyxCord'un tamamı yüz değiştirir.</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Tema Mağazası" width="100%">
 
-<em>🎨 Tema Mağazası: bir görünüm seç ve tek tıkla anında uygula — NyxCord'un tamamı yüz değiştirir.</em>
+<h3>Varsayılan Tema Örneği</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Varsayılan Tema Örneği" width="100%">
 
 </div>
 

@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — หน้าจอหลัก" width="100%">
+<h3>หน้าจอหลัก</h3>
 
-<em>หน้าจอหลัก</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — หน้าจอหลัก" width="100%">
+
+<h3>เซิร์ฟเวอร์</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — เซิร์ฟเวอร์" width="100%">
 
-<em>เซิร์ฟเวอร์</em>
+<h3>การตั้งค่า</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — การตั้งค่า" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — การตั้งค่า" width="100%">
 
-<em>การตั้งค่า</em>
+<h3>ดาวเคราะห์ 3D</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — ดาวเคราะห์ 3D" width="100%">
+<p><em>🌍 เซิร์ฟเวอร์ของคุณโคจรรอบดาวเคราะห์ 3D ที่หมุนด้วยเมาส์ — คลิกเซิร์ฟเวอร์เพื่อดูช่องที่มีข้อความใหม่</em></p>
 
-<em>🌍 เซิร์ฟเวอร์ของคุณโคจรรอบดาวเคราะห์ 3D ที่หมุนด้วยเมาส์ — คลิกเซิร์ฟเวอร์เพื่อดูช่องที่มีข้อความใหม่</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — ดาวเคราะห์ 3D" width="100%">
+
+<h3>ร้านธีม</h3>
+
+<p><em>🎨 ร้านธีม: เลือกสไตล์แล้วใช้ทันทีในคลิกเดียว — NyxCord ทั้งแอปเปลี่ยนโฉม</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — ร้านธีม" width="100%">
 
-<em>🎨 ร้านธีม: เลือกสไตล์แล้วใช้ทันทีในคลิกเดียว — NyxCord ทั้งแอปเปลี่ยนโฉม</em>
+<h3>ตัวอย่างธีมเริ่มต้น</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — ตัวอย่างธีมเริ่มต้น" width="100%">
 
 </div>
 

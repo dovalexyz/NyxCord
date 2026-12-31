@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Startskärm" width="100%">
+<h3>Startskärm</h3>
 
-<em>Startskärm</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — Startskärm" width="100%">
+
+<h3>Server</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Server" width="100%">
 
-<em>Server</em>
+<h3>Inställningar</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Inställningar" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — Inställningar" width="100%">
 
-<em>Inställningar</em>
+<h3>3D-planet</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D-planet" width="100%">
+<p><em>🌍 Dina servrar kretsar runt en 3D-planet du snurrar med musen — klicka på en server och se kanalerna med nya meddelanden.</em></p>
 
-<em>🌍 Dina servrar kretsar runt en 3D-planet du snurrar med musen — klicka på en server och se kanalerna med nya meddelanden.</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — 3D-planet" width="100%">
+
+<h3>Temabutik</h3>
+
+<p><em>🎨 Temabutik: välj en look och tillämpa den direkt, med ett klick — hela NyxCord byter ansikte.</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Temabutik" width="100%">
 
-<em>🎨 Temabutik: välj en look och tillämpa den direkt, med ett klick — hela NyxCord byter ansikte.</em>
+<h3>Exempel på standardtema</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Exempel på standardtema" width="100%">
 
 </div>
 

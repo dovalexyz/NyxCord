@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — ホーム画面" width="100%">
+<h3>ホーム画面</h3>
 
-<em>ホーム画面</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — ホーム画面" width="100%">
+
+<h3>サーバー</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — サーバー" width="100%">
 
-<em>サーバー</em>
+<h3>設定</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — 設定" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — 設定" width="100%">
 
-<em>設定</em>
+<h3>3Dプラネット</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — 3Dプラネット" width="100%">
+<p><em>🌍 サーバーが、マウスで回せる3D惑星の周りを周回 — サーバーをクリックすると、新着メッセージのあるチャンネルが見られます。</em></p>
 
-<em>🌍 サーバーが、マウスで回せる3D惑星の周りを周回 — サーバーをクリックすると、新着メッセージのあるチャンネルが見られます。</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — 3Dプラネット" width="100%">
+
+<h3>テーマストア</h3>
+
+<p><em>🎨 テーマストア：見た目を選んでワンクリックで即適用 — NyxCord全体の顔が変わります。</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — テーマストア" width="100%">
 
-<em>🎨 テーマストア：見た目を選んでワンクリックで即適用 — NyxCord全体の顔が変わります。</em>
+<h3>デフォルトテーマの例</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — デフォルトテーマの例" width="100%">
 
 </div>
 

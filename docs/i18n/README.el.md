@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Αρχική οθόνη" width="100%">
+<h3>Αρχική οθόνη</h3>
 
-<em>Αρχική οθόνη</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — Αρχική οθόνη" width="100%">
+
+<h3>Διακομιστής</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Διακομιστής" width="100%">
 
-<em>Διακομιστής</em>
+<h3>Ρυθμίσεις</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Ρυθμίσεις" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — Ρυθμίσεις" width="100%">
 
-<em>Ρυθμίσεις</em>
+<h3>Τρισδιάστατος πλανήτης</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — Τρισδιάστατος πλανήτης" width="100%">
+<p><em>🌍 Οι διακομιστές σου σε τροχιά γύρω από έναν τρισδιάστατο πλανήτη που γυρίζεις με το ποντίκι — κάνε κλικ σε έναν διακομιστή και δες τα κανάλια με νέα μηνύματα.</em></p>
 
-<em>🌍 Οι διακομιστές σου σε τροχιά γύρω από έναν τρισδιάστατο πλανήτη που γυρίζεις με το ποντίκι — κάνε κλικ σε έναν διακομιστή και δες τα κανάλια με νέα μηνύματα.</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — Τρισδιάστατος πλανήτης" width="100%">
+
+<h3>Κατάστημα θεμάτων</h3>
+
+<p><em>🎨 Κατάστημα θεμάτων: διάλεξε μια εμφάνιση και εφάρμοσέ την αμέσως, με ένα κλικ — όλο το NyxCord αλλάζει πρόσωπο.</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Κατάστημα θεμάτων" width="100%">
 
-<em>🎨 Κατάστημα θεμάτων: διάλεξε μια εμφάνιση και εφάρμοσέ την αμέσως, με ένα κλικ — όλο το NyxCord αλλάζει πρόσωπο.</em>
+<h3>Παράδειγμα προεπιλεγμένου θέματος</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Παράδειγμα προεπιλεγμένου θέματος" width="100%">
 
 </div>
 

@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Kezdőképernyő" width="100%">
+<h3>Kezdőképernyő</h3>
 
-<em>Kezdőképernyő</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — Kezdőképernyő" width="100%">
+
+<h3>Szerver</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Szerver" width="100%">
 
-<em>Szerver</em>
+<h3>Beállítások</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Beállítások" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — Beállítások" width="100%">
 
-<em>Beállítások</em>
+<h3>3D bolygó</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D bolygó" width="100%">
+<p><em>🌍 A szervereid egy 3D bolygó körül keringenek, amit egérrel forgatsz — kattints egy szerverre, és lásd az új üzenetes csatornákat.</em></p>
 
-<em>🌍 A szervereid egy 3D bolygó körül keringenek, amit egérrel forgatsz — kattints egy szerverre, és lásd az új üzenetes csatornákat.</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — 3D bolygó" width="100%">
+
+<h3>Témaáruház</h3>
+
+<p><em>🎨 Témaáruház: válassz egy megjelenést, és alkalmazd azonnal, egy kattintással — az egész NyxCord arculata megváltozik.</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Témaáruház" width="100%">
 
-<em>🎨 Témaáruház: válassz egy megjelenést, és alkalmazd azonnal, egy kattintással — az egész NyxCord arculata megváltozik.</em>
+<h3>Alapértelmezett téma példája</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Alapértelmezett téma példája" width="100%">
 
 </div>
 

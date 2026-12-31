@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — 主畫面" width="100%">
+<h3>主畫面</h3>
 
-<em>主畫面</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — 主畫面" width="100%">
+
+<h3>伺服器</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — 伺服器" width="100%">
 
-<em>伺服器</em>
+<h3>設定</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — 設定" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — 設定" width="100%">
 
-<em>設定</em>
+<h3>3D 星球</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D 星球" width="100%">
+<p><em>🌍 你的伺服器環繞著一顆可用滑鼠旋轉的 3D 星球——點擊伺服器即可查看有新訊息的頻道。</em></p>
 
-<em>🌍 你的伺服器環繞著一顆可用滑鼠旋轉的 3D 星球——點擊伺服器即可查看有新訊息的頻道。</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — 3D 星球" width="100%">
+
+<h3>主題商店</h3>
+
+<p><em>🎨 主題商店：選一個外觀，一鍵立即套用——整個 NyxCord 換一張臉。</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — 主題商店" width="100%">
 
-<em>🎨 主題商店：選一個外觀，一鍵立即套用——整個 NyxCord 換一張臉。</em>
+<h3>預設主題範例</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — 預設主題範例" width="100%">
 
 </div>
 

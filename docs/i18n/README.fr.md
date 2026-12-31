@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Écran d'accueil" width="100%">
+<h3>Écran d'accueil</h3>
 
-<em>Écran d'accueil</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — Écran d'accueil" width="100%">
+
+<h3>Serveur</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Serveur" width="100%">
 
-<em>Serveur</em>
+<h3>Paramètres</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Paramètres" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — Paramètres" width="100%">
 
-<em>Paramètres</em>
+<h3>Planète 3D</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — Planète 3D" width="100%">
+<p><em>🌍 Tes serveurs en orbite autour d'une planète 3D que tu fais tourner à la souris — clique sur un serveur pour voir ses salons avec de nouveaux messages.</em></p>
 
-<em>🌍 Tes serveurs en orbite autour d'une planète 3D que tu fais tourner à la souris — clique sur un serveur pour voir ses salons avec de nouveaux messages.</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — Planète 3D" width="100%">
+
+<h3>Boutique de thèmes</h3>
+
+<p><em>🎨 Boutique de thèmes : choisis un style et applique-le instantanément, en un clic — tout NyxCord change de visage.</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Boutique de thèmes" width="100%">
 
-<em>🎨 Boutique de thèmes : choisis un style et applique-le instantanément, en un clic — tout NyxCord change de visage.</em>
+<h3>Exemple de thème par défaut</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Exemple de thème par défaut" width="100%">
 
 </div>
 

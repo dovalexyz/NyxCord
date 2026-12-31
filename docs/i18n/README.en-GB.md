@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — Home screen" width="100%">
+<h3>Home screen</h3>
 
-<em>Home screen</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — Home screen" width="100%">
+
+<h3>Server</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — Server" width="100%">
 
-<em>Server</em>
+<h3>Settings</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — Settings" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — Settings" width="100%">
 
-<em>Settings</em>
+<h3>3D Planet</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D Planet" width="100%">
+<p><em>🌍 Your servers orbiting a 3D planet you spin with your mouse — click a server to see its channels with new messages.</em></p>
 
-<em>🌍 Your servers orbiting a 3D planet you spin with your mouse — click a server to see its channels with new messages.</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — 3D Planet" width="100%">
+
+<h3>Theme Store</h3>
+
+<p><em>🎨 Theme Store: pick a look and apply it instantly, with one click — the whole NyxCord changes its face.</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — Theme Store" width="100%">
 
-<em>🎨 Theme Store: pick a look and apply it instantly, with one click — the whole NyxCord changes its face.</em>
+<h3>Default Theme Example</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — Default Theme Example" width="100%">
 
 </div>
 

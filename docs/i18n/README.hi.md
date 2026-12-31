@@ -27,25 +27,33 @@
 
 <div align="center">
 
-<img src="../../assets/preview/amigos.png" alt="NyxCord — होम स्क्रीन" width="100%">
+<h3>होम स्क्रीन</h3>
 
-<em>होम स्क्रीन</em>
+<img src="../../assets/preview/tela-inicial.png" alt="NyxCord — होम स्क्रीन" width="100%">
+
+<h3>सर्वर</h3>
 
 <img src="../../assets/preview/servidor.png" alt="NyxCord — सर्वर" width="100%">
 
-<em>सर्वर</em>
+<h3>सेटिंग्स</h3>
 
-<img src="../../assets/preview/sobre.png" alt="NyxCord — सेटिंग्स" width="80%">
+<img src="../../assets/preview/configuracoes.png" alt="NyxCord — सेटिंग्स" width="100%">
 
-<em>सेटिंग्स</em>
+<h3>3D ग्रह</h3>
 
-<img src="../../assets/preview/planeta.png" alt="NyxCord — 3D ग्रह" width="100%">
+<p><em>🌍 आपके सर्वर एक 3D ग्रह के चारों ओर घूमते हैं जिसे आप माउस से घुमाते हैं — किसी सर्वर पर क्लिक करें और नए संदेशों वाले चैनल देखें।</em></p>
 
-<em>🌍 आपके सर्वर एक 3D ग्रह के चारों ओर घूमते हैं जिसे आप माउस से घुमाते हैं — किसी सर्वर पर क्लिक करें और नए संदेशों वाले चैनल देखें।</em>
+<img src="../../assets/preview/planeta-3d.png" alt="NyxCord — 3D ग्रह" width="100%">
+
+<h3>थीम स्टोर</h3>
+
+<p><em>🎨 थीम स्टोर: एक लुक चुनें और एक क्लिक में तुरंत लागू करें — पूरा NyxCord अपना चेहरा बदल लेता है।</em></p>
 
 <img src="../../assets/preview/loja-de-temas.png" alt="NyxCord — थीम स्टोर" width="100%">
 
-<em>🎨 थीम स्टोर: एक लुक चुनें और एक क्लिक में तुरंत लागू करें — पूरा NyxCord अपना चेहरा बदल लेता है।</em>
+<h3>डिफ़ॉल्ट थीम का उदाहरण</h3>
+
+<img src="../../assets/preview/tema-padrao.png" alt="NyxCord — डिफ़ॉल्ट थीम का उदाहरण" width="100%">
 
 </div>
 

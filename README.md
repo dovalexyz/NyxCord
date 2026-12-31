@@ -31,25 +31,33 @@ Cliente Discord nativo, leve e personalizável para Windows — interface própr
 
 <div align="center">
 
-<img src="assets/preview/amigos.png" alt="NyxCord — Tela inicial" width="100%">
+<h3>Tela inicial</h3>
 
-<em>Tela inicial</em>
+<img src="assets/preview/tela-inicial.png" alt="NyxCord — Tela inicial" width="100%">
+
+<h3>Servidor</h3>
 
 <img src="assets/preview/servidor.png" alt="NyxCord — Servidor" width="100%">
 
-<em>Servidor</em>
+<h3>Configurações</h3>
 
-<img src="assets/preview/sobre.png" alt="NyxCord — Configurações" width="80%">
+<img src="assets/preview/configuracoes.png" alt="NyxCord — Configurações" width="100%">
 
-<em>Configurações</em>
+<h3>Planeta 3D</h3>
 
-<img src="assets/preview/planeta.png" alt="NyxCord — Planeta 3D" width="100%">
+<p><em>🌍 Seus servidores orbitando um planeta 3D que você gira com o mouse — clique num servidor e veja os canais com mensagens novas.</em></p>
 
-<em>🌍 Seus servidores orbitando um planeta 3D que você gira com o mouse — clique num servidor e veja os canais com mensagens novas.</em>
+<img src="assets/preview/planeta-3d.png" alt="NyxCord — Planeta 3D" width="100%">
+
+<h3>Loja de Temas</h3>
+
+<p><em>🎨 Loja de Temas: escolha um visual e aplique na hora, com um clique — o NyxCord inteiro muda de cara.</em></p>
 
 <img src="assets/preview/loja-de-temas.png" alt="NyxCord — Loja de Temas" width="100%">
 
-<em>🎨 Loja de Temas: escolha um visual e aplique na hora, com um clique — o NyxCord inteiro muda de cara.</em>
+<h3>Exemplo de Tema Padrão</h3>
+
+<img src="assets/preview/tema-padrao.png" alt="NyxCord — Exemplo de Tema Padrão" width="100%">
 
 </div>
 
