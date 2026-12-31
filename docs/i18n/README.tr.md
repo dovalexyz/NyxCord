@@ -11,7 +11,7 @@
 
 **Discord senin tarzında: cam kapsüller, mor neon ve her yerde animasyon — gerçekten hafif.**
 
-[![Sürüm 0.11.0](https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Sürüm 0.12.1](https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![PolyForm Noncommercial lisansı](https://img.shields.io/badge/lisans-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -173,7 +173,7 @@ hiçbir ücret alınmaz.
   camın "Estilo iOS 28" olarak yeniden adlandırılması ve wobbly animasyonu.
 - **0.9.1** — Tamamen yeni arayüz, Rich Presence paneli, uygulama içi güncellemeler ve 32 dilde yükleyici.
 - **0.10.0** — Music Workspace tamamen kaldırıldı (müzik ayrı **NyxSong** uygulamasına taşınıyor, yakında); sohbet artık yukarı zıplamıyor ve donmuyor; kişiselleştirmeler artık doğru kaydediliyor; yenilik açılır pencereleri yalnızca bir kez görünüyor; sadeleştirilmiş saydamlık ve bulanıklık (üç denetim); bağımsız çalıştırılabilir dosyayı indiren isteğe bağlı otomatik güncellemeler (Hakkında bölümünde anahtar); Windows ile başlat.
-- **0.11.0** — Etkinlik müzik çaları (ileri/geri sarma, sonraki/önceki, duraklatma ve bağlantıyı kopyalama); bahsetmeler için **Önemli** baloncuğu; konuşma zaman çizelgesi ve medyası; sunucularınızın yörüngede olduğu **3D Gezegen**; anında uygulanan **tema mağazası**; eklerde fotoğraf düzenleyici; resmi logolu özel etkinlik ve ID olmadan Test modu; düzeni yalnızca seçilen adla kaydetme; boş sohbet, yanıtlarken çökme, temalarda sabit mor ve doğrudan kalıcı sessize alma düzeltildi; kapsül karta dönüştü.
+- **0.12.1** — Etkinlik müzik çaları (ileri/geri sarma, sonraki/önceki, duraklatma ve bağlantıyı kopyalama); bahsetmeler için **Önemli** baloncuğu; konuşma zaman çizelgesi ve medyası; sunucularınızın yörüngede olduğu **3D Gezegen**; anında uygulanan **tema mağazası**; eklerde fotoğraf düzenleyici; resmi logolu özel etkinlik ve ID olmadan Test modu; düzeni yalnızca seçilen adla kaydetme; boş sohbet, yanıtlarken çökme, temalarda sabit mor ve doğrudan kalıcı sessize alma düzeltildi; kapsül karta dönüştü.
 
 ## Lisans
 
