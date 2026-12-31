@@ -22,8 +22,8 @@
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![RAM कुछ दर्जन MB](https://img.shields.io/badge/RAM-%E0%A4%95%E0%A5%81%E0%A4%9B%20%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A4%A8%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
-[![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
-
+[![🌐 Website](https://img.shields.io/badge/%F0%9F%8C%90%20Website-8B3DFF?style=for-the-badge)](https://dovalexyz.github.io/NyxCord-Website/)
+[![💬 Discord](https://img.shields.io/badge/%F0%9F%92%AC%20Discord-3D00A8?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/cRHD6FtTdC)
 </div>
 
 > [!NOTE]
@@ -182,5 +182,5 @@ Discord की भुगतान सुविधाएँ, जैसे Nitro, 
 
 ## लिंक
 
-- **Hub do DoVale** — Pedro की व्यक्तिगत साइट: https://dovalexyz.github.io/DoValeHub/
-- **GitHub** — निर्माता प्रोफ़ाइल: https://github.com/dovalexyz
+- **🌐 Website** — https://dovalexyz.github.io/NyxCord-Website/
+- **💬 Discord** — https://discord.gg/cRHD6FtTdC

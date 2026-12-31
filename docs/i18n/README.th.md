@@ -22,8 +22,8 @@
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![RAM หลักสิบ MB](https://img.shields.io/badge/RAM-%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B4%E0%B8%9A%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
-[![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
-
+[![🌐 Website](https://img.shields.io/badge/%F0%9F%8C%90%20Website-8B3DFF?style=for-the-badge)](https://dovalexyz.github.io/NyxCord-Website/)
+[![💬 Discord](https://img.shields.io/badge/%F0%9F%92%AC%20Discord-3D00A8?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/cRHD6FtTdC)
 </div>
 
 > [!NOTE]
@@ -183,5 +183,5 @@ NyxCord เป็นไคลเอนต์**ไม่เป็นทางก�
 
 ## ลิงก์
 
-- **Hub do DoVale** — เว็บไซต์ส่วนตัวของ Pedro: https://dovalexyz.github.io/DoValeHub/
-- **GitHub** — โปรไฟล์ผู้สร้าง: https://github.com/dovalexyz
+- **🌐 Website** — https://dovalexyz.github.io/NyxCord-Website/
+- **💬 Discord** — https://discord.gg/cRHD6FtTdC

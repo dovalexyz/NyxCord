@@ -22,8 +22,8 @@
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![RAM vài chục MB](https://img.shields.io/badge/RAM-v%C3%A0i%20ch%E1%BB%A5c%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
-[![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
-
+[![🌐 Website](https://img.shields.io/badge/%F0%9F%8C%90%20Website-8B3DFF?style=for-the-badge)](https://dovalexyz.github.io/NyxCord-Website/)
+[![💬 Discord](https://img.shields.io/badge/%F0%9F%92%AC%20Discord-3D00A8?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/cRHD6FtTdC)
 </div>
 
 > [!NOTE]
@@ -182,5 +182,5 @@ chia sẻ được phép cho mục đích phi thương mại, giữ nguyên thô
 
 ## Liên kết
 
-- **Hub do DoVale** — trang web cá nhân của Pedro: https://dovalexyz.github.io/DoValeHub/
-- **GitHub** — hồ sơ người tạo: https://github.com/dovalexyz
+- **🌐 Website** — https://dovalexyz.github.io/NyxCord-Website/
+- **💬 Discord** — https://discord.gg/cRHD6FtTdC

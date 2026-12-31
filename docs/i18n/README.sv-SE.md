@@ -22,8 +22,8 @@
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Lätt RAM](https://img.shields.io/badge/RAM-n%C3%A5gra%20tiotal%20MB-8B3DFF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 
-[![Hub do DoVale](https://img.shields.io/badge/Hub%20do%20DoVale-5B00FF?style=for-the-badge)](https://dovalexyz.github.io/DoValeHub/)
-
+[![🌐 Website](https://img.shields.io/badge/%F0%9F%8C%90%20Website-8B3DFF?style=for-the-badge)](https://dovalexyz.github.io/NyxCord-Website/)
+[![💬 Discord](https://img.shields.io/badge/%F0%9F%92%AC%20Discord-3D00A8?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/cRHD6FtTdC)
 </div>
 
 > [!NOTE]
@@ -200,5 +200,5 @@ den för att tjäna pengar är inte tillåtet.
 
 ## Länkar
 
-- **Hub do DoVale** — Pedros personliga webbplats: https://dovalexyz.github.io/DoValeHub/
-- **GitHub** — skaparens profil: https://github.com/dovalexyz
+- **🌐 Website** — https://dovalexyz.github.io/NyxCord-Website/
+- **💬 Discord** — https://discord.gg/cRHD6FtTdC
