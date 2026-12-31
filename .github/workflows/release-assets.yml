@@ -1,13 +1,13 @@
 name: Release assets
 
-# Sobe os assets da release a partir de downloads/NyxCord-Setup.exe:
-# o Setup, o nyxcord.exe solto (extraído do payload do instalador,
-# conferido pelo SHA-256 embutido). Sem .sha256 publico (decisao do dono).
+# Sobe os assets da release a partir de downloads/: somente o instalador
+# NyxCord-Setup.exe e os arquivos de verificacao dele (.sha256 e .sig).
+# Nenhum executavel solto e publicado.
 on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Tag da release (ex.: v0.10.0)"
+        description: "Tag da release (ex.: v0.12.1)"
         required: true
         type: string
 
@@ -20,45 +20,20 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Extrair nyxcord.exe do instalador
+      - name: Conferir o instalador
         run: |
-          python3 - <<'PY'
-          import hashlib, struct, subprocess, sys
-
-          data = open("downloads/NyxCord-Setup.exe", "rb").read()
-          i = data.find(b"NYXPAY2")
-          if i < 0:
-              sys.exit("payload NYXPAY2 nao encontrado no instalador")
-          p = i + 7
-          count, = struct.unpack_from("<I", data, p); p += 4
-          for _ in range(count):
-              nl, = struct.unpack_from("<I", data, p); p += 4
-              name = data[p:p + nl].decode(); p += nl
-              orig, comp = struct.unpack_from("<QQ", data, p); p += 16
-              sha = data[p:p + 32].hex(); p += 32
-              if name == "nyxcord.exe":
-                  out = subprocess.run(["zstd", "-d", "-c"],
-                                       input=data[p:p + comp],
-                                       capture_output=True)
-                  if out.returncode != 0:
-                      sys.exit("zstd falhou: " + out.stderr.decode("utf-8", "replace"))
-                  exe = out.stdout
-                  if len(exe) != orig or hashlib.sha256(exe).hexdigest() != sha:
-                      sys.exit("nyxcord.exe extraido nao confere com o payload")
-                  open("nyxcord.exe", "wb").write(exe)
-                  print(f"nyxcord.exe: {len(exe)} bytes, sha256 {sha}")
-                  break
-              p += comp
-          else:
-              sys.exit("nyxcord.exe nao esta no payload")
-          PY
+          cd downloads
+          sha256sum -c NyxCord-Setup.exe.sha256
+          test -s NyxCord-Setup.exe.sig
+          ls -l NyxCord-Setup.exe NyxCord-Setup.exe.sha256 NyxCord-Setup.exe.sig
 
       - name: Subir assets
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ inputs.tag }}
         run: |
-          cp downloads/NyxCord-Setup.exe .
           gh release upload "$TAG" \
-            NyxCord-Setup.exe nyxcord.exe \
+            downloads/NyxCord-Setup.exe \
+            downloads/NyxCord-Setup.exe.sha256 \
+            downloads/NyxCord-Setup.exe.sig \
             --clobber
