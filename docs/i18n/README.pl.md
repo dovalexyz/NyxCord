@@ -11,7 +11,7 @@
 
 **Discord po Twojemu: szklane kapsuły, fioletowy neon i animacje wszędzie — naprawdę lekki.**
 
-[![Wersja 0.11.0](https://img.shields.io/badge/wersja-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Wersja 0.12.1](https://img.shields.io/badge/wersja-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licencja PolyForm Noncommercial](https://img.shields.io/badge/licencja-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -183,7 +183,7 @@ wewnątrz NyxCord.
   szkło przemianowane na „Estilo iOS 28” i animacja wobbly.
 - **0.9.1** — Całkowicie nowy interfejs, panel Rich Presence, aktualizacje w aplikacji i instalator w 32 językach.
 - **0.10.0** — Music Workspace całkowicie usunięty (muzyka przechodzi do osobnej aplikacji **NyxSong**, wkrótce); czat nie przeskakuje już w górę ani się nie zawiesza; dostosowania zapisują się teraz poprawnie; wyskakujące okna z nowościami pokazują się tylko raz; uproszczona przezroczystość i rozmycie (trzy regulatory); opcjonalne automatyczne aktualizacje pobierające samodzielny plik wykonywalny (przełącznik w sekcji Informacje); uruchamianie z systemem Windows.
-- **0.11.0** — Odtwarzacz muzyki z aktywności (przewijanie, następny/poprzedni, pauza i kopiowanie linku); bańka **Ważne** dla wzmianek; oś czasu i media rozmowy; **Planeta 3D** z Twoimi serwerami na orbicie; **sklep z motywami** z natychmiastowym zastosowaniem; edytor zdjęć w załącznikach; niestandardowa aktywność z oficjalnym logo i tryb Test bez ID; zapisywanie układu tylko pod wybraną nazwą; pusty czat, awaria przy odpowiadaniu, stały fiolet w motywach i bezpośrednie trwałe wyciszenie naprawione; kapsuła stała się kartą.
+- **0.12.1** — Odtwarzacz muzyki z aktywności (przewijanie, następny/poprzedni, pauza i kopiowanie linku); bańka **Ważne** dla wzmianek; oś czasu i media rozmowy; **Planeta 3D** z Twoimi serwerami na orbicie; **sklep z motywami** z natychmiastowym zastosowaniem; edytor zdjęć w załącznikach; niestandardowa aktywność z oficjalnym logo i tryb Test bez ID; zapisywanie układu tylko pod wybraną nazwą; pusty czat, awaria przy odpowiadaniu, stały fiolet w motywach i bezpośrednie trwałe wyciszenie naprawione; kapsuła stała się kartą.
 
 ## Licencja
 
