@@ -11,7 +11,7 @@
 
 **Discordをあなたの思い通りに：ガラスのカプセル、紫のneon、そしてあらゆる場所のアニメーション — 本当に軽量です。**
 
-[![バージョン 0.11.0](https://img.shields.io/badge/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![バージョン 0.12.1](https://img.shields.io/badge/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![ライセンス PolyForm Noncommercial](https://img.shields.io/badge/%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -172,7 +172,7 @@ NitroなどのDiscordの有料機能は引き続きDiscordによって販売さ�
   「Estilo iOS 28」へ改名されたガラス、そしてwobblyアニメーション。
 - **0.9.1** — 完全に新しいインターフェース、Rich Presenceパネル、アプリ内アップデート、32言語対応のインストーラー。
 - **0.10.0** — Music Workspaceを完全に削除（音楽は別アプリ**NyxSong**へ、近日公開）；チャットが勝手に上へ跳んだり固まったりしなくなりました；カスタマイズが正しく保存されるようになりました；新着ポップアップは1回だけ表示；透明度とぼかしをシンプル化（3つのコントロール）；単体実行ファイルをダウンロードする任意の自動アップデート（「情報」のトグル）；Windowsと同時に起動。
-- **0.11.0** — アクティビティの音楽プレーヤー（シーク、次/前、一時停止、リンクをコピー）；メンション用の**重要**バブル；会話のタイムラインとメディア；サーバーが周回する**3D惑星**；即時適用の**テーマストア**；添付ファイルの写真エディター；公式ロゴ付きカスタムアクティビティとIDなしのテストモード；選択した名前だけでレイアウトを保存；空のチャット、返信時のクラッシュ、テーマの固定紫、直接の永久ミュートを修正；カプセルがカードになりました。
+- **0.12.1** — アクティビティの音楽プレーヤー（シーク、次/前、一時停止、リンクをコピー）；メンション用の**重要**バブル；会話のタイムラインとメディア；サーバーが周回する**3D惑星**；即時適用の**テーマストア**；添付ファイルの写真エディター；公式ロゴ付きカスタムアクティビティとIDなしのテストモード；選択した名前だけでレイアウトを保存；空のチャット、返信時のクラッシュ、テーマの固定紫、直接の永久ミュートを修正；カプセルがカードになりました。
 
 ## ライセンス
 
