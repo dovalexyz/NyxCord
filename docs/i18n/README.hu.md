@@ -11,7 +11,7 @@
 
 **A Discord a te módodon: üvegkapszulák, lila neon és animáció mindenhol — igazán könnyű.**
 
-[![0.11.0 verzió](https://img.shields.io/badge/verzi%C3%B3-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![0.12.1 verzió](https://img.shields.io/badge/verzi%C3%B3-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![PolyForm Noncommercial licenc](https://img.shields.io/badge/licenc-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -184,7 +184,7 @@ vezet, a NyxCord-on belül semmit nem számolnak fel.
   üveg átnevezve „Estilo iOS 28”-ra és wobbly animáció.
 - **0.9.1** — Teljesen új felület, Rich Presence panel, frissítések az alkalmazásban és telepítő 32 nyelven.
 - **0.10.0** — A Music Workspace teljesen eltávolítva (a zene a különálló **NyxSong** alkalmazásba költözik, hamarosan); a chat már nem ugrik fel és nem fagy le; a testreszabások most már megfelelően mentődnek; az újdonságok felugró ablakai csak egyszer jelennek meg; egyszerűsített átlátszóság és elmosás (három vezérlő); opcionális automatikus frissítések, amelyek az önálló futtatható fájlt töltik le (kapcsoló a Névjegyben); indítás a Windowszal.
-- **0.11.0** — Aktivitás zenelejátszó (keresés, következő/előző, szünet és link másolása); **Fontos** buborék az említésekhez; beszélgetés idővonala és médiája; **3D bolygó** a szervereiddel keringve; **témabolt** azonnali alkalmazással; fotószerkesztő a mellékletekben; egyéni aktivitás hivatalos logóval és Teszt mód ID nélkül; elrendezés mentése csak a választott névvel; üres chat, összeomlás válaszoláskor, rögzített lila a témákban és közvetlen állandó némítás javítva; a kapszulából kártya lett.
+- **0.12.1** — Aktivitás zenelejátszó (keresés, következő/előző, szünet és link másolása); **Fontos** buborék az említésekhez; beszélgetés idővonala és médiája; **3D bolygó** a szervereiddel keringve; **témabolt** azonnali alkalmazással; fotószerkesztő a mellékletekben; egyéni aktivitás hivatalos logóval és Teszt mód ID nélkül; elrendezés mentése csak a választott névvel; üres chat, összeomlás válaszoláskor, rögzített lila a témákban és közvetlen állandó némítás javítva; a kapszulából kártya lett.
 
 ## Licenc
 
