@@ -11,7 +11,7 @@
 
 **按你的方式使用 Discord：玻璃胶囊、紫色 neon，以及无处不在的动画 — 真正轻量。**
 
-[![版本 0.11.0](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![版本 0.12.1](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![许可证 PolyForm Noncommercial](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -160,7 +160,7 @@ NyxCord 内不会收取任何费用。
   以及 wobbly 动画。
 - **0.9.1** — 全新界面、Rich Presence 面板、应用内更新，以及 32 种语言的安装程序。
 - **0.10.0** — 完全移除了 Music Workspace（音乐将迁移到独立应用 **NyxSong**，即将推出）；聊天不再向上跳或卡住；自定义现在可以正确保存；新闻弹窗只显示一次；透明度和模糊已简化（三个控件）；可选的自动更新，下载独立可执行文件（在“关于”中切换）；随 Windows 启动。
-- **0.11.0** — 活动音乐播放器（拖动进度、下一首/上一首、暂停和复制链接）；提及的**重要**气泡；对话时间线和媒体；服务器环绕的**3D 星球**；即时应用的**主题商店**；附件中的照片编辑器；带官方标志的自定义活动和无 ID 测试模式；仅以所选名称保存布局；空聊天、回复时崩溃、主题中固定紫色和直接永久静音已修复；胶囊变为卡片。
+- **0.12.1** — 活动音乐播放器（拖动进度、下一首/上一首、暂停和复制链接）；提及的**重要**气泡；对话时间线和媒体；服务器环绕的**3D 星球**；即时应用的**主题商店**；附件中的照片编辑器；带官方标志的自定义活动和无 ID 测试模式；仅以所选名称保存布局；空聊天、回复时崩溃、主题中固定紫色和直接永久静音已修复；胶囊变为卡片。
 
 ## 许可证
 
