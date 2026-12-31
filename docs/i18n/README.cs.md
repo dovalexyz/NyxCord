@@ -11,7 +11,7 @@
 
 **Discord podle vás: skleněné kapsle, fialový neon a animace všude — opravdu lehký.**
 
-[![Verze 0.11.0](https://img.shields.io/badge/verze-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Verze 0.12.1](https://img.shields.io/badge/verze-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licence PolyForm Noncommercial](https://img.shields.io/badge/licence-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -180,7 +180,7 @@ nákup vede na oficiální web, uvnitř NyxCord se nic neúčtuje.
   „Estilo iOS 28“ a animace wobbly.
 - **0.9.1** — Zcela nové rozhraní, panel Rich Presence, aktualizace v aplikaci a instalátor ve 32 jazycích.
 - **0.10.0** — Music Workspace byl zcela odstraněn (hudba se přesouvá do samostatné aplikace **NyxSong**, již brzy); chat už neskáče nahoru ani nezamrzá; přizpůsobení se nyní správně ukládají; vyskakovací okna s novinkami se zobrazí jen jednou; zjednodušená průhlednost a rozmazání (tři ovládací prvky); volitelné automatické aktualizace stahující samostatný spustitelný soubor (přepínač v sekci O aplikaci); spuštění s Windows.
-- **0.11.0** — Hudební přehrávač z aktivity (posun, další/předchozí, pauza a kopírování odkazu); bublina **Důležité** pro zmínky; časová osa a média konverzace; **3D planeta** s vašimi servery na oběžné dráze; **obchod s motivy** s okamžitým použitím; editor fotek v přílohách; vlastní aktivita s oficiálním logem a testovací režim bez ID; ukládání rozvržení jen se zvoleným názvem; prázdný chat, pád při odpovídání, pevná fialová v motivech a přímé trvalé ztlumení opraveny; kapsle se stala kartou.
+- **0.12.1** — Hudební přehrávač z aktivity (posun, další/předchozí, pauza a kopírování odkazu); bublina **Důležité** pro zmínky; časová osa a média konverzace; **3D planeta** s vašimi servery na oběžné dráze; **obchod s motivy** s okamžitým použitím; editor fotek v přílohách; vlastní aktivita s oficiálním logem a testovací režim bez ID; ukládání rozvržení jen se zvoleným názvem; prázdný chat, pád při odpovídání, pevná fialová v motivech a přímé trvalé ztlumení opraveny; kapsle se stala kartou.
 
 ## Licence
 
