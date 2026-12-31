@@ -1,7 +1,7 @@
-<a id="downloads-indisponiveis"></a>
+<a id="aviso-versao-0-12-1"></a>
 
 > [!WARNING]
-> ⚠️ **Atsisiuntimai laikinai nepasiekiami** — tiriame 0.12.1 versijos problemą. Kol kas neatsisiųskite ir nenaudokite 0.12.1. Palaukite naujo pranešimo čia.
+> ⚠️ **Pranešimas apie 0.12.1 versiją** — tiriame 0.12.1 versijos problemą. Kol kas neatsisiųskite ir nenaudokite 0.12.1. **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) ir senesnių versijų atsisiuntimai grįžo**. Įdiegę 0.11.0, išjunkite automatinius naujinimus skiltyje **Nustatymai > Apie**, išjungdami **Naujinti automatiškai**.
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 **Discord tavo būdu: stiklinės kapsulės, violetinis neonas ir animacija visur — tikrai lengvas.**
 
-[![Versija 0.12.1](https://img.shields.io/badge/versija-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versija 0.11.0](https://img.shields.io/badge/versija-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![PolyForm Noncommercial licencija](https://img.shields.io/badge/licencija-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

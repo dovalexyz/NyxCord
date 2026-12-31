@@ -1,7 +1,7 @@
-<a id="downloads-indisponiveis"></a>
+<a id="aviso-versao-0-12-1"></a>
 
 > [!WARNING]
-> ⚠️ **Preuzimanja su privremeno nedostupna** — istražujemo problem u verziji 0.12.1. Zasad nemojte preuzimati ni koristiti 0.12.1. Pričekajte novu obavijest ovdje.
+> ⚠️ **Obavijest o verziji 0.12.1** — istražujemo problem u verziji 0.12.1. Zasad nemojte preuzimati ni koristiti 0.12.1. Preuzimanja za **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) i starije verzije ponovno su dostupna**. Nakon instalacije 0.11.0 isključite automatska ažuriranja u **Postavke > Više o** deaktiviranjem opcije **Ažuriraj automatski**.
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 **Discord na tvoj način: staklene kapsule, ljubičasti neon i animacija posvuda — stvarno lagan.**
 
-[![Verzija 0.12.1](https://img.shields.io/badge/verzija-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Verzija 0.11.0](https://img.shields.io/badge/verzija-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licenca PolyForm Noncommercial](https://img.shields.io/badge/licenca-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

@@ -1,7 +1,7 @@
-<a id="downloads-indisponiveis"></a>
+<a id="aviso-versao-0-12-1"></a>
 
 > [!WARNING]
-> ⚠️ **Descărcările sunt temporar indisponibile** — investigăm o problemă în versiunea 0.12.1. Nu descărca și nu folosi 0.12.1 deocamdată. Așteaptă un nou anunț aici.
+> ⚠️ **Anunț despre versiunea 0.12.1** — investigăm o problemă în versiunea 0.12.1. Nu descărca și nu folosi 0.12.1 deocamdată. Descărcările pentru **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) și versiunile mai vechi au revenit**. După instalarea 0.11.0, dezactivează actualizările automate în **Setări > Despre**, oprind **Actualizează automat**.
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 **Discord în felul tău: capsule de sticlă, neon violet și animație peste tot — cu adevărat ușor.**
 
-[![Versiunea 0.12.1](https://img.shields.io/badge/versiune-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versiunea 0.11.0](https://img.shields.io/badge/versiune-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licența PolyForm Noncommercial](https://img.shields.io/badge/licen%C8%9B%C4%83-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

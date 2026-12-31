@@ -1,7 +1,7 @@
-<a id="downloads-indisponiveis"></a>
+<a id="aviso-versao-0-12-1"></a>
 
 > [!WARNING]
-> ⚠️ **การดาวน์โหลดไม่พร้อมใช้งานชั่วคราว** — เรากำลังตรวจสอบปัญหาในเวอร์ชัน 0.12.1 โปรดอย่าดาวน์โหลดหรือใช้ 0.12.1 ในตอนนี้ รอประกาศใหม่ที่นี่
+> ⚠️ **ประกาศเกี่ยวกับเวอร์ชัน 0.12.1** — เรากำลังตรวจสอบปัญหาในเวอร์ชัน 0.12.1 โปรดอย่าดาวน์โหลดหรือใช้ 0.12.1 ในตอนนี้ **การดาวน์โหลด [0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) และเวอร์ชันก่อนหน้ากลับมาแล้ว** หลังจากติดตั้ง 0.11.0 ให้ปิดการอัปเดตอัตโนมัติใน **การตั้งค่า > เกี่ยวกับแอป** โดยปิด **อัปเดตอัตโนมัติ**
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 **Discord ในแบบของคุณ: แคปซูลแก้ว neon สีม่วง และแอนิเมชันทุกที่ — เบาจริง**
 
-[![เวอร์ชัน 0.12.1](https://img.shields.io/badge/%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%8A%E0%B8%B1%E0%B8%99-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![เวอร์ชัน 0.11.0](https://img.shields.io/badge/%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%8A%E0%B8%B1%E0%B8%99-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![ใบอนุญาต PolyForm Noncommercial](https://img.shields.io/badge/%E0%B9%83%E0%B8%9A%E0%B8%AD%E0%B8%99%E0%B8%B8%E0%B8%8D%E0%B8%B2%E0%B8%95-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

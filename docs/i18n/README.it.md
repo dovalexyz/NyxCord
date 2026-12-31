@@ -1,7 +1,7 @@
-<a id="downloads-indisponiveis"></a>
+<a id="aviso-versao-0-12-1"></a>
 
 > [!WARNING]
-> ⚠️ **Download temporaneamente non disponibili** — stiamo indagando su un problema nella versione 0.12.1. Per ora non scaricare né usare la 0.12.1. Attendi un nuovo avviso qui.
+> ⚠️ **Avviso sulla versione 0.12.1** — stiamo indagando su un problema nella 0.12.1. Per ora non scaricare né usare la 0.12.1. I download della **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) e delle versioni precedenti sono tornati**. Dopo aver installato la 0.11.0, disattiva gli aggiornamenti automatici in **Impostazioni > Informazioni**, spegnendo **Aggiorna automaticamente**.
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 **Discord a modo tuo: capsule di vetro, neon viola e animazione ovunque — leggero davvero.**
 
-[![Versione 0.12.1](https://img.shields.io/badge/versione-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versione 0.11.0](https://img.shields.io/badge/versione-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licenza PolyForm Noncommercial](https://img.shields.io/badge/licenza-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

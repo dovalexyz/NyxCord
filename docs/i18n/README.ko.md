@@ -1,7 +1,7 @@
-<a id="downloads-indisponiveis"></a>
+<a id="aviso-versao-0-12-1"></a>
 
 > [!WARNING]
-> ⚠️ **다운로드가 일시적으로 중단되었습니다** — 버전 0.12.1의 문제를 조사 중입니다. 당분간 0.12.1을 다운로드하거나 사용하지 마세요. 이곳의 새 공지를 기다려 주세요.
+> ⚠️ **버전 0.12.1에 대한 공지** — 0.12.1의 문제를 조사 중입니다. 당분간 0.12.1을 다운로드하거나 사용하지 마세요. **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) 및 이전 버전의 다운로드가 돌아왔습니다**. 0.11.0을 설치한 후 **설정 > 정보**에서 **자동으로 업데이트**를 꺼서 자동 업데이트를 비활성화하세요.
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 **내 방식대로 쓰는 Discord: 유리 캡슐, 보라색 neon, 그리고 모든 곳의 애니메이션 — 정말로 가볍습니다.**
 
-[![버전 0.12.1](https://img.shields.io/badge/%EB%B2%84%EC%A0%84-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![버전 0.11.0](https://img.shields.io/badge/%EB%B2%84%EC%A0%84-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![라이선스 PolyForm Noncommercial](https://img.shields.io/badge/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

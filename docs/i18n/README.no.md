@@ -1,7 +1,7 @@
-<a id="downloads-indisponiveis"></a>
+<a id="aviso-versao-0-12-1"></a>
 
 > [!WARNING]
-> ⚠️ **Nedlastinger er midlertidig utilgjengelige** — vi undersøker et problem i versjon 0.12.1. Ikke last ned eller bruk 0.12.1 inntil videre. Vent på en ny melding her.
+> ⚠️ **Melding om versjon 0.12.1** — vi undersøker et problem i 0.12.1. Ikke last ned eller bruk 0.12.1 inntil videre. Nedlastingene for **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) og eldre versjoner er tilbake**. Etter at du har installert 0.11.0, slår du av automatiske oppdateringer i **Innstillinger > Om** ved å deaktivere **Oppdater automatisk**.
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 **Discord på din måte: glasskapsler, lilla neon og animasjon overalt — virkelig lett.**
 
-[![Versjon 0.12.1](https://img.shields.io/badge/versjon-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versjon 0.11.0](https://img.shields.io/badge/versjon-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Lisens PolyForm Noncommercial](https://img.shields.io/badge/lisens-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

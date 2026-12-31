@@ -1,7 +1,7 @@
-<a id="downloads-indisponiveis"></a>
+<a id="aviso-versao-0-12-1"></a>
 
 > [!WARNING]
-> ⚠️ **İndirmeler geçici olarak kullanılamıyor** — 0.12.1 sürümündeki bir sorunu araştırıyoruz. Şimdilik 0.12.1'i indirmeyin veya kullanmayın. Buradaki yeni duyuruyu bekleyin.
+> ⚠️ **0.12.1 sürümü hakkında duyuru** — 0.12.1 sürümündeki bir sorunu araştırıyoruz. Şimdilik 0.12.1'i indirmeyin veya kullanmayın. **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) ve daha eski sürümlerin indirmeleri geri döndü**. 0.11.0'ı kurduktan sonra **Ayarlar > Hakkında** bölümünde **Otomatik güncelle** seçeneğini kapatın.
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 **Discord senin tarzında: cam kapsüller, mor neon ve her yerde animasyon — gerçekten hafif.**
 
-[![Sürüm 0.12.1](https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Sürüm 0.11.0](https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![PolyForm Noncommercial lisansı](https://img.shields.io/badge/lisans-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

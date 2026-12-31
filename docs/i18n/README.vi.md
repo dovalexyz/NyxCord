@@ -1,7 +1,7 @@
-<a id="downloads-indisponiveis"></a>
+<a id="aviso-versao-0-12-1"></a>
 
 > [!WARNING]
-> ⚠️ **Tải xuống tạm thời không khả dụng** — chúng tôi đang điều tra sự cố ở phiên bản 0.12.1. Hiện tại đừng tải xuống hoặc sử dụng 0.12.1. Hãy chờ thông báo mới tại đây.
+> ⚠️ **Thông báo về phiên bản 0.12.1** — chúng tôi đang điều tra sự cố ở phiên bản 0.12.1. Hiện tại đừng tải xuống hoặc sử dụng 0.12.1. **Bản tải xuống [0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) và các phiên bản cũ đã trở lại**. Sau khi cài đặt 0.11.0, hãy tắt cập nhật tự động trong **Cài đặt > Giới thiệu** bằng cách tắt **Tự động cập nhật**.
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 **Discord theo cách của bạn: viên nang thủy tinh, neon tím và hoạt ảnh ở mọi nơi — nhẹ thật sự.**
 
-[![phiên bản 0.12.1](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![phiên bản 0.11.0](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![giấy phép PolyForm Noncommercial](https://img.shields.io/badge/gi%E1%BA%A5y%20ph%C3%A9p-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

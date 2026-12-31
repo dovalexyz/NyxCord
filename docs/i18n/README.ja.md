@@ -1,7 +1,7 @@
-<a id="downloads-indisponiveis"></a>
+<a id="aviso-versao-0-12-1"></a>
 
 > [!WARNING]
-> ⚠️ **ダウンロードは一時的に利用できません** — バージョン 0.12.1 の問題を調査中です。当面 0.12.1 をダウンロードしたり使用したりしないでください。ここでの新しいお知らせをお待ちください。
+> ⚠️ **バージョン 0.12.1 に関するお知らせ** — 0.12.1 の問題を調査中です。当面 0.12.1 をダウンロードしたり使用したりしないでください。**[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) 以前のバージョンのダウンロードが戻りました**。0.11.0 をインストールしたら、**設定 > アプリについて**で**自動的に更新する**をオフにして、自動更新を無効にしてください。
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 **Discordをあなたの思い通りに：ガラスのカプセル、紫のneon、そしてあらゆる場所のアニメーション — 本当に軽量です。**
 
-[![バージョン 0.12.1](https://img.shields.io/badge/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![バージョン 0.11.0](https://img.shields.io/badge/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![ライセンス PolyForm Noncommercial](https://img.shields.io/badge/%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

@@ -1,7 +1,7 @@
-<a id="downloads-indisponiveis"></a>
+<a id="aviso-versao-0-12-1"></a>
 
 > [!WARNING]
-> ⚠️ **Завантаження тимчасово недоступні** — ми розслідуємо проблему у версії 0.12.1. Поки що не завантажуйте й не використовуйте 0.12.1. Дочекайтеся нового повідомлення тут.
+> ⚠️ **Повідомлення про версію 0.12.1** — ми розслідуємо проблему у версії 0.12.1. Поки що не завантажуйте й не використовуйте 0.12.1. Завантаження **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) і старіших версій повернулися**. Після встановлення 0.11.0 вимкніть автоматичні оновлення в **Налаштування > Про нас**, вимкнувши **Оновлювати автоматично**.
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 **Discord по-твоєму: скляні капсули, фіолетовий неон і анімація всюди — по-справжньому легкий.**
 
-[![Версія 0.12.1](https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D1%96%D1%8F-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Версія 0.11.0](https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D1%96%D1%8F-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Ліцензія PolyForm Noncommercial](https://img.shields.io/badge/%D0%BB%D1%96%D1%86%D0%B5%D0%BD%D0%B7%D1%96%D1%8F-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

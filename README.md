@@ -1,7 +1,7 @@
-<a id="downloads-indisponiveis"></a>
+<a id="aviso-versao-0-12-1"></a>
 
 > [!WARNING]
-> ⚠️ **Downloads temporariamente indisponíveis** — estamos investigando um problema na versão 0.12.1. Não baixe nem use a 0.12.1 por enquanto. Aguarde um novo aviso aqui.
+> ⚠️ **Aviso sobre a versão 0.12.1** — estamos investigando um problema na 0.12.1. Não baixe nem use a 0.12.1 por enquanto. Os downloads da **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) e versões anteriores voltaram**. Ao instalar a 0.11.0, desative a atualização automática em **Configurações > Sobre**, desligando **Atualizar automaticamente**.
 
 <div align="center">
 
@@ -19,12 +19,12 @@
 
 Cliente Discord nativo, leve e personalizável para Windows — interface própria em vidro e neon roxo, animação em tudo e dezenas de MB de RAM.
 
-[![Versão](https://img.shields.io/badge/vers%C3%A3o-0.12.1-5B00FF?style=for-the-badge)](#downloads-indisponiveis)
-[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](#downloads-indisponiveis)
+[![Versão](https://img.shields.io/badge/vers%C3%A3o-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
-[![Gratuito](https://img.shields.io/badge/gratuito-5B00FF?style=for-the-badge)](#downloads-indisponiveis)
+[![Gratuito](https://img.shields.io/badge/gratuito-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 
-[![⬇️ Baixar o NyxCord](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Baixar%20o%20NyxCord-5B00FF?style=for-the-badge)](#downloads-indisponiveis)
+[![⬇️ Baixar o NyxCord](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Baixar%20o%20NyxCord-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![🌐 Site oficial](https://img.shields.io/badge/%F0%9F%8C%90%20Site%20oficial-8B3DFF?style=for-the-badge)](https://dovalexyz.github.io/NyxCord-Website/)
 [![💬 Servidor no Discord](https://img.shields.io/badge/%F0%9F%92%AC%20Servidor%20no%20Discord-3D00A8?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/cRHD6FtTdC)
 
@@ -80,13 +80,13 @@ Cliente Discord nativo, leve e personalizável para Windows — interface própr
 
 ## ⬇️ Download
 
-**[Baixar o instalador NyxCord-Setup.exe](#downloads-indisponiveis)**
+**[Baixar o instalador NyxCord-Setup.exe](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)**
 
 1. Baixe o instalador.
 2. Execute e siga os passos — leva menos de um minuto.
 3. Abra o NyxCord e entre com a sua conta do Discord.
 
-Não precisa extrair nada nem instalar outras coisas. O instalador está disponível em **32 idiomas** e o NyxCord se atualiza pelo próprio aplicativo.
+Não precisa extrair nada nem instalar outras coisas. O instalador está disponível em **32 idiomas** e, depois de instalar, desative **Atualizar automaticamente** em **Configurações > Sobre** enquanto a 0.12.1 estiver em investigação.
 
 > ⚠️ O NyxCord é um cliente **não oficial**, sem ligação com o Discord Inc. Clientes não oficiais podem violar os Termos de Serviço do Discord e resultar em restrição ou banimento da conta. Use por sua conta e risco.
 

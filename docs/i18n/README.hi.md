@@ -1,7 +1,7 @@
-<a id="downloads-indisponiveis"></a>
+<a id="aviso-versao-0-12-1"></a>
 
 > [!WARNING]
-> ⚠️ **डाउनलोड अस्थायी रूप से उपलब्ध नहीं हैं** — हम संस्करण 0.12.1 में एक समस्या की जांच कर रहे हैं। फिलहाल 0.12.1 डाउनलोड या उपयोग न करें। यहां नए नोटिस की प्रतीक्षा करें।
+> ⚠️ **संस्करण 0.12.1 के बारे में सूचना** — हम 0.12.1 में एक समस्या की जांच कर रहे हैं। फिलहाल 0.12.1 डाउनलोड या उपयोग न करें। **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) और पुराने संस्करणों के डाउनलोड वापस आ गए हैं**। 0.11.0 इंस्टॉल करने के बाद, **सेटिंग्स > ऐप के बारे में** में **ऑटो-अपडेट करें** बंद करके स्वचालित अपडेट बंद कर दें।
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 **Discord आपके तरीके से: कांच के कैप्सूल, बैंगनी neon और हर जगह एनिमेशन — सच में हल्का।**
 
-[![संस्करण 0.12.1](https://img.shields.io/badge/%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%B0%E0%A4%A3-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![संस्करण 0.11.0](https://img.shields.io/badge/%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%B0%E0%A4%A3-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![लाइसेंस PolyForm Noncommercial](https://img.shields.io/badge/%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%B8-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

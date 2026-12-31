@@ -1,7 +1,7 @@
-<a id="downloads-indisponiveis"></a>
+<a id="aviso-versao-0-12-1"></a>
 
 > [!WARNING]
-> ⚠️ **Οι λήψεις είναι προσωρινά μη διαθέσιμες** — διερευνούμε ένα πρόβλημα στην έκδοση 0.12.1. Μην κατεβάζετε ούτε να χρησιμοποιείτε την 0.12.1 προς το παρόν. Περιμένετε νέα ανακοίνωση εδώ.
+> ⚠️ **Ειδοποίηση για την έκδοση 0.12.1** — διερευνούμε ένα πρόβλημα στην 0.12.1. Μην κατεβάζετε ούτε να χρησιμοποιείτε την 0.12.1 προς το παρόν. Οι λήψεις για την **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) και παλαιότερες εκδόσεις επέστρεψαν**. Μετά την εγκατάσταση της 0.11.0, απενεργοποιήστε τις αυτόματες ενημερώσεις στις **Ρυθμίσεις > Σχετικά**, κλείνοντας την **Αυτόματη ενημέρωση**.
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 **Το Discord όπως το θέλεις: γυάλινες κάψουλες, μοβ νέον και κίνηση παντού — πραγματικά ελαφρύ.**
 
-[![Έκδοση 0.12.1](https://img.shields.io/badge/%CE%AD%CE%BA%CE%B4%CE%BF%CF%83%CE%B7-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Έκδοση 0.11.0](https://img.shields.io/badge/%CE%AD%CE%BA%CE%B4%CE%BF%CF%83%CE%B7-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Άδεια PolyForm Noncommercial](https://img.shields.io/badge/%CE%AC%CE%B4%CE%B5%CE%B9%CE%B1-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

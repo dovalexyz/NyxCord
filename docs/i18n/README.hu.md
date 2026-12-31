@@ -1,7 +1,7 @@
-<a id="downloads-indisponiveis"></a>
+<a id="aviso-versao-0-12-1"></a>
 
 > [!WARNING]
-> ⚠️ **A letöltések átmenetileg nem elérhetők** — a 0.12.1-es verzió hibáját vizsgáljuk. Egyelőre ne töltsd le és ne használd a 0.12.1-et. Várj az új értesítésre itt.
+> ⚠️ **Értesítés a 0.12.1-es verzióról** — a 0.12.1-es verzió hibáját vizsgáljuk. Egyelőre ne töltsd le és ne használd a 0.12.1-et. A **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) és a régebbi verziók letöltései visszatértek**. A 0.11.0 telepítése után kapcsold ki az automatikus frissítéseket a **Beállítások > Névjegy** menüben az **Automatikus frissítés** kikapcsolásával.
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 **A Discord a te módodon: üvegkapszulák, lila neon és animáció mindenhol — igazán könnyű.**
 
-[![0.12.1 verzió](https://img.shields.io/badge/verzi%C3%B3-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![0.11.0 verzió](https://img.shields.io/badge/verzi%C3%B3-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![PolyForm Noncommercial licenc](https://img.shields.io/badge/licenc-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

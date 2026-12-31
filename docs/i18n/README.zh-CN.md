@@ -1,7 +1,7 @@
-<a id="downloads-indisponiveis"></a>
+<a id="aviso-versao-0-12-1"></a>
 
 > [!WARNING]
-> ⚠️ **下载暂时不可用** — 我们正在调查 0.12.1 版本的问题。目前请勿下载或使用 0.12.1。请等待此处的新通知。
+> ⚠️ **关于 0.12.1 版本的通知** — 我们正在调查 0.12.1 的问题。目前请勿下载或使用 0.12.1。**[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) 及更早版本的下载已经恢复**。安装 0.11.0 后，请在**设置 > 关于**中关闭**自动更新**。
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 **按你的方式使用 Discord：玻璃胶囊、紫色 neon，以及无处不在的动画 — 真正轻量。**
 
-[![版本 0.12.1](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![版本 0.11.0](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![许可证 PolyForm Noncommercial](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

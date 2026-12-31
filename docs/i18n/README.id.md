@@ -1,7 +1,7 @@
-<a id="downloads-indisponiveis"></a>
+<a id="aviso-versao-0-12-1"></a>
 
 > [!WARNING]
-> ⚠️ **Unduhan sementara tidak tersedia** — kami sedang menyelidiki masalah pada versi 0.12.1. Jangan mengunduh atau menggunakan 0.12.1 untuk saat ini. Tunggu pemberitahuan baru di sini.
+> ⚠️ **Pemberitahuan tentang versi 0.12.1** — kami sedang menyelidiki masalah pada 0.12.1. Jangan mengunduh atau menggunakan 0.12.1 untuk saat ini. Unduhan untuk **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) dan versi sebelumnya sudah kembali**. Setelah menginstal 0.11.0, matikan pembaruan otomatis di **Pengaturan > Tentang** dengan menonaktifkan **Perbarui otomatis**.
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 **Discord dengan caramu: kapsul kaca, neon ungu, dan animasi di mana-mana — benar-benar ringan.**
 
-[![Versi 0.12.1](https://img.shields.io/badge/versi-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versi 0.11.0](https://img.shields.io/badge/versi-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Lisensi PolyForm Noncommercial](https://img.shields.io/badge/lisensi-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
