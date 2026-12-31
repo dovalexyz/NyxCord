@@ -1,8 +1,3 @@
-<a id="aviso-versao-0-12-1"></a>
-
-> [!WARNING]
-> ⚠️ **Upozornění k verzi 0.12.1** — vyšetřujeme problém ve verzi 0.12.1. Verzi 0.12.1 zatím nestahujte ani nepoužívejte. Stahování **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) a starších verzí je zpět**. Po instalaci 0.11.0 vypněte automatické aktualizace v **Nastavení > O mně** deaktivací možnosti **Aktualizovat automaticky**.
-
 <div align="center">
 
 [Português (Brasil)](../../README.md) · [English (US)](../../README.en-US.md) · [English (UK)](README.en-GB.md) · [Español (España)](README.es-ES.md) · [Español (Latinoamérica)](README.es-419.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Български](README.bg.md) · **Čeština** · [Dansk](README.da.md) · [Ελληνικά](README.el.md) · [Suomi](README.fi.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Lietuvių](README.lt.md) · [Norsk](README.no.md) · [Română](README.ro.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md)
@@ -19,7 +14,7 @@
 
 Nativní, lehký a přizpůsobitelný klient Discordu pro Windows — vlastní rozhraní ze skla a fialového neonu, animace všude a jen desítky MB RAM.
 
-[![verze 0.11.0](https://img.shields.io/badge/verze-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![verze 0.12.1](https://img.shields.io/badge/verze-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![zdarma](https://img.shields.io/badge/zdarma-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -86,7 +81,7 @@ Nativní, lehký a přizpůsobitelný klient Discordu pro Windows — vlastní r
 2. Spusť ho a postupuj podle kroků — trvá to méně než minutu.
 3. Otevři NyxCord a přihlas se svým účtem Discord.
 
-Nemusíš nic rozbalovat ani instalovat další věci. Instalační program je k dispozici ve **32 jazycích** a po instalaci vypni **Aktualizovat automaticky** v **Nastavení > O mně**, dokud se 0.12.1 vyšetřuje.
+Nemusíš nic rozbalovat ani instalovat další věci. Instalační program je k dispozici ve **32 jazycích**. Už NyxCord používáš? Tentokrát si instalační program stáhni a nainstaluj ho jednou ručně: podpisový klíč aktualizací se změnil, takže starší verze tuto aktualizaci automaticky nepřijmou. Poté budou automatické aktualizace opět fungovat normálně.
 
 > ⚠️ NyxCord je **neoficiální** klient bez vazby na Discord Inc. Neoficiální klienti mohou porušovat podmínky služby Discordu a vést k omezení nebo zablokování účtu. Používej na vlastní riziko.
 
@@ -132,7 +127,7 @@ NyxCord mluví **32 jazyky**, včetně brazilské portugalštiny, angličtiny, �
 
 ## 🚀 Historie verzí
 
-- **0.12.1** — Hudební přehrávač aktivity (seek, další/předchozí, pauza a kopírování odkazu); bublina **Důležité** pro zmínky; časová osa a média konverzace; **3D planeta** s tvými servery na oběžné dráze; **obchod s tématy** s okamžitým použitím; editor fotek v příloze; vlastní aktivita s oficiálním logem a režim Test bez ID; ukládání rozložení jen se zvoleným názvem; opraven prázdný chat, pád při odpovídání, pevná fialová v tématech a trvalé přímé ztlumení; kapsle se stala kartou.
+- **0.12.1** — Skutečné sklo v celém rozhraní; **integrovaná VPN WireGuard**; obrazovky účtu (Nitro, boosty, předplatná, inventář dárků a fakturace) ve skle; vyhledávání v oprávněních kanálů; přepracovaná **3D planeta**; oznámení Windows mimo aplikaci; možnosti pravého tlačítka ve tvém jazyce; náhledy v obchodě načítající obrázky; bezpečnější aktualizace vyžadující instalační program + SHA-256 + podpis.
 - **0.11.0** — Hudební přehrávač aktivity (seek, další/předchozí, pauza a kopírování odkazu); bublina **Důležité** pro zmínky; časová osa a média konverzace; **3D planeta** s tvými servery na oběžné dráze; **obchod s tématy** s okamžitým použitím; editor fotek v příloze; vlastní aktivita s oficiálním logem a režim Test bez ID; ukládání rozložení jen se zvoleným názvem; opraven prázdný chat, pád při odpovídání, pevná fialová v tématech a trvalé přímé ztlumení; kapsle se stala kartou.
 - **0.10.0** — Music Workspace zcela odstraněn (hudba jde do samostatné aplikace **NyxSong**, brzy); chat už neskáče ani nemrzne; přizpůsobení se opravdu ukládají; vyskakovací okna s novinkami jen jednou; zjednodušená průhlednost a rozmazání (tři ovládací prvky); volitelná automatická aktualizace stahující samostatný spustitelný soubor (přepínač v O mně); spuštění s Windows.
 - **0.9.1** — Nové kompletní rozhraní, přepracovaný Music Workspace, panel Rich Presence, aktualizace z aplikace a instalační program ve 32 jazycích.

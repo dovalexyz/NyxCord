@@ -1,8 +1,3 @@
-<a id="aviso-versao-0-12-1"></a>
-
-> [!WARNING]
-> ⚠️ **Pemberitahuan tentang versi 0.12.1** — kami sedang menyelidiki masalah pada 0.12.1. Jangan mengunduh atau menggunakan 0.12.1 untuk saat ini. Unduhan untuk **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) dan versi sebelumnya sudah kembali**. Setelah menginstal 0.11.0, matikan pembaruan otomatis di **Pengaturan > Tentang** dengan menonaktifkan **Perbarui otomatis**.
-
 <div align="center">
 
 [Português (Brasil)](../../README.md) · [English (US)](../../README.en-US.md) · [English (UK)](README.en-GB.md) · [Español (España)](README.es-ES.md) · [Español (Latinoamérica)](README.es-419.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Ελληνικά](README.el.md) · [Suomi](README.fi.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · **Bahasa Indonesia** · [Lietuvių](README.lt.md) · [Norsk](README.no.md) · [Română](README.ro.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md)
@@ -19,7 +14,7 @@
 
 Klien Discord native yang ringan dan bisa disesuaikan untuk Windows — antarmuka sendiri dari kaca dan neon ungu, animasi di mana-mana, dan RAM hanya puluhan MB.
 
-[![Versi](https://img.shields.io/badge/Versi-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Versi](https://img.shields.io/badge/Versi-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Gratis](https://img.shields.io/badge/Gratis-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -86,7 +81,7 @@ Klien Discord native yang ringan dan bisa disesuaikan untuk Windows — antarmuk
 2. Jalankan dan ikuti langkahnya — kurang dari satu menit.
 3. Buka NyxCord dan masuk dengan akun Discord-mu.
 
-Tidak perlu mengekstrak apa pun atau menginstal hal lain. Installer tersedia dalam **32 bahasa** dan, setelah menginstal, nonaktifkan **Perbarui otomatis** di **Pengaturan > Tentang** selama 0.12.1 masih diselidiki.
+Tidak perlu mengekstrak apa pun atau menginstal hal lain. Installer tersedia dalam **32 bahasa**. Sudah memakai NyxCord? Kali ini, unduh installer dan instal secara manual satu kali saja: kunci penandatanganan pembaruan telah berubah, jadi versi lama tidak akan menerima pembaruan ini secara otomatis. Setelah itu, pembaruan otomatis akan berfungsi normal lagi.
 
 > ⚠️ NyxCord adalah klien **tidak resmi**, tanpa hubungan dengan Discord Inc. Klien tidak resmi dapat melanggar Ketentuan Layanan Discord dan mengakibatkan pembatasan atau pemblokiran akun. Gunakan dengan risiko sendiri.
 
@@ -132,7 +127,7 @@ NyxCord berbicara **32 bahasa**, termasuk bahasa Portugis Brasil, Inggris, Spany
 
 ## 🚀 Riwayat versi
 
-- **0.12.1** — Player musik aktivitas (seek, berikutnya/sebelumnya, jeda, dan salin tautan); gelembung **Penting** untuk mention; linimasa dan media percakapan; **Planet 3D** dengan server-servermu di orbit; **toko tema** dengan penerapan seketika; editor foto di lampiran; aktivitas kustom dengan logo resmi dan mode Tes tanpa ID; simpan tata letak hanya dengan nama pilihan; chat kosong, crash saat membalas, ungu tetap di tema, dan bisukan langsung permanen diperbaiki; kapsul menjadi kartu.
+- **0.12.1** — Kaca sungguhan di seluruh antarmuka; **VPN WireGuard terintegrasi**; layar akun (Nitro, boost, langganan, inventaris hadiah, dan penagihan) dalam kaca; pencarian izin saluran; **Planet 3D** yang dibangun ulang; notifikasi Windows di luar aplikasi; opsi klik kanan dalam bahasamu; pratinjau toko memuat gambarnya; pembaruan lebih aman dengan installer + SHA-256 + tanda tangan.
 - **0.11.0** — Player musik aktivitas (seek, berikutnya/sebelumnya, jeda, dan salin tautan); gelembung **Penting** untuk mention; linimasa dan media percakapan; **Planet 3D** dengan server-servermu di orbit; **toko tema** dengan penerapan seketika; editor foto di lampiran; aktivitas kustom dengan logo resmi dan mode Tes tanpa ID; simpan tata letak hanya dengan nama pilihan; chat kosong, crash saat membalas, ungu tetap di tema, dan bisukan langsung permanen diperbaiki; kapsul menjadi kartu.
 - **0.10.0** — Music Workspace dihapus sepenuhnya (musik pindah ke aplikasi terpisah **NyxSong**, segera); chat tidak lagi naik atau membeku; personalisasi benar-benar tersimpan; pop-up kabar terbaru hanya sekali; transparansi dan blur disederhanakan (tiga kontrol); pembaruan otomatis opsional mengunduh executable lepas (toggle di Tentang); mulai bersama Windows.
 - **0.9.1** — Antarmuka baru lengkap, Music Workspace didesain ulang, panel Rich Presence, pembaruan dari dalam aplikasi, dan installer dalam 32 bahasa.

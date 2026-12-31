@@ -1,8 +1,3 @@
-<a id="aviso-versao-0-12-1"></a>
-
-> [!WARNING]
-> ⚠️ **Obavijest o verziji 0.12.1** — istražujemo problem u verziji 0.12.1. Zasad nemojte preuzimati ni koristiti 0.12.1. Preuzimanja za **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) i starije verzije ponovno su dostupna**. Nakon instalacije 0.11.0 isključite automatska ažuriranja u **Postavke > Više o** deaktiviranjem opcije **Ažuriraj automatski**.
-
 <div align="center">
 
 [Português (Brasil)](../../README.md) · [English (US)](../../README.en-US.md) · [English (UK)](README.en-GB.md) · [Español (España)](README.es-ES.md) · [Español (Latinoamérica)](README.es-419.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Ελληνικά](README.el.md) · [Suomi](README.fi.md) · [हिन्दी](README.hi.md) · **Hrvatski** · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Lietuvių](README.lt.md) · [Norsk](README.no.md) · [Română](README.ro.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md)
@@ -19,7 +14,7 @@
 
 Nativni, lagani i prilagodljivi Discord klijent za Windows — vlastito sučelje od stakla i ljubičastog neona, animacija posvuda i samo nekoliko desetaka MB RAM-a.
 
-[![verzija 0.11.0](https://img.shields.io/badge/verzija-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![verzija 0.12.1](https://img.shields.io/badge/verzija-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![besplatno](https://img.shields.io/badge/besplatno-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -86,7 +81,7 @@ Nativni, lagani i prilagodljivi Discord klijent za Windows — vlastito sučelje
 2. Pokreni ga i slijedi korake — traje manje od minute.
 3. Otvori NyxCord i prijavi se svojim Discord računom.
 
-Ne trebaš ništa raspakirati ni instalirati nešto drugo. Instalacijski program dostupan je na **32 jezika** i, nakon instalacije, isključi **Ažuriraj automatski** u **Postavke > Više o** dok je 0.12.1 pod istragom.
+Ne trebaš ništa raspakirati ni instalirati nešto drugo. Instalacijski program dostupan je na **32 jezika**. Već koristiš NyxCord? Ovaj put preuzmi instalacijski program i instaliraj ga ručno samo jednom: ključ za potpisivanje ažuriranja se promijenio, pa starije verzije neće automatski prihvatiti ovo ažuriranje. Nakon toga automatska ažuriranja ponovno će raditi normalno.
 
 > ⚠️ NyxCord je **neslužbeni** klijent, bez veze s Discord Inc. Neslužbeni klijenti mogu kršiti Discordove uvjete pružanja usluge i dovesti do ograničenja ili zabrane računa. Koristi na vlastitu odgovornost.
 
@@ -132,7 +127,7 @@ NyxCord govori **32 jezika**, uključujući brazilski portugalski, engleski, šp
 
 ## 🚀 Povijest verzija
 
-- **0.12.1** — Glazbeni player aktivnosti (seek, sljedeća/prethodna, pauza i kopiranje poveznice); mjehurić **Važno** za spominjanja; vremenska crta i mediji razgovora; **3D planet** s tvojim poslužiteljima u orbiti; **trgovina tema** s trenutnom primjenom; uređivač fotografija u privitku; prilagođena aktivnost sa službenim logom i način Test bez ID-ja; spremanje rasporeda samo s odabranim nazivom; ispravljeni prazan chat, rušenje pri odgovaranju, fiksna ljubičasta u temama i trajno izravno utišavanje; kapsula je postala kartica.
+- **0.12.1** — Pravo staklo u cijelom sučelju; **integrirani WireGuard VPN**; zasloni računa (Nitro, boostovi, pretplate, inventar darova i naplata) u staklu; pretraživanje dopuštenja kanala; ponovno izgrađen **3D planet**; obavijesti sustava Windows izvan aplikacije; opcije desnog klika na tvom jeziku; pregledi u trgovini učitavaju svoje slike; sigurnija ažuriranja s instalacijskim programom + SHA-256 + potpisom.
 - **0.11.0** — Glazbeni player aktivnosti (seek, sljedeća/prethodna, pauza i kopiranje poveznice); mjehurić **Važno** za spominjanja; vremenska crta i mediji razgovora; **3D planet** s tvojim poslužiteljima u orbiti; **trgovina tema** s trenutnom primjenom; uređivač fotografija u privitku; prilagođena aktivnost sa službenim logom i način Test bez ID-ja; spremanje rasporeda samo s odabranim nazivom; ispravljeni prazan chat, rušenje pri odgovaranju, fiksna ljubičasta u temama i trajno izravno utišavanje; kapsula je postala kartica.
 - **0.10.0** — Music Workspace potpuno uklonjen (glazba ide u odvojenu aplikaciju **NyxSong**, uskoro); chat više ne skače ni ne smrzava se; prilagodbe se stvarno spremaju; skočne obavijesti o novostima samo jednom; pojednostavljena prozirnost i zamućenje (tri kontrole); neobavezno automatsko ažuriranje preuzimanjem samostalne izvršne datoteke (prekidač u Više o); pokretanje s Windowsom.
 - **0.9.1** — Novo potpuno sučelje, redizajnirani Music Workspace, ploča Rich Presence, ažuriranje iz same aplikacije i instalacijski program na 32 jezika.

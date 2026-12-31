@@ -1,8 +1,3 @@
-<a id="aviso-versao-0-12-1"></a>
-
-> [!WARNING]
-> ⚠️ **Thông báo về phiên bản 0.12.1** — chúng tôi đang điều tra sự cố ở phiên bản 0.12.1. Hiện tại đừng tải xuống hoặc sử dụng 0.12.1. **Bản tải xuống [0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) và các phiên bản cũ đã trở lại**. Sau khi cài đặt 0.11.0, hãy tắt cập nhật tự động trong **Cài đặt > Giới thiệu** bằng cách tắt **Tự động cập nhật**.
-
 <div align="center">
 
 [Português (Brasil)](../../README.md) · [English (US)](../../README.en-US.md) · [English (UK)](README.en-GB.md) · [Español (España)](README.es-ES.md) · [Español (Latinoamérica)](README.es-419.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Ελληνικά](README.el.md) · [Suomi](README.fi.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Lietuvių](README.lt.md) · [Norsk](README.no.md) · [Română](README.ro.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th.md) · **Tiếng Việt**
@@ -19,7 +14,7 @@
 
 Ứng dụng Discord gốc, nhẹ và tùy biến được cho Windows — giao diện riêng bằng kính và neon tím, hoạt ảnh ở mọi nơi và chỉ vài chục MB RAM.
 
-[![Phiên bản](https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Phiên bản](https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Miễn phí](https://img.shields.io/badge/Mi%E1%BB%85n%20ph%C3%AD-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -86,7 +81,7 @@
 2. Chạy và làm theo các bước — mất chưa đầy một phút.
 3. Mở NyxCord và đăng nhập bằng tài khoản Discord của bạn.
 
-Không cần giải nén gì hay cài thêm thứ khác. Trình cài đặt có sẵn trong **32 ngôn ngữ** và sau khi cài, hãy tắt **Tự động cập nhật** trong **Cài đặt > Giới thiệu** trong khi 0.12.1 đang được điều tra.
+Không cần giải nén gì hay cài thêm thứ khác. Trình cài đặt có sẵn trong **32 ngôn ngữ**. Bạn đã dùng NyxCord rồi? Lần này, hãy tải trình cài đặt và cài thủ công một lần duy nhất: khóa ký cập nhật đã thay đổi nên các phiên bản cũ sẽ không tự động nhận bản cập nhật này. Sau đó, cập nhật tự động sẽ hoạt động bình thường trở lại.
 
 > ⚠️ NyxCord là ứng dụng **không chính thức**, không liên quan đến Discord Inc. Các ứng dụng không chính thức có thể vi phạm Điều khoản dịch vụ của Discord và dẫn đến hạn chế hoặc khóa tài khoản. Sử dụng với rủi ro của riêng bạn.
 
@@ -132,7 +127,7 @@ NyxCord nói **32 ngôn ngữ**, bao gồm tiếng Bồ Đào Nha Brazil, tiến
 
 ## 🚀 Lịch sử phiên bản
 
-- **0.12.1** — Trình phát nhạc của hoạt động (seek, tiếp theo/trước, tạm dừng và sao chép liên kết); bong bóng **Quan trọng** cho các lần nhắc đến; dòng thời gian và phương tiện của cuộc trò chuyện; **Hành tinh 3D** với các máy chủ của bạn trên quỹ đạo; **cửa hàng chủ đề** áp dụng ngay; trình chỉnh sửa ảnh trong tệp đính kèm; hoạt động tùy chỉnh với logo chính thức và chế độ Thử nghiệm không ID; lưu bố cục chỉ với tên đã chọn; trò chuyện trống, sập khi trả lời, màu tím cố định trong chủ đề và tắt tiếng trực tiếp vĩnh viễn đã được sửa; viên nang thành thẻ.
+- **0.12.1** — Kính thật trên toàn bộ giao diện; **VPN WireGuard tích hợp**; màn hình tài khoản (Nitro, boost, gói đăng ký, kho quà tặng và thanh toán) bằng kính; tìm kiếm trong quyền kênh; **Hành tinh 3D** được làm lại; thông báo Windows ngoài ứng dụng; tùy chọn chuột phải bằng ngôn ngữ của bạn; bản xem trước cửa hàng tải hình ảnh; cập nhật an toàn hơn với trình cài đặt + SHA-256 + chữ ký.
 - **0.11.0** — Trình phát nhạc của hoạt động (seek, tiếp theo/trước, tạm dừng và sao chép liên kết); bong bóng **Quan trọng** cho các lần nhắc đến; dòng thời gian và phương tiện của cuộc trò chuyện; **Hành tinh 3D** với các máy chủ của bạn trên quỹ đạo; **cửa hàng chủ đề** áp dụng ngay; trình chỉnh sửa ảnh trong tệp đính kèm; hoạt động tùy chỉnh với logo chính thức và chế độ Thử nghiệm không ID; lưu bố cục chỉ với tên đã chọn; trò chuyện trống, sập khi trả lời, màu tím cố định trong chủ đề và tắt tiếng trực tiếp vĩnh viễn đã được sửa; viên nang thành thẻ.
 - **0.10.0** — Music Workspace bị xóa hoàn toàn (nhạc chuyển sang ứng dụng riêng **NyxSong**, sắp ra mắt); trò chuyện không còn nhảy hay đóng băng; tùy biến lưu thật sự; cửa sổ bật lên tin mới chỉ một lần; độ trong suốt và mờ đơn giản hóa (ba điều khiển); cập nhật tự động tùy chọn tải tệp thực thi rời (công tắc trong Giới thiệu); khởi động cùng Windows.
 - **0.9.1** — Giao diện mới hoàn toàn, Music Workspace thiết kế lại, bảng Rich Presence, cập nhật từ chính ứng dụng và trình cài đặt trong 32 ngôn ngữ.

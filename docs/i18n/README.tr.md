@@ -1,8 +1,3 @@
-<a id="aviso-versao-0-12-1"></a>
-
-> [!WARNING]
-> ⚠️ **0.12.1 sürümü hakkında duyuru** — 0.12.1 sürümündeki bir sorunu araştırıyoruz. Şimdilik 0.12.1'i indirmeyin veya kullanmayın. **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) ve daha eski sürümlerin indirmeleri geri döndü**. 0.11.0'ı kurduktan sonra **Ayarlar > Hakkında** bölümünde **Otomatik güncelle** seçeneğini kapatın.
-
 <div align="center">
 
 [Português (Brasil)](../../README.md) · [English (US)](../../README.en-US.md) · [English (UK)](README.en-GB.md) · [Español (España)](README.es-ES.md) · [Español (Latinoamérica)](README.es-419.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · **Türkçe** · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Ελληνικά](README.el.md) · [Suomi](README.fi.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Lietuvių](README.lt.md) · [Norsk](README.no.md) · [Română](README.ro.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md)
@@ -19,7 +14,7 @@
 
 Windows için yerel, hafif ve özelleştirilebilir Discord istemcisi — cam ve mor neondan kendi arayüzü, her yerde animasyon ve onlarca MB RAM.
 
-[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Ücretsiz](https://img.shields.io/badge/%C3%BCcretsiz-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -86,7 +81,7 @@ Windows için yerel, hafif ve özelleştirilebilir Discord istemcisi — cam ve 
 2. Çalıştır ve adımları izle — bir dakikadan az sürer.
 3. NyxCord'u aç ve Discord hesabınla giriş yap.
 
-Hiçbir şeyi çıkarman veya başka bir şey kurman gerekmez. Yükleyici **32 dilde** mevcuttur ve kurduktan sonra, 0.12.1 incelenirken **Ayarlar > Hakkında** bölümünde **Otomatik güncelle** seçeneğini kapat.
+Hiçbir şeyi çıkarman veya başka bir şey kurman gerekmez. Yükleyici **32 dilde** mevcuttur. Zaten NyxCord kullanıyor musun? Bu sefer yükleyiciyi indirip bir kez elle kur: güncelleme imzalama anahtarı değiştiği için eski sürümler bu güncellemeyi otomatik olarak kabul etmeyecek. Bundan sonra otomatik güncellemeler yeniden normal şekilde çalışacak.
 
 > ⚠️ NyxCord, Discord Inc. ile bağlantısı olmayan **resmi olmayan** bir istemcidir. Resmi olmayan istemciler Discord'un Hizmet Şartlarını ihlal edebilir ve hesabın kısıtlanmasına veya yasaklanmasına yol açabilir. Kendi riskinle kullan.
 
@@ -132,7 +127,7 @@ NyxCord; Brezilya Portekizcesi, İngilizce, İspanyolca, Fransızca, Almanca, Ja
 
 ## 🚀 Sürüm geçmişi
 
-- **0.12.1** — Etkinlik müzik çaları (ileri/geri sarma, sonraki/önceki, duraklatma ve bağlantıyı kopyalama); bahsetmeler için **Önemli** baloncuğu; sohbet zaman çizelgesi ve medyası; sunucuların yörüngede olduğu **3D Gezegen**; anında uygulanan **tema mağazası**; ekte fotoğraf düzenleyici; resmi logolu özel etkinlik ve ID'siz Test modu; düzeni yalnızca seçilen adla kaydetme; boş sohbet, yanıt verirken çökme, temalarda sabit mor ve kalıcı DM sessize alma düzeltildi; kapsül karta dönüştü.
+- **0.12.1** — Arayüzün tamamında gerçek cam; **entegre WireGuard VPN**; hesap ekranları (Nitro, takviyeler, abonelikler, hediye envanteri ve faturalandırma) camda; kanal izinlerinde arama; yeniden yapılan **3D Gezegen**; uygulama dışında Windows bildirimleri; kendi dilinde sağ tık seçenekleri; mağaza önizlemeleri görsellerini yüklüyor; yükleyici + SHA-256 + imza ile daha güvenli güncellemeler.
 - **0.11.0** — Etkinlik müzik çaları (ileri/geri sarma, sonraki/önceki, duraklatma ve bağlantıyı kopyalama); bahsetmeler için **Önemli** baloncuğu; sohbet zaman çizelgesi ve medyası; sunucuların yörüngede olduğu **3D Gezegen**; anında uygulanan **tema mağazası**; ekte fotoğraf düzenleyici; resmi logolu özel etkinlik ve ID'siz Test modu; düzeni yalnızca seçilen adla kaydetme; boş sohbet, yanıt verirken çökme, temalarda sabit mor ve kalıcı DM sessize alma düzeltildi; kapsül karta dönüştü.
 - **0.10.0** — Music Workspace tamamen kaldırıldı (müzik, yakında ayrı **NyxSong** uygulamasına gidiyor); sohbet artık zıplamıyor veya donmuyor; özelleştirmeler gerçekten kaydediliyor; yenilik açılır pencereleri yalnızca bir kez; basitleştirilmiş saydamlık ve bulanıklık (üç kontrol); ayrı çalıştırılabilir dosyayı indiren isteğe bağlı otomatik güncelleme (Hakkında bölümünde geçiş); Windows ile başlatma.
 - **0.9.1** — Tamamen yeni arayüz, yeniden tasarlanan Music Workspace, Rich Presence paneli, uygulamanın kendisinden güncelleme ve 32 dilde yükleyici.

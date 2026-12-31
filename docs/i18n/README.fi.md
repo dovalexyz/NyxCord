@@ -1,8 +1,3 @@
-<a id="aviso-versao-0-12-1"></a>
-
-> [!WARNING]
-> ⚠️ **Huomautus versiosta 0.12.1** — tutkimme version 0.12.1 ongelmaa. Älä lataa tai käytä versiota 0.12.1 toistaiseksi. **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) ja vanhempien versioiden lataukset ovat palanneet**. Kun olet asentanut 0.11.0:n, poista automaattiset päivitykset käytöstä kohdassa **Asetukset > Tietoja** sammuttamalla **Päivitä automaattisesti**.
-
 <div align="center">
 
 [Português (Brasil)](../../README.md) · [English (US)](../../README.en-US.md) · [English (UK)](README.en-GB.md) · [Español (España)](README.es-ES.md) · [Español (Latinoamérica)](README.es-419.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Ελληνικά](README.el.md) · **Suomi** · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Lietuvių](README.lt.md) · [Norsk](README.no.md) · [Română](README.ro.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md)
@@ -19,7 +14,7 @@
 
 Natiivi, kevyt ja muokattava Discord-asiakasohjelma Windowsille — oma lasi- ja violetti neon -käyttöliittymä, animaatiota kaikkialla ja vain kymmeniä MB RAM-muistia.
 
-[![versio 0.11.0](https://img.shields.io/badge/versio-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![versio 0.12.1](https://img.shields.io/badge/versio-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![ilmainen](https://img.shields.io/badge/ilmainen-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -86,7 +81,7 @@ Natiivi, kevyt ja muokattava Discord-asiakasohjelma Windowsille — oma lasi- ja
 2. Suorita se ja seuraa vaiheita — se kestää alle minuutin.
 3. Avaa NyxCord ja kirjaudu Discord-tililläsi.
 
-Sinun ei tarvitse purkaa mitään tai asentaa muuta. Asennusohjelma on saatavilla **32 kielellä**, ja asennuksen jälkeen poista **Päivitä automaattisesti** käytöstä kohdassa **Asetukset > Tietoja**, kun 0.12.1:tä tutkitaan.
+Sinun ei tarvitse purkaa mitään tai asentaa muuta. Asennusohjelma on saatavilla **32 kielellä**. Käytätkö jo NyxCordia? Lataa asennusohjelma tällä kertaa ja asenna se manuaalisesti kerran: päivitysten allekirjoitusavain on vaihtunut, joten vanhemmat versiot eivät hyväksy tätä päivitystä automaattisesti. Sen jälkeen automaattiset päivitykset toimivat taas normaalisti.
 
 > ⚠️ NyxCord on **epävirallinen** asiakasohjelma, jolla ei ole yhteyttä Discord Inc:iin. Epäviralliset asiakasohjelmat voivat rikkoa Discordin käyttöehtoja ja johtaa tilin rajoittamiseen tai estämiseen. Käytä omalla vastuullasi.
 
@@ -132,7 +127,7 @@ NyxCord puhuu **32 kieltä**, mukaan lukien brasilianportugali, englanti, espanj
 
 ## 🚀 Versiohistoria
 
-- **0.12.1** — Toiminnon musiikkisoitin (seek, seuraava/edellinen, tauko ja linkin kopiointi); **Tärkeää**-kupla maininnoille; keskustelun aikajana ja mediat; **3D-planeetta** palvelimesi kiertoradalla; **teemakauppa** välittömällä käyttöönotolla; kuvanmuokkaus liitteessä; oma toiminto virallisella logolla ja Testi-tila ilman ID:tä; asettelun tallennus vain valitulla nimellä; korjattu tyhjä keskustelu, kaatuminen vastattaessa, kiinteä violetti teemoissa ja pysyvä suora mykistys; kapselista tuli kortti.
+- **0.12.1** — Aitoa lasia koko käyttöliittymässä; **integroitu WireGuard-VPN**; tilinäkymät (Nitro, boostit, tilaukset, lahjainventaario ja laskutus) lasissa; haku kanavan käyttöoikeuksista; uudelleen rakennettu **3D-planeetta**; Windows-ilmoitukset sovelluksen ulkopuolella; hiiren oikean painikkeen valinnat omalla kielelläsi; kaupan esikatselut lataavat kuvansa; turvallisemmat päivitykset asennusohjelmalla + SHA-256 + allekirjoituksella.
 - **0.11.0** — Toiminnon musiikkisoitin (seek, seuraava/edellinen, tauko ja linkin kopiointi); **Tärkeää**-kupla maininnoille; keskustelun aikajana ja mediat; **3D-planeetta** palvelimesi kiertoradalla; **teemakauppa** välittömällä käyttöönotolla; kuvanmuokkaus liitteessä; oma toiminto virallisella logolla ja Testi-tila ilman ID:tä; asettelun tallennus vain valitulla nimellä; korjattu tyhjä keskustelu, kaatuminen vastattaessa, kiinteä violetti teemoissa ja pysyvä suora mykistys; kapselista tuli kortti.
 - **0.10.0** — Music Workspace poistettu kokonaan (musiikki siirtyy erilliseen **NyxSong**-sovellukseen, pian); keskustelu ei enää hyppää tai jäädy; muokkaukset tallentuvat todella; uutuuksien ponnahdusikkunat vain kerran; yksinkertaistettu läpinäkyvyys ja sumennus (kolme säädintä); valinnainen automaattinen päivitys lataamalla erillinen suoritettava tiedosto (kytkin Tietoja-kohdassa); käynnistys Windowsin mukana.
 - **0.9.1** — Uusi täydellinen käyttöliittymä, uudistettu Music Workspace, Rich Presence -paneeli, päivitys sovelluksesta itsestään ja asennusohjelma 32 kielellä.

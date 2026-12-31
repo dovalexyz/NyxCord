@@ -1,8 +1,3 @@
-<a id="aviso-versao-0-12-1"></a>
-
-> [!WARNING]
-> ⚠️ **Aviso sobre a versão 0.12.1** — estamos investigando um problema na 0.12.1. Não baixe nem use a 0.12.1 por enquanto. Os downloads da **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) e versões anteriores voltaram**. Ao instalar a 0.11.0, desative a atualização automática em **Configurações > Sobre**, desligando **Atualizar automaticamente**.
-
 <div align="center">
 
 **Português (Brasil)** · [English (US)](README.en-US.md) · [English (UK)](docs/i18n/README.en-GB.md) · [Español (España)](docs/i18n/README.es-ES.md) · [Español (Latinoamérica)](docs/i18n/README.es-419.md) · [Français](docs/i18n/README.fr.md) · [Deutsch](docs/i18n/README.de.md) · [Italiano](docs/i18n/README.it.md) · [Nederlands](docs/i18n/README.nl.md) · [Polski](docs/i18n/README.pl.md) · [Русский](docs/i18n/README.ru.md) · [Українська](docs/i18n/README.uk.md) · [Türkçe](docs/i18n/README.tr.md) · [日本語](docs/i18n/README.ja.md) · [한국어](docs/i18n/README.ko.md) · [简体中文](docs/i18n/README.zh-CN.md) · [繁體中文](docs/i18n/README.zh-TW.md) · [Български](docs/i18n/README.bg.md) · [Čeština](docs/i18n/README.cs.md) · [Dansk](docs/i18n/README.da.md) · [Ελληνικά](docs/i18n/README.el.md) · [Suomi](docs/i18n/README.fi.md) · [हिन्दी](docs/i18n/README.hi.md) · [Hrvatski](docs/i18n/README.hr.md) · [Magyar](docs/i18n/README.hu.md) · [Bahasa Indonesia](docs/i18n/README.id.md) · [Lietuvių](docs/i18n/README.lt.md) · [Norsk](docs/i18n/README.no.md) · [Română](docs/i18n/README.ro.md) · [Svenska](docs/i18n/README.sv-SE.md) · [ไทย](docs/i18n/README.th.md) · [Tiếng Việt](docs/i18n/README.vi.md)
@@ -19,7 +14,7 @@
 
 Cliente Discord nativo, leve e personalizável para Windows — interface própria em vidro e neon roxo, animação em tudo e dezenas de MB de RAM.
 
-[![Versão](https://img.shields.io/badge/vers%C3%A3o-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Versão](https://img.shields.io/badge/vers%C3%A3o-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Gratuito](https://img.shields.io/badge/gratuito-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -86,7 +81,7 @@ Cliente Discord nativo, leve e personalizável para Windows — interface própr
 2. Execute e siga os passos — leva menos de um minuto.
 3. Abra o NyxCord e entre com a sua conta do Discord.
 
-Não precisa extrair nada nem instalar outras coisas. O instalador está disponível em **32 idiomas** e, depois de instalar, desative **Atualizar automaticamente** em **Configurações > Sobre** enquanto a 0.12.1 estiver em investigação.
+Não precisa extrair nada nem instalar outras coisas. O instalador está disponível em **32 idiomas**. Já usa o NyxCord? Desta vez, baixe o instalador e instale manualmente uma única vez: a chave de assinatura das atualizações mudou, então versões antigas não aceitam esta atualização automaticamente. Depois disso, as atualizações automáticas voltam a funcionar normalmente.
 
 > ⚠️ O NyxCord é um cliente **não oficial**, sem ligação com o Discord Inc. Clientes não oficiais podem violar os Termos de Serviço do Discord e resultar em restrição ou banimento da conta. Use por sua conta e risco.
 
@@ -132,7 +127,7 @@ O NyxCord fala **32 idiomas**, incluindo português brasileiro, inglês, espanho
 
 ## 🚀 Histórico de versões
 
-- **0.12.1** — Player de música da atividade (seek, próxima/anterior, pausar e copiar link); bolha **Importante** para menções; linha do tempo e mídias da conversa; **Planeta 3D** com seus servidores em órbita; **loja de temas** com aplicação imediata; editor de foto no anexo; atividade personalizada com logo oficial e modo Teste sem ID; salvar layout só com o nome escolhido; chat vazio, crash ao responder, roxo fixo nos temas e silenciar direto permanente corrigidos; cápsula virou card.
+- **0.12.1** — Vidro de verdade na interface inteira; **VPN WireGuard integrada**; telas da conta (Nitro, impulsos, assinaturas, inventário de presentes e cobrança) em vidro; busca nas permissões de canal; **Planeta 3D** reconstruído; notificações do Windows fora do app; opções do botão direito no seu idioma; prévias da loja carregando a arte; atualização mais segura, exigindo instalador + SHA-256 + assinatura.
 - **0.11.0** — Player de música da atividade (seek, próxima/anterior, pausar e copiar link); bolha **Importante** para menções; linha do tempo e mídias da conversa; **Planeta 3D** com seus servidores em órbita; **loja de temas** com aplicação imediata; editor de foto no anexo; atividade personalizada com logo oficial e modo Teste sem ID; salvar layout só com o nome escolhido; chat vazio, crash ao responder, roxo fixo nos temas e silenciar direto permanente corrigidos; cápsula virou card.
 - **0.10.0** — Music Workspace removido por completo (a música vai para o aplicativo separado **NyxSong**, em breve); chat não sobe nem congela mais; personalizações salvam de verdade; pop-ups de novidades só uma vez; transparência e desfoque simplificados (três controles); atualização automática opcional baixando o executável solto (toggle em Sobre); iniciar com o Windows.
 - **0.9.1** — Nova interface completa, Music Workspace redesenhado, painel de Rich Presence, atualização pelo próprio aplicativo e instalador em 32 idiomas.

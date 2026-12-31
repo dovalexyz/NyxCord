@@ -1,8 +1,3 @@
-<a id="aviso-versao-0-12-1"></a>
-
-> [!WARNING]
-> ⚠️ **Pranešimas apie 0.12.1 versiją** — tiriame 0.12.1 versijos problemą. Kol kas neatsisiųskite ir nenaudokite 0.12.1. **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) ir senesnių versijų atsisiuntimai grįžo**. Įdiegę 0.11.0, išjunkite automatinius naujinimus skiltyje **Nustatymai > Apie**, išjungdami **Naujinti automatiškai**.
-
 <div align="center">
 
 [Português (Brasil)](../../README.md) · [English (US)](../../README.en-US.md) · [English (UK)](README.en-GB.md) · [Español (España)](README.es-ES.md) · [Español (Latinoamérica)](README.es-419.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Ελληνικά](README.el.md) · [Suomi](README.fi.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · **Lietuvių** · [Norsk](README.no.md) · [Română](README.ro.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md)
@@ -19,7 +14,7 @@
 
 Natūralus, lengvas ir pritaikomas Discord klientas Windows sistemai — savita stiklo ir violetinio neono sąsaja, animacija visur ir tik keliasdešimt MB RAM.
 
-[![Versija](https://img.shields.io/badge/Versija-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Versija](https://img.shields.io/badge/Versija-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Nemokama](https://img.shields.io/badge/Nemokama-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -86,7 +81,7 @@ Natūralus, lengvas ir pritaikomas Discord klientas Windows sistemai — savita 
 2. Paleisk jį ir sek žingsnius — užtruks mažiau nei minutę.
 3. Atidaryk NyxCord ir prisijunk su savo Discord paskyra.
 
-Nereikia nieko išskleisti ar diegti papildomai. Diegiklis pasiekiamas **32 kalbomis**, o įdiegęs išjunk **Naujinti automatiškai** skiltyje **Nustatymai > Apie**, kol 0.12.1 tiriama.
+Nereikia nieko išskleisti ar diegti papildomai. Diegiklis pasiekiamas **32 kalbomis**. Jau naudoji NyxCord? Šį kartą atsisiųsk diegiklį ir įdiek jį rankiniu būdu vieną kartą: atnaujinimų pasirašymo raktas pasikeitė, todėl senesnės versijos šio atnaujinimo automatiškai nepriims. Po to automatiniai atnaujinimai vėl veiks įprastai.
 
 > ⚠️ NyxCord yra **neoficialus** klientas, nesusijęs su Discord Inc. Neoficialūs klientai gali pažeisti Discord paslaugų sąlygas ir lemti paskyros apribojimą ar blokavimą. Naudok savo rizika.
 
@@ -132,7 +127,7 @@ NyxCord kalba **32 kalbomis**, įskaitant Brazilijos portugalų, anglų, ispanų
 
 ## 🚀 Versijų istorija
 
-- **0.12.1** — Veiklos muzikos grotuvas (seek, kitas/ankstesnis, pauzė ir nuorodos kopijavimas); **Svarbu** burbulas paminėjimams; pokalbio laiko juosta ir medija; **3D planeta** su tavo serveriais orbitoje; **temų parduotuvė** su momentiniu pritaikymu; nuotraukos redaktorius priede; sava veikla su oficialiu logotipu ir Testavimo režimas be ID; išdėstymo išsaugojimas tik pasirinktu pavadinimu; pataisytas tuščias pokalbis, gedimas atsakant, fiksuota violetinė temose ir nuolatinis tiesioginis nutildymas; kapsulė tapo kortele.
+- **0.12.1** — Tikras stiklas visoje sąsajoje; **integruotas WireGuard VPN**; paskyros ekranai (Nitro, boostai, prenumeratos, dovanų inventorius ir atsiskaitymas) stikle; kanalų leidimų paieška; perkurta **3D planeta**; Windows pranešimai už programos ribų; dešiniojo paspaudimo parinktys tavo kalba; parduotuvės peržiūros įkelia savo vaizdus; saugesni atnaujinimai su diegikliu + SHA-256 + parašu.
 - **0.11.0** — Veiklos muzikos grotuvas (seek, kitas/ankstesnis, pauzė ir nuorodos kopijavimas); **Svarbu** burbulas paminėjimams; pokalbio laiko juosta ir medija; **3D planeta** su tavo serveriais orbitoje; **temų parduotuvė** su momentiniu pritaikymu; nuotraukos redaktorius priede; sava veikla su oficialiu logotipu ir Testavimo režimas be ID; išdėstymo išsaugojimas tik pasirinktu pavadinimu; pataisytas tuščias pokalbis, gedimas atsakant, fiksuota violetinė temose ir nuolatinis tiesioginis nutildymas; kapsulė tapo kortele.
 - **0.10.0** — Music Workspace visiškai pašalintas (muzika keliasi į atskirą programą **NyxSong**, netrukus); pokalbis nebešoka ir nebeužstringa; pritaikymai tikrai išsisaugo; naujienų iššokantys langai tik vieną kartą; supaprastintas skaidrumas ir suliejimas (trys valdikliai); neprivalomas automatinis naujinimas atsisiunčiant atskirą vykdomąjį failą (jungiklis skiltyje Apie); paleidimas su Windows.
 - **0.9.1** — Visiškai nauja sąsaja, perdarytas Music Workspace, Rich Presence skydelis, naujinimas iš programos ir diegiklis 32 kalbomis.

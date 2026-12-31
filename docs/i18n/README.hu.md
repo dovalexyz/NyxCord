@@ -1,8 +1,3 @@
-<a id="aviso-versao-0-12-1"></a>
-
-> [!WARNING]
-> ⚠️ **Értesítés a 0.12.1-es verzióról** — a 0.12.1-es verzió hibáját vizsgáljuk. Egyelőre ne töltsd le és ne használd a 0.12.1-et. A **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) és a régebbi verziók letöltései visszatértek**. A 0.11.0 telepítése után kapcsold ki az automatikus frissítéseket a **Beállítások > Névjegy** menüben az **Automatikus frissítés** kikapcsolásával.
-
 <div align="center">
 
 [Português (Brasil)](../../README.md) · [English (US)](../../README.en-US.md) · [English (UK)](README.en-GB.md) · [Español (España)](README.es-ES.md) · [Español (Latinoamérica)](README.es-419.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Ελληνικά](README.el.md) · [Suomi](README.fi.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · **Magyar** · [Bahasa Indonesia](README.id.md) · [Lietuvių](README.lt.md) · [Norsk](README.no.md) · [Română](README.ro.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md)
@@ -19,7 +14,7 @@
 
 Natív, könnyű és testreszabható Discord-kliens Windowsra — saját üveg és lila neon felület, animáció mindenhol és csak néhány tíz MB RAM.
 
-[![verzió 0.11.0](https://img.shields.io/badge/verzi%C3%B3-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![verzió 0.12.1](https://img.shields.io/badge/verzi%C3%B3-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![ingyenes](https://img.shields.io/badge/ingyenes-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -86,7 +81,7 @@ Natív, könnyű és testreszabható Discord-kliens Windowsra — saját üveg �
 2. Futtasd, és kövesd a lépéseket — kevesebb mint egy percig tart.
 3. Nyisd meg a NyxCordot, és jelentkezz be Discord-fiókoddal.
 
-Nem kell semmit kicsomagolni vagy mást telepíteni. A telepítő **32 nyelven** érhető el, és a telepítés után kapcsold ki az **Automatikus frissítés** lehetőséget a **Beállítások > Névjegy** menüben, amíg a 0.12.1 vizsgálata tart.
+Nem kell semmit kicsomagolni vagy mást telepíteni. A telepítő **32 nyelven** érhető el. Már használod a NyxCordot? Ezúttal töltsd le a telepítőt, és telepítsd kézzel egyetlen egyszer: a frissítések aláírókulcsa megváltozott, ezért a régebbi verziók nem fogadják el automatikusan ezt a frissítést. Ezután az automatikus frissítések ismét normálisan működnek.
 
 > ⚠️ A NyxCord **nem hivatalos** kliens, nincs kapcsolatban a Discord Inc.-vel. A nem hivatalos kliensek sérthetik a Discord szolgáltatási feltételeit, és a fiók korlátozásához vagy kitiltásához vezethetnek. Saját felelősségedre használd.
 
@@ -132,7 +127,7 @@ A NyxCord **32 nyelvet** beszél, köztük a brazil portugált, angolt, spanyolt
 
 ## 🚀 Verziótörténet
 
-- **0.12.1** — Tevékenység zenelejátszója (seek, következő/előző, szünet és hivatkozás másolása); **Fontos** buborék az említésekhez; a beszélgetés idővonala és médiái; **3D bolygó** kiszolgálóiddal keringve; **témabolt** azonnali alkalmazással; fotószerkesztő a mellékletben; egyéni tevékenység hivatalos logóval és ID nélküli Teszt mód; elrendezés mentése csak a választott névvel; javítva az üres csevegés, a válaszadáskori összeomlás, a témák rögzített lilája és az állandó közvetlen némítás; a kapszulából kártya lett.
+- **0.12.1** — Valódi üveg az egész felületen; **beépített WireGuard VPN**; fiókképernyők (Nitro, boostok, előfizetések, ajándékleltár és számlázás) üvegben; keresés a csatornaengedélyekben; újjáépített **3D bolygó**; Windows-értesítések az alkalmazáson kívül; jobb kattintásos lehetőségek a nyelveden; áruházi előnézetek betöltik a képeiket; biztonságosabb frissítések telepítővel + SHA-256 + aláírással.
 - **0.11.0** — Tevékenység zenelejátszója (seek, következő/előző, szünet és hivatkozás másolása); **Fontos** buborék az említésekhez; a beszélgetés idővonala és médiái; **3D bolygó** kiszolgálóiddal keringve; **témabolt** azonnali alkalmazással; fotószerkesztő a mellékletben; egyéni tevékenység hivatalos logóval és ID nélküli Teszt mód; elrendezés mentése csak a választott névvel; javítva az üres csevegés, a válaszadáskori összeomlás, a témák rögzített lilája és az állandó közvetlen némítás; a kapszulából kártya lett.
 - **0.10.0** — A Music Workspace teljesen eltávolítva (a zene a külön **NyxSong** alkalmazásba kerül, hamarosan); a csevegés többé nem ugrál és nem fagy le; a testreszabások valóban mentődnek; az újdonságok felugró ablakai csak egyszer; egyszerűsített átlátszóság és elmosás (három vezérlő); választható automatikus frissítés az önálló futtatható fájl letöltésével (kapcsoló a Névjegyben); indítás a Windowsszal.
 - **0.9.1** — Új teljes felület, újratervezett Music Workspace, Rich Presence panel, frissítés magából az alkalmazásból és telepítő 32 nyelven.

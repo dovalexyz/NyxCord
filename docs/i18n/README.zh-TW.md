@@ -1,8 +1,3 @@
-<a id="aviso-versao-0-12-1"></a>
-
-> [!WARNING]
-> ⚠️ **關於 0.12.1 版本的通知** — 我們正在調查 0.12.1 的問題。目前請勿下載或使用 0.12.1。**[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) 及更早版本的下載已經恢復**。安裝 0.11.0 後，請在**設定 > 關於應用程式**中關閉**自動更新**。
-
 <div align="center">
 
 [Português (Brasil)](../../README.md) · [English (US)](../../README.en-US.md) · [English (UK)](README.en-GB.md) · [Español (España)](README.es-ES.md) · [Español (Latinoamérica)](README.es-419.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · **繁體中文** · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Ελληνικά](README.el.md) · [Suomi](README.fi.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Lietuvių](README.lt.md) · [Norsk](README.no.md) · [Română](README.ro.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md)
@@ -19,7 +14,7 @@
 
 適用於 Windows 的原生、輕量、可自訂 Discord 用戶端——玻璃與紫色霓虹的專屬介面、無所不在的動畫，以及僅幾十 MB 的記憶體占用。
 
-[![版本](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![版本](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![免費](https://img.shields.io/badge/%E5%85%8D%E8%B2%BB-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -86,7 +81,7 @@
 2. 執行並按照步驟操作——不到一分鐘。
 3. 開啟 NyxCord 並登入你的 Discord 帳戶。
 
-無需解壓縮任何東西，也無需安裝其他內容。安裝程式提供 **32 種語言**，安裝後，在 0.12.1 調查期間，請在**設定 > 關於應用程式**中關閉**自動更新**。
+無需解壓縮任何東西，也無需安裝其他內容。安裝程式提供 **32 種語言**。已經在用 NyxCord 了嗎？這次請下載安裝程式並手動安裝一次：更新簽名金鑰已經更換，因此舊版本不會自動接受這次更新。之後，自動更新將恢復正常。
 
 > ⚠️ NyxCord 是一個**非官方**用戶端，與 Discord Inc. 無關。非官方用戶端可能違反 Discord 的服務條款，並導致帳戶受限或被封鎖。使用風險自負。
 
@@ -132,7 +127,7 @@ NyxCord 支援 **32 種語言**，包括巴西葡萄牙語、英語、西班牙�
 
 ## 🚀 版本歷史
 
-- **0.12.1** — 活動音樂播放器（拖曳進度、下一首/上一首、暫停和複製連結）；提及的**重要**氣泡；對話時間軸和媒體；伺服器環繞的 **3D 星球**；即時套用的**主題商店**；附件中的相片編輯器；帶官方標誌的自訂活動和無 ID 測試模式；僅以所選名稱儲存版面；修復空聊天、回覆時當機、主題中固定的紫色和私訊永久靜音；膠囊變成了卡片。
+- **0.12.1** — 整個介面都是真玻璃；**整合 WireGuard VPN**；帳戶頁面（Nitro、加成、訂閱、禮物庫存和帳單）玻璃化；頻道權限搜尋；重做的 **3D 星球**；應用程式外的 Windows 通知；你的語言的右鍵選項；商店預覽載入圖片；用安裝程式 + SHA-256 + 簽名實現更安全的更新。
 - **0.11.0** — 活動音樂播放器（拖曳進度、下一首/上一首、暫停和複製連結）；提及的**重要**氣泡；對話時間軸和媒體；伺服器環繞的 **3D 星球**；即時套用的**主題商店**；附件中的相片編輯器；帶官方標誌的自訂活動和無 ID 測試模式；僅以所選名稱儲存版面；修復空聊天、回覆時當機、主題中固定的紫色和私訊永久靜音；膠囊變成了卡片。
 - **0.10.0** — 完全移除 Music Workspace（音樂將轉移到單獨的應用程式 **NyxSong**，即將推出）；聊天不再跳動或凍結；自訂設定真正儲存；新功能彈出視窗只出現一次；簡化的透明度和模糊（三個控制項）；可選的自動更新，下載單獨的可執行檔（「關於應用程式」中的開關）；隨 Windows 啟動。
 - **0.9.1** — 全新介面、重新設計的 Music Workspace、Rich Presence 面板、應用程式內更新和 32 種語言的安裝程式。

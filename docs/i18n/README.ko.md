@@ -1,8 +1,3 @@
-<a id="aviso-versao-0-12-1"></a>
-
-> [!WARNING]
-> ⚠️ **버전 0.12.1에 대한 공지** — 0.12.1의 문제를 조사 중입니다. 당분간 0.12.1을 다운로드하거나 사용하지 마세요. **[0.11.0](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe) 및 이전 버전의 다운로드가 돌아왔습니다**. 0.11.0을 설치한 후 **설정 > 정보**에서 **자동으로 업데이트**를 꺼서 자동 업데이트를 비활성화하세요.
-
 <div align="center">
 
 [Português (Brasil)](../../README.md) · [English (US)](../../README.en-US.md) · [English (UK)](README.en-GB.md) · [Español (España)](README.es-ES.md) · [Español (Latinoamérica)](README.es-419.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · **한국어** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Български](README.bg.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Ελληνικά](README.el.md) · [Suomi](README.fi.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Lietuvių](README.lt.md) · [Norsk](README.no.md) · [Română](README.ro.md) · [Svenska](README.sv-SE.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md)
@@ -19,7 +14,7 @@
 
 Windows용 네이티브하고 가벼우며 사용자 지정 가능한 Discord 클라이언트 — 유리와 보라색 네온의 자체 인터페이스, 모든 곳의 애니메이션, 수십 MB의 RAM.
 
-[![버전](https://img.shields.io/badge/%EB%B2%84%EC%A0%84-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![버전](https://img.shields.io/badge/%EB%B2%84%EC%A0%84-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![무료](https://img.shields.io/badge/%EB%AC%B4%EB%A3%8C-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -86,7 +81,7 @@ Windows용 네이티브하고 가벼우며 사용자 지정 가능한 Discord �
 2. 실행하고 단계를 따르세요 — 1분도 걸리지 않습니다.
 3. NyxCord를 열고 Discord 계정으로 로그인하세요.
 
-아무것도 압축 해제하거나 다른 것을 설치할 필요가 없습니다. 설치 프로그램은 **32개 언어**로 제공되며, 설치한 후에는 0.12.1을 조사하는 동안 **설정 > 정보**에서 **자동으로 업데이트**를 끄세요.
+아무것도 압축 해제하거나 다른 것을 설치할 필요가 없습니다. 설치 프로그램은 **32개 언어**로 제공됩니다. 이미 NyxCord를 사용 중인가요? 이번에는 설치 프로그램을 다운로드해 한 번만 수동으로 설치하세요. 업데이트 서명 키가 변경되어 이전 버전에서는 이 업데이트를 자동으로 받지 않습니다. 그 이후에는 자동 업데이트가 다시 정상적으로 작동합니다.
 
 > ⚠️ NyxCord는 Discord Inc.와 관련이 없는 **비공식** 클라이언트입니다. 비공식 클라이언트는 Discord 서비스 약관을 위반하여 계정이 제한되거나 정지될 수 있습니다. 본인 책임하에 사용하세요.
 
@@ -132,7 +127,7 @@ NyxCord는 브라질 포르투갈어, 영어, 스페인어, 프랑스어, 독일
 
 ## 🚀 버전 기록
 
-- **0.12.1** — 활동 음악 플레이어(탐색, 다음/이전, 일시 정지, 링크 복사); 멘션을 위한 **중요** 말풍선; 대화 타임라인과 미디어; 서버가 공전하는 **3D 행성**; 즉시 적용되는 **테마 스토어**; 첨부 파일 사진 편집기; 공식 로고가 있는 사용자 지정 활동과 ID 없는 테스트 모드; 선택한 이름만으로 레이아웃 저장; 빈 채팅, 답장 시 충돌, 테마의 고정된 보라색, DM 영구 음소거 수정; 캡슐이 카드가 되었습니다.
+- **0.12.1** — 인터페이스 전체에 진짜 유리; **WireGuard VPN 통합**; 계정 화면(Nitro, 부스트, 구독, 선물 인벤토리, 결제)을 유리로; 채널 권한 검색; 다시 만든 **3D 행성**; 앱 밖 Windows 알림; 내 언어로 된 오른쪽 클릭 옵션; 스토어 미리보기 이미지 로딩; 설치 프로그램 + SHA-256 + 서명으로 더 안전한 업데이트.
 - **0.11.0** — 활동 음악 플레이어(탐색, 다음/이전, 일시 정지, 링크 복사); 멘션을 위한 **중요** 말풍선; 대화 타임라인과 미디어; 서버가 공전하는 **3D 행성**; 즉시 적용되는 **테마 스토어**; 첨부 파일 사진 편집기; 공식 로고가 있는 사용자 지정 활동과 ID 없는 테스트 모드; 선택한 이름만으로 레이아웃 저장; 빈 채팅, 답장 시 충돌, 테마의 고정된 보라색, DM 영구 음소거 수정; 캡슐이 카드가 되었습니다.
 - **0.10.0** — Music Workspace 완전 제거(음악은 곧 별도 앱 **NyxSong**으로 이동); 채팅이 더 이상 튀거나 멈추지 않습니다; 사용자 지정이 실제로 저장됩니다; 새 소식 팝업은 한 번만 표시됩니다; 간소화된 투명도와 블러(세 가지 컨트롤); 단일 실행 파일을 다운로드하는 선택적 자동 업데이트(정보의 토글); Windows와 함께 시작.
 - **0.9.1** — 완전히 새로운 인터페이스, 재설계된 Music Workspace, Rich Presence 패널, 앱 자체에서의 업데이트, 32개 언어 설치 프로그램.
