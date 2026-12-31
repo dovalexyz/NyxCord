@@ -11,7 +11,7 @@
 
 **Discord your way: glass capsules, purple neon, and animation everywhere — truly lightweight.**
 
-[![Version 0.11.0](https://img.shields.io/badge/version-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Version 0.12.1](https://img.shields.io/badge/version-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![License PolyForm Noncommercial](https://img.shields.io/badge/license-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -177,7 +177,7 @@ inside NyxCord.
   territories, glass renamed to "Estilo iOS 28", and wobbly animation.
 - **0.9.1** — Brand-new full interface, Rich Presence panel, in-app updates, and an installer in 32 languages.
 - **0.10.0** — Music Workspace removed entirely (music moves to the separate **NyxSong** app, coming soon); chat no longer jumps up or freezes; customizations now save properly; news pop-ups show only once; simplified transparency and blur (three controls); optional automatic updates downloading the standalone executable (toggle in About); start with Windows.
-- **0.11.0** — Activity music player (seek, next/previous, pause, and copy link); **Important** bubble for mentions; conversation timeline and media; **3D Planet** with your servers in orbit; **theme store** with instant apply; photo editor in attachments; custom activity with official logo and Test mode without an ID; save layouts with only the chosen name; empty chat, crash when replying, fixed purple in themes, and direct permanent mute fixed; capsule became card.
+- **0.12.1** — Activity music player (seek, next/previous, pause, and copy link); **Important** bubble for mentions; conversation timeline and media; **3D Planet** with your servers in orbit; **theme store** with instant apply; photo editor in attachments; custom activity with official logo and Test mode without an ID; save layouts with only the chosen name; empty chat, crash when replying, fixed purple in themes, and direct permanent mute fixed; capsule became card.
 
 ## License
 
