@@ -11,7 +11,7 @@
 
 **Discord în felul tău: capsule de sticlă, neon violet și animație peste tot — cu adevărat ușor.**
 
-[![Versiunea 0.11.0](https://img.shields.io/badge/versiune-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versiunea 0.12.1](https://img.shields.io/badge/versiune-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Licența PolyForm Noncommercial](https://img.shields.io/badge/licen%C8%9B%C4%83-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -181,7 +181,7 @@ oficial, nimic nu este taxat în interiorul NyxCord.
   redenumită „Estilo iOS 28” și animație wobbly.
 - **0.9.1** — Interfață complet nouă, panou Rich Presence, actualizări în aplicație și program de instalare în 32 de limbi.
 - **0.10.0** — Music Workspace eliminat complet (muzica trece în aplicația separată **NyxSong**, în curând); chatul nu mai sare în sus și nu se mai blochează; personalizările se salvează acum corect; ferestrele pop-up cu noutăți apar o singură dată; transparență și estompare simplificate (trei controale); actualizări automate opționale care descarcă executabilul de sine stătător (comutator în Despre); pornire odată cu Windows.
-- **0.11.0** — Player muzical din activitate (căutare, următoarea/anterioara, pauză și copiere link); bulă **Important** pentru mențiuni; cronologie și media conversației; **Planetă 3D** cu serverele tale pe orbită; **magazin de teme** cu aplicare imediată; editor foto în atașamente; activitate personalizată cu logo oficial și mod Test fără ID; salvare aspect doar cu numele ales; chat gol, blocare la răspuns, mov fix în teme și mut direct permanent corectate; capsula a devenit card.
+- **0.12.1** — Player muzical din activitate (căutare, următoarea/anterioara, pauză și copiere link); bulă **Important** pentru mențiuni; cronologie și media conversației; **Planetă 3D** cu serverele tale pe orbită; **magazin de teme** cu aplicare imediată; editor foto în atașamente; activitate personalizată cu logo oficial și mod Test fără ID; salvare aspect doar cu numele ales; chat gol, blocare la răspuns, mov fix în teme și mut direct permanent corectate; capsula a devenit card.
 
 ## Licență
 
