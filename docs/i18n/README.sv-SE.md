@@ -179,6 +179,7 @@ NyxCord.
 - **0.9.1** — Helt nytt gränssnitt, Rich Presence-panel, uppdateringar i appen och ett installationsprogram på 32 språk.
 - **0.10.0** — Music Workspace helt borttaget (musiken flyttar till den separata **NyxSong**-appen, kommer snart); chatten hoppar inte längre upp eller fryser; anpassningar sparas nu korrekt; nyhetspopup-fönster visas bara en gång; förenklad genomskinlighet och oskärpa (tre kontroller); valfria automatiska uppdateringar som laddar ned den fristående körbara filen (reglage i Om); starta med Windows.
 - **0.12.1** — Musikspelare från aktivitet (sök, nästa/föregående, paus och kopiera länk); **Viktigt**-bubbla för omnämnanden; tidslinje och media för konversationen; **3D-planet** med dina servrar i omloppsbana; **temabutik** med omedelbar tillämpning; fotoredigerare i bilagor; anpassad aktivitet med officiell logotyp och Test-läge utan ID; spara layout endast med valt namn; tom chatt, krasch vid svar, fast lila i teman och direkt permanent tystnad åtgärdade; kapseln blev kort.
+- **0.11.0** — Musikspelare från aktivitet (sök, nästa/föregående, paus och kopiera länk); **Viktigt**-bubbla för omnämnanden; tidslinje och media för konversationen; **3D-planet** med dina servrar i omloppsbana; **temabutik** med omedelbar tillämpning; fotoredigerare i bilagor; anpassad aktivitet med officiell logotyp och Test-läge utan ID; spara layout endast med valt namn; tom chatt, krasch vid svar, fast lila i teman och direkt permanent tystnad åtgärdade; kapseln blev kort.
 
 ## Licens
 
