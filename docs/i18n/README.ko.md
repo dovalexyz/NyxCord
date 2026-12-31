@@ -11,7 +11,7 @@
 
 **내 방식대로 쓰는 Discord: 유리 캡슐, 보라색 neon, 그리고 모든 곳의 애니메이션 — 정말로 가볍습니다.**
 
-[![버전 0.11.0](https://img.shields.io/badge/%EB%B2%84%EC%A0%84-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![버전 0.12.1](https://img.shields.io/badge/%EB%B2%84%EC%A0%84-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![라이선스 PolyForm Noncommercial](https://img.shields.io/badge/%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -169,7 +169,7 @@ Nitro와 같은 Discord의 유료 기능은 계속 Discord가 판매합니다: �
   그리고 wobbly 애니메이션.
 - **0.9.1** — 완전히 새로운 인터페이스, Rich Presence 패널, 앱 내 업데이트, 32개 언어 설치 프로그램.
 - **0.10.0** — Music Workspace 완전 제거(음악은 별도 **NyxSong** 앱으로 이동, 곧 출시); 채팅이 더 이상 위로 튀거나 멈추지 않음; 사용자 지정이 이제 제대로 저장됨; 새 소식 팝업은 한 번만 표시; 단순해진 투명도와 블러(컨트롤 세 개); 독립 실행 파일을 다운로드하는 선택적 자동 업데이트(정보의 토글); Windows와 함께 시작.
-- **0.11.0** — 활동 음악 플레이어(탐색, 다음/이전, 일시 정지, 링크 복사); 멘션용 **중요** 버블; 대화 타임라인과 미디어; 서버가 궤도를 도는 **3D 행성**; 즉시 적용되는 **테마 스토어**; 첨부 파일 사진 편집기; 공식 로고가 있는 사용자 지정 활동과 ID 없는 테스트 모드; 선택한 이름만으로 레이아웃 저장; 빈 채팅, 답장 시 충돌, 테마의 고정 보라색, 직접 영구 음소거 수정; 캡슐이 카드가 되었습니다.
+- **0.12.1** — 활동 음악 플레이어(탐색, 다음/이전, 일시 정지, 링크 복사); 멘션용 **중요** 버블; 대화 타임라인과 미디어; 서버가 궤도를 도는 **3D 행성**; 즉시 적용되는 **테마 스토어**; 첨부 파일 사진 편집기; 공식 로고가 있는 사용자 지정 활동과 ID 없는 테스트 모드; 선택한 이름만으로 레이아웃 저장; 빈 채팅, 답장 시 충돌, 테마의 고정 보라색, 직접 영구 음소거 수정; 캡슐이 카드가 되었습니다.
 
 ## 라이선스
 
