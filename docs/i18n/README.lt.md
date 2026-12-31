@@ -11,7 +11,7 @@
 
 **Discord tavo būdu: stiklinės kapsulės, violetinis neonas ir animacija visur — tikrai lengvas.**
 
-[![Versija 0.11.0](https://img.shields.io/badge/versija-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versija 0.12.1](https://img.shields.io/badge/versija-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![PolyForm Noncommercial licencija](https://img.shields.io/badge/licencija-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -177,7 +177,7 @@ niekas neapmokestinama.
   stiklas pervadintas į „Estilo iOS 28“ ir wobbly animacija.
 - **0.9.1** — Visiškai nauja sąsaja, Rich Presence skydelis, atnaujinimai programoje ir diegimo programa 32 kalbomis.
 - **0.10.0** — Music Workspace visiškai pašalintas (muzika keliasi į atskirą **NyxSong** programą, netrukus); pokalbis nebešoka į viršų ir nebeužšąla; pritaikymai dabar išsaugomi teisingai; naujienų iššokantys langai rodomi tik kartą; supaprastintas skaidrumas ir suliejimas (trys valdikliai); neprivalomi automatiniai atnaujinimai, atsisiunčiantys savarankišką vykdomąjį failą (jungiklis skiltyje Apie); paleidimas su Windows.
-- **0.11.0** — Veiklos muzikos grotuvas (ieška, kitas/ankstesnis, pauzė ir nuorodos kopijavimas); **Svarbu** burbulas paminėjimams; pokalbio laiko juosta ir medija; **3D planeta** su jūsų serveriais orbitoje; **temų parduotuvė** su momentiniu pritaikymu; nuotraukų redaktorius prieduose; tinkinta veikla su oficialiu logotipu ir Testavimo režimas be ID; išsaugoti išdėstymą tik pasirinktu pavadinimu; tuščias pokalbis, gedimas atsakant, fiksuota violetinė temose ir tiesioginis nuolatinis nutildymas pataisyti; kapsulė tapo kortele.
+- **0.12.1** — Veiklos muzikos grotuvas (ieška, kitas/ankstesnis, pauzė ir nuorodos kopijavimas); **Svarbu** burbulas paminėjimams; pokalbio laiko juosta ir medija; **3D planeta** su jūsų serveriais orbitoje; **temų parduotuvė** su momentiniu pritaikymu; nuotraukų redaktorius prieduose; tinkinta veikla su oficialiu logotipu ir Testavimo režimas be ID; išsaugoti išdėstymą tik pasirinktu pavadinimu; tuščias pokalbis, gedimas atsakant, fiksuota violetinė temose ir tiesioginis nuolatinis nutildymas pataisyti; kapsulė tapo kortele.
 
 ## Licencija
 
