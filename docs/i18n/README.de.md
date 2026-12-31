@@ -11,7 +11,7 @@
 
 **Discord auf deine Art: Glaskapseln, lila Neon und Animation überall — wirklich leicht.**
 
-[![Version 0.11.0](https://img.shields.io/badge/version-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Version 0.12.1](https://img.shields.io/badge/version-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Lizenz PolyForm Noncommercial](https://img.shields.io/badge/lizenz-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -184,7 +184,7 @@ nichts abgerechnet.
   Gebieten, Glas in „Estilo iOS 28“ umbenannt und wobbly-Animation.
 - **0.9.1** — Komplett neue Oberfläche, Rich-Presence-Panel, Updates in der App und ein Installer in 32 Sprachen.
 - **0.10.0** — Music Workspace komplett entfernt (Musik zieht in die separate **NyxSong**-App um, demnächst); der Chat springt nicht mehr nach oben und friert nicht mehr ein; Anpassungen werden jetzt richtig gespeichert; Neuigkeiten-Pop-ups erscheinen nur einmal; vereinfachte Transparenz und Unschärfe (drei Regler); optionale automatische Updates, die die eigenständige ausführbare Datei herunterladen (Schalter in „Über“); mit Windows starten.
-- **0.11.0** — Musikplayer aus der Aktivität (Suchen, Weiter/Zurück, Pause und Link kopieren); **Wichtig**-Blase für Erwähnungen; Zeitleiste und Medien der Unterhaltung; **3D-Planet** mit deinen Servern in der Umlaufbahn; **Theme-Shop** mit sofortiger Anwendung; Fotoeditor in Anhängen; benutzerdefinierte Aktivität mit offiziellem Logo und Testmodus ohne ID; Layout nur mit dem gewählten Namen speichern; leerer Chat, Absturz beim Antworten, festes Lila in Themes und direktes dauerhaftes Stummschalten behoben; Kapsel wurde zur Karte.
+- **0.12.1** — Musikplayer aus der Aktivität (Suchen, Weiter/Zurück, Pause und Link kopieren); **Wichtig**-Blase für Erwähnungen; Zeitleiste und Medien der Unterhaltung; **3D-Planet** mit deinen Servern in der Umlaufbahn; **Theme-Shop** mit sofortiger Anwendung; Fotoeditor in Anhängen; benutzerdefinierte Aktivität mit offiziellem Logo und Testmodus ohne ID; Layout nur mit dem gewählten Namen speichern; leerer Chat, Absturz beim Antworten, festes Lila in Themes und direktes dauerhaftes Stummschalten behoben; Kapsel wurde zur Karte.
 
 ## Lizenz
 
