@@ -11,7 +11,7 @@
 
 **Discord theo cách của bạn: viên nang thủy tinh, neon tím và hoạt ảnh ở mọi nơi — nhẹ thật sự.**
 
-[![phiên bản 0.11.0](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![phiên bản 0.12.1](https://img.shields.io/badge/phi%C3%AAn%20b%E1%BA%A3n-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![giấy phép PolyForm Noncommercial](https://img.shields.io/badge/gi%E1%BA%A5y%20ph%C3%A9p-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -161,7 +161,7 @@ Các tính năng trả phí của Discord, như Nitro, vẫn do Discord bán: m�
   thủy tinh đổi tên thành "Estilo iOS 28" và hoạt ảnh wobbly.
 - **0.9.1** — Giao diện hoàn toàn mới, bảng Rich Presence, cập nhật trong ứng dụng và trình cài đặt bằng 32 ngôn ngữ.
 - **0.10.0** — Music Workspace bị loại bỏ hoàn toàn (âm nhạc chuyển sang ứng dụng riêng **NyxSong**, sắp ra mắt); trò chuyện không còn nhảy lên hay bị treo; tùy chỉnh giờ được lưu đúng; cửa sổ bật lên tin tức chỉ hiện một lần; độ trong suốt và làm mờ được đơn giản hóa (ba điều khiển); cập nhật tự động tùy chọn tải xuống tệp thực thi độc lập (công tắc trong Giới thiệu); khởi động cùng Windows.
-- **0.11.0** — Trình phát nhạc từ hoạt động (tua, tiếp/trước, tạm dừng và sao chép liên kết); bong bóng **Quan trọng** cho lượt nhắc; dòng thời gian và phương tiện của cuộc trò chuyện; **Hành tinh 3D** với máy chủ của bạn quay quanh; **cửa hàng chủ đề** áp dụng ngay; trình chỉnh sửa ảnh trong tệp đính kèm; hoạt động tùy chỉnh với logo chính thức và chế độ Thử nghiệm không cần ID; lưu bố cục chỉ với tên đã chọn; trò chuyện trống, sập khi trả lời, tím cố định trong chủ đề và tắt tiếng vĩnh viễn trực tiếp đã sửa; viên nang thành thẻ.
+- **0.12.1** — Trình phát nhạc từ hoạt động (tua, tiếp/trước, tạm dừng và sao chép liên kết); bong bóng **Quan trọng** cho lượt nhắc; dòng thời gian và phương tiện của cuộc trò chuyện; **Hành tinh 3D** với máy chủ của bạn quay quanh; **cửa hàng chủ đề** áp dụng ngay; trình chỉnh sửa ảnh trong tệp đính kèm; hoạt động tùy chỉnh với logo chính thức và chế độ Thử nghiệm không cần ID; lưu bố cục chỉ với tên đã chọn; trò chuyện trống, sập khi trả lời, tím cố định trong chủ đề và tắt tiếng vĩnh viễn trực tiếp đã sửa; viên nang thành thẻ.
 
 ## Giấy phép
 
