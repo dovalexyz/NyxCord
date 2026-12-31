@@ -11,7 +11,7 @@
 
 **Discord på din måte: glasskapsler, lilla neon og animasjon overalt — virkelig lett.**
 
-[![Versjon 0.11.0](https://img.shields.io/badge/versjon-0.11.0-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
+[![Versjon 0.12.1](https://img.shields.io/badge/versjon-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord)
 [![Lisens PolyForm Noncommercial](https://img.shields.io/badge/lisens-PolyForm%20Noncommercial-3D00A8?style=for-the-badge)](../../LICENSE)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-5B00FF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Rust](https://img.shields.io/badge/Rust-3D00A8?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
@@ -178,7 +178,7 @@ inne i NyxCord.
   «Estilo iOS 28» og wobbly-animasjon.
 - **0.9.1** — Helt nytt grensesnitt, Rich Presence-panel, oppdateringer i appen og et installasjonsprogram på 32 språk.
 - **0.10.0** — Music Workspace er fjernet helt (musikk flytter til den separate **NyxSong**-appen, kommer snart); chatten hopper ikke lenger opp eller fryser; tilpasninger lagres nå riktig; nyhets-pop-ups vises bare én gang; forenklet gjennomsiktighet og uskarphet (tre kontroller); valgfrie automatiske oppdateringer som laster ned den frittstående kjørbare filen (bryter i Om); start med Windows.
-- **0.11.0** — Musikkspiller fra aktivitet (søk, neste/forrige, pause og kopier lenke); **Viktig**-boble for omtaler; tidslinje og medier for samtalen; **3D-planet** med serverne dine i bane; **temabutikk** med øyeblikkelig bruk; fotoredigering i vedlegg; tilpasset aktivitet med offisiell logo og Test-modus uten ID; lagre oppsett kun med valgt navn; tom chat, krasj ved svar, fast lilla i temaer og direkte permanent demping rettet; kapsel ble kort.
+- **0.12.1** — Musikkspiller fra aktivitet (søk, neste/forrige, pause og kopier lenke); **Viktig**-boble for omtaler; tidslinje og medier for samtalen; **3D-planet** med serverne dine i bane; **temabutikk** med øyeblikkelig bruk; fotoredigering i vedlegg; tilpasset aktivitet med offisiell logo og Test-modus uten ID; lagre oppsett kun med valgt navn; tom chat, krasj ved svar, fast lilla i temaer og direkte permanent demping rettet; kapsel ble kort.
 
 ## Lisens
 
