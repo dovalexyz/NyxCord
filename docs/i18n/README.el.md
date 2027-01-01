@@ -14,6 +14,8 @@
 
 Εγγενής, ελαφρύς και παραμετροποιήσιμος πελάτης Discord για Windows — δική του διεπαφή από γυαλί και μοβ νέον, κίνηση παντού και μόνο μερικές δεκάδες MB RAM.
 
+> 🎆 Καλή χρονιά! Ευχαριστούμε που χρησιμοποιείτε και παρακολουθείτε το NyxCord. Είθε το 2027 να φέρει υγεία, επιτυχίες και πολύ μωβ γυαλί. — DoVale
+
 [![έκδοση 0.12.1](https://img.shields.io/badge/%CE%AD%CE%BA%CE%B4%CE%BF%CF%83%CE%B7-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

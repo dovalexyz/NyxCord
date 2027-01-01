@@ -14,6 +14,8 @@
 
 Nativní, lehký a přizpůsobitelný klient Discordu pro Windows — vlastní rozhraní ze skla a fialového neonu, animace všude a jen desítky MB RAM.
 
+> 🎆 Šťastný nový rok! Děkujeme, že používáte a sledujete NyxCord. Ať rok 2027 přinese zdraví, úspěchy a spoustu fialového skla. — DoVale
+
 [![verze 0.12.1](https://img.shields.io/badge/verze-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

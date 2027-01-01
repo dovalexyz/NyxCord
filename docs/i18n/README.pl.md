@@ -14,6 +14,8 @@
 
 Natywny, lekki i konfigurowalny klient Discorda na Windows — własny interfejs ze szkła i fioletowego neonu, animacje wszędzie i kilkadziesiąt MB RAM.
 
+> 🎆 Szczęśliwego Nowego Roku! Dziękuję za korzystanie z NyxCord i śledzenie projektu. Niech 2027 przyniesie zdrowie, sukcesy i dużo fioletowego szkła. — DoVale
+
 [![Wersja](https://img.shields.io/badge/wersja-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

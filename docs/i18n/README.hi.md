@@ -14,6 +14,8 @@
 
 Windows के लिए नेटिव, हल्का और अनुकूलन योग्य Discord क्लाइंट — कांच और बैंगनी neon वाला अपना इंटरफ़ेस, हर जगह एनिमेशन और सिर्फ़ कुछ दर्जन MB RAM।
 
+> 🎆 नया साल मुबारक हो! NyxCord का उपयोग करने और उसे फॉलो करने के लिए धन्यवाद। 2027 स्वास्थ्य, उपलब्धियाँ और खूब सारा बैंगनी काँच लेकर आए। — DoVale
+
 [![संस्करण 0.12.1](https://img.shields.io/badge/%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%B0%E0%A4%A3-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

@@ -14,6 +14,8 @@
 
 Windows용 네이티브하고 가벼우며 사용자 지정 가능한 Discord 클라이언트 — 유리와 보라색 네온의 자체 인터페이스, 모든 곳의 애니메이션, 수십 MB의 RAM.
 
+> 🎆 새해 복 많이 받으세요! NyxCord를 사용하고 지켜봐 주셔서 감사합니다. 2027년에는 건강과 성취, 그리고 보라색 유리가 가득하길 바랍니다. — DoVale
+
 [![버전](https://img.shields.io/badge/%EB%B2%84%EC%A0%84-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

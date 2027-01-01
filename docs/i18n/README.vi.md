@@ -14,6 +14,8 @@
 
 Ứng dụng Discord gốc, nhẹ và tùy biến được cho Windows — giao diện riêng bằng kính và neon tím, hoạt ảnh ở mọi nơi và chỉ vài chục MB RAM.
 
+> 🎆 Chúc mừng năm mới! Cảm ơn bạn đã sử dụng và theo dõi NyxCord. Chúc 2027 mang lại sức khỏe, thành tựu và thật nhiều kính tím. — DoVale
+
 [![Phiên bản](https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

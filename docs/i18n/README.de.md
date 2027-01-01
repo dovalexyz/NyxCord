@@ -14,6 +14,8 @@
 
 Ein leichter, anpassbarer nativer Discord-Client für Windows — eigene Oberfläche aus Glas und lila Neon, Animation überall und nur einige Dutzend MB RAM.
 
+> 🎆 Frohes neues Jahr! Danke, dass du NyxCord nutzt und begleitest. Möge 2027 Gesundheit, Erfolge und viel violettes Glas bringen. — DoVale
+
 [![Version](https://img.shields.io/badge/Version-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

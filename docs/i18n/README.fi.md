@@ -14,6 +14,8 @@
 
 Natiivi, kevyt ja muokattava Discord-asiakasohjelma Windowsille — oma lasi- ja violetti neon -käyttöliittymä, animaatiota kaikkialla ja vain kymmeniä MB RAM-muistia.
 
+> 🎆 Hyvää uutta vuotta! Kiitos, että käytät ja seuraat NyxCordia. Tuokoon 2027 terveyttä, saavutuksia ja paljon violettia lasia. — DoVale
+
 [![versio 0.12.1](https://img.shields.io/badge/versio-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

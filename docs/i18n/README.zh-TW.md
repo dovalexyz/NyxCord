@@ -14,6 +14,8 @@
 
 適用於 Windows 的原生、輕量、可自訂 Discord 用戶端——玻璃與紫色霓虹的專屬介面、無所不在的動畫，以及僅幾十 MB 的記憶體占用。
 
+> 🎆 新年快樂！感謝你使用並關注 NyxCord。願 2027 年帶來健康、成就和滿滿的紫色玻璃。— DoVale
+
 [![版本](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

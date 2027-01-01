@@ -14,6 +14,8 @@
 
 A lightweight, customizable native Discord client for Windows — its own glass-and-purple-neon interface, animation everywhere, and just dozens of MB of RAM.
 
+> 🎆 Happy New Year! Thank you for using and following NyxCord. May 2027 bring health, achievements and plenty of purple glass. — DoVale
+
 [![Version](https://img.shields.io/badge/version-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

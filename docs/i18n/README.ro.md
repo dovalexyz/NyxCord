@@ -14,6 +14,8 @@
 
 Client Discord nativ, ușor și personalizabil pentru Windows — interfață proprie din sticlă și neon violet, animație peste tot și zeci de MB de RAM.
 
+> 🎆 La mulți ani! Mulțumim că folosești și urmărești NyxCord. Fie ca 2027 să aducă sănătate, realizări și mult sticlă mov. — DoVale
+
 [![Versiune](https://img.shields.io/badge/Versiune-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

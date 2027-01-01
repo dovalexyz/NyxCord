@@ -14,6 +14,8 @@
 
 Natūralus, lengvas ir pritaikomas Discord klientas Windows sistemai — savita stiklo ir violetinio neono sąsaja, animacija visur ir tik keliasdešimt MB RAM.
 
+> 🎆 Laimingų Naujųjų metų! Ačiū, kad naudojate ir sekate NyxCord. Tegul 2027-ieji atneša sveikatos, pasiekimų ir daug violetinio stiklo. — DoVale
+
 [![Versija](https://img.shields.io/badge/Versija-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

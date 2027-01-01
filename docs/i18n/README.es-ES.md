@@ -14,6 +14,8 @@
 
 Cliente nativo de Discord, ligero y personalizable para Windows, con interfaz propia de cristal y neón morado, animación en todo y solo decenas de MB de RAM.
 
+> 🎆 ¡Feliz Año Nuevo! Gracias por usar y seguir NyxCord. Que 2027 traiga salud, logros y mucho cristal morado. — DoVale
+
 [![Versión](https://img.shields.io/badge/versi%C3%B3n-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

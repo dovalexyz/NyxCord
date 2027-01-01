@@ -14,6 +14,8 @@
 
 En native, lett og tilpassbar Discord-klient for Windows — eget grensesnitt i glass og lilla neon, animasjon overalt og bare titalls MB RAM.
 
+> 🎆 Godt nyttår! Takk for at du bruker og følger NyxCord. Måtte 2027 bringe helse, resultater og masse lilla glass. — DoVale
+
 [![Versjon](https://img.shields.io/badge/Versjon-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)

@@ -14,6 +14,8 @@
 
 ไคลเอนต์ Discord แบบเนทีฟ เบา และปรับแต่งได้สำหรับ Windows — อินเทอร์เฟซเฉพาะตัวจากแก้วและนีออนสีม่วง แอนิเมชันทุกที่ และใช้ RAM เพียงหลักสิบ MB
 
+> 🎆 สวัสดีปีใหม่! ขอบคุณที่ใช้และติดตาม NyxCord ขอให้ปี 2027 นำสุขภาพ ความสำเร็จ และกระจกสีม่วงมาให้มากมาย — DoVale
+
 [![เวอร์ชัน](https://img.shields.io/badge/%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%8A%E0%B8%B1%E0%B8%99-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
