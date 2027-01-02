@@ -16,7 +16,7 @@ A lightweight, customizable native Discord client for Windows — its own glass-
 
 > 🎆 Happy New Year! Thank you for using and following NyxCord. May 2027 bring health, achievements and plenty of purple glass. — DoVale
 
-[![Version](https://img.shields.io/badge/version-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Version](https://img.shields.io/badge/version-0.12.2-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Free](https://img.shields.io/badge/free-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -129,6 +129,7 @@ NyxCord speaks **32 languages**, including Brazilian Portuguese, English, Spanis
 
 ## 🚀 Version history
 
+- **0.12.2** — Quest cards in chat and an accepted-quest panel above your profile; newer message components (collapsible sections, overflow menus, and colour pickers in app forms); profile customization rail; smooth scrolling in every list; Fade/Slide typing animations; optional window fade on open, close, minimize, and restore; chat-flood crash fixed; AVIF pictures loading; Message button dimmed and unclickable on your own profile; WireGuard download button back.
 - **0.12.1** — Real glass across the whole interface; **integrated WireGuard VPN**; account screens (Nitro, boosts, subscriptions, gift inventory, and billing) in glass; channel permission search; rebuilt **3D Planet**; Windows notifications outside the app; right-click options in your language; store previews loading their artwork; safer updates requiring the installer + SHA-256 + signature.
 - **0.11.0** — Activity music player (seek, next/previous, pause, and copy link); **Important** bubble for mentions; conversation timeline and media; **3D Planet** with your servers in orbit; **theme store** with instant apply; photo editor in attachments; custom activity with official logo and Test mode without an ID; save layouts with only the chosen name; empty chat, crash when replying, fixed purple in themes, and direct permanent mute fixed; capsule became card.
 - **0.10.0** — Music Workspace removed entirely (music moves to the separate **NyxSong** app, coming soon); chat no longer jumps up or freezes; customizations now save properly; news pop-ups show only once; simplified transparency and blur (three controls); optional automatic updates downloading the standalone executable (toggle in About); start with Windows.
