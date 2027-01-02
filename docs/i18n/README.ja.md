@@ -16,7 +16,7 @@ Windows向けのネイティブで軽量、カスタマイズ可能なDiscordク
 
 > 🎆 明けましておめでとうございます！NyxCordをご利用・応援いただきありがとうございます。2027年が健康と成果、そしてたくさんの紫のガラスに満ちた年になりますように。— DoVale
 
-[![バージョン](https://img.shields.io/badge/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![バージョン](https://img.shields.io/badge/%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3-0.12.2-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![無料](https://img.shields.io/badge/%E7%84%A1%E6%96%99-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -129,6 +129,7 @@ NyxCordは、ブラジルポルトガル語、英語、スペイン語、フラ�
 
 ## 🚀 バージョン履歴
 
+- **0.12.2** — チャット内のクエストカードとプロフィール上部の受諾済みクエストパネル、新しいメッセージコンポーネント（折りたたみセクション、オーバーフローメニュー、フォームのカラーピッカー）、プロフィールカスタマイズ列、すべてのリストでのスムーズスクロール、Fade/Slideタイピングアニメーション、開く・閉じる・最小化・復元時の任意のウィンドウフェード、メッセージフラッドによるクラッシュ修正、AVIF画像の読み込み、自分のプロフィールで薄くクリックできないメッセージボタン、WireGuardダウンロードボタンの復活。
 - **0.12.1** — インターフェース全体に本物のガラス；**WireGuard VPNを統合**；アカウント画面（Nitro、ブースト、サブスクリプション、ギフトインベントリ、請求）をガラス化；チャンネル権限の検索；作り直した**3D惑星**；アプリ外のWindows通知；あなたの言語での右クリックオプション；ストアプレビューがアートを読み込む；インストーラー＋SHA-256＋署名による安全なアップデート。
 - **0.11.0** — アクティビティの音楽プレーヤー（シーク、次／前、一時停止、リンクのコピー）；メンション用の**重要**バブル；会話のタイムラインとメディア；サーバーが周回する**3D惑星**；すぐに適用できる**テーマストア**；添付ファイルの写真エディター；公式ロゴ付きカスタムアクティビティとIDなしのテストモード；選択した名前だけでレイアウトを保存；空のチャット、返信時のクラッシュ、テーマの固定された紫、DMの永続的なミュートを修正；カプセルがカードになりました。
 - **0.10.0** — Music Workspaceを完全に削除（音楽はまもなく別アプリ**NyxSong**へ）；チャットが跳ねたり固まったりしなくなりました；カスタマイズが本当に保存されます；新着情報のポップアップは一度だけ；簡素化された透明度とぼかし（3つのコントロール）；単体の実行ファイルをダウンロードする任意の自動更新（「アプリについて」のトグル）；Windowsと一緒に起動。
