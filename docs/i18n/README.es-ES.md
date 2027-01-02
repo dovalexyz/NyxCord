@@ -16,7 +16,7 @@ Cliente nativo de Discord, ligero y personalizable para Windows, con interfaz pr
 
 > 🎆 ¡Feliz Año Nuevo! Gracias por usar y seguir NyxCord. Que 2027 traiga salud, logros y mucho cristal morado. — DoVale
 
-[![Versión](https://img.shields.io/badge/versi%C3%B3n-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Versión](https://img.shields.io/badge/versi%C3%B3n-0.12.2-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Gratuito](https://img.shields.io/badge/gratuito-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -129,6 +129,7 @@ NyxCord habla **32 idiomas**, incluidos portugués brasileño, inglés, español
 
 ## 🚀 Historial de versiones
 
+- **0.12.2** — Tarjetas de misiones en el chat y panel de misión aceptada sobre el perfil; componentes nuevos de mensajes (secciones plegables, menús de desbordamiento y selector de color en formularios); columna de personalización del perfil; desplazamiento suave en todas las listas; animaciones de escritura Fade/Slide; fundido opcional de la ventana al abrir, cerrar, minimizar y restaurar; corregido el cierre por avalancha de mensajes; imágenes AVIF cargando; botón Mensaje atenuado y sin poder pulsarse en tu propio perfil; botón para descargar WireGuard de vuelta.
 - **0.12.1** — Vidrio de verdad en toda la interfaz; **VPN WireGuard integrada**; pantallas de la cuenta (Nitro, impulsos, suscripciones, inventario de regalos y facturación) en vidrio; búsqueda en los permisos de canal; **Planeta 3D** reconstruido; notificaciones de Windows fuera de la app; opciones del botón derecho en tu idioma; vistas previas de la tienda cargando su arte; actualizaciones más seguras con instalador + SHA-256 + firma.
 - **0.11.0** — Reproductor de música de la actividad (buscar, siguiente/anterior, pausar y copiar enlace); burbuja **Importante** para menciones; línea de tiempo y medios de la conversación; **Planeta 3D** con tus servidores en órbita; **tienda de temas** con aplicación inmediata; editor de fotos en adjuntos; actividad personalizada con logo oficial y modo Prueba sin ID; guardar diseño solo con el nombre elegido; chat vacío, cierre al responder, morado fijo en temas y silencio directo permanente corregidos; la cápsula se convirtió en tarjeta.
 - **0.10.0** — Music Workspace eliminado por completo (la música pasa a la aplicación separada **NyxSong**, próximamente); el chat ya no salta hacia arriba ni se congela; las personalizaciones ahora se guardan bien; las ventanas emergentes de novedades aparecen solo una vez; transparencia y desenfoque simplificados (tres controles); actualizaciones automáticas opcionales que descargan el ejecutable suelto (interruptor en Acerca de); iniciar con Windows.
