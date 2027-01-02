@@ -16,7 +16,7 @@ Natūralus, lengvas ir pritaikomas Discord klientas Windows sistemai — savita 
 
 > 🎆 Laimingų Naujųjų metų! Ačiū, kad naudojate ir sekate NyxCord. Tegul 2027-ieji atneša sveikatos, pasiekimų ir daug violetinio stiklo. — DoVale
 
-[![Versija](https://img.shields.io/badge/Versija-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Versija](https://img.shields.io/badge/Versija-0.12.2-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Nemokama](https://img.shields.io/badge/Nemokama-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -129,6 +129,7 @@ NyxCord kalba **32 kalbomis**, įskaitant Brazilijos portugalų, anglų, ispanų
 
 ## 🚀 Versijų istorija
 
+- **0.12.2** — Misijų kortelės pokalbyje ir priimtos misijos skydelis virš profilio; naujesni žinučių komponentai (sulankstomos sekcijos, perpildymo meniu ir spalvų rinkiklis formose); profilio pritaikymo stulpelis; sklandus slinkimas kiekviename sąraše; Fade/Slide rašymo animacijos; pasirenkamas lango išblukimas atidarant, uždarant, minimizuojant ir atkuriant; ištaisytas strigimas dėl žinučių potvynio; AVIF paveikslėliai įkeliami; mygtukas Žinutė pritemdytas ir nepaspaudžiamas savo profilyje; WireGuard atsisiuntimo mygtukas grįžo.
 - **0.12.1** — Tikras stiklas visoje sąsajoje; **integruotas WireGuard VPN**; paskyros ekranai (Nitro, boostai, prenumeratos, dovanų inventorius ir atsiskaitymas) stikle; kanalų leidimų paieška; perkurta **3D planeta**; Windows pranešimai už programos ribų; dešiniojo paspaudimo parinktys tavo kalba; parduotuvės peržiūros įkelia savo vaizdus; saugesni atnaujinimai su diegikliu + SHA-256 + parašu.
 - **0.11.0** — Veiklos muzikos grotuvas (seek, kitas/ankstesnis, pauzė ir nuorodos kopijavimas); **Svarbu** burbulas paminėjimams; pokalbio laiko juosta ir medija; **3D planeta** su tavo serveriais orbitoje; **temų parduotuvė** su momentiniu pritaikymu; nuotraukos redaktorius priede; sava veikla su oficialiu logotipu ir Testavimo režimas be ID; išdėstymo išsaugojimas tik pasirinktu pavadinimu; pataisytas tuščias pokalbis, gedimas atsakant, fiksuota violetinė temose ir nuolatinis tiesioginis nutildymas; kapsulė tapo kortele.
 - **0.10.0** — Music Workspace visiškai pašalintas (muzika keliasi į atskirą programą **NyxSong**, netrukus); pokalbis nebešoka ir nebeužstringa; pritaikymai tikrai išsisaugo; naujienų iššokantys langai tik vieną kartą; supaprastintas skaidrumas ir suliejimas (trys valdikliai); neprivalomas automatinis naujinimas atsisiunčiant atskirą vykdomąjį failą (jungiklis skiltyje Apie); paleidimas su Windows.
