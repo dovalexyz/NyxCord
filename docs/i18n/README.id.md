@@ -16,7 +16,7 @@ Klien Discord native yang ringan dan bisa disesuaikan untuk Windows — antarmuk
 
 > 🎆 Selamat Tahun Baru! Terima kasih sudah menggunakan dan mengikuti NyxCord. Semoga 2027 membawa kesehatan, pencapaian, dan banyak kaca ungu. — DoVale
 
-[![Versi](https://img.shields.io/badge/Versi-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Versi](https://img.shields.io/badge/Versi-0.12.2-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Gratis](https://img.shields.io/badge/Gratis-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -129,6 +129,7 @@ NyxCord berbicara **32 bahasa**, termasuk bahasa Portugis Brasil, Inggris, Spany
 
 ## 🚀 Riwayat versi
 
+- **0.12.2** — Kartu misi di chat dan panel misi yang diterima di atas profil; komponen pesan yang lebih baru (bagian yang bisa dilipat, menu overflow, dan pemilih warna di formulir); kolom penyesuaian profil; gulir halus di setiap daftar; animasi mengetik Fade/Slide; fade jendela opsional saat membuka, menutup, meminimalkan, dan memulihkan; crash karena banjir pesan diperbaiki; gambar AVIF dimuat; tombol Pesan redup dan tidak bisa diklik di profil sendiri; tombol unduh WireGuard kembali.
 - **0.12.1** — Kaca sungguhan di seluruh antarmuka; **VPN WireGuard terintegrasi**; layar akun (Nitro, boost, langganan, inventaris hadiah, dan penagihan) dalam kaca; pencarian izin saluran; **Planet 3D** yang dibangun ulang; notifikasi Windows di luar aplikasi; opsi klik kanan dalam bahasamu; pratinjau toko memuat gambarnya; pembaruan lebih aman dengan installer + SHA-256 + tanda tangan.
 - **0.11.0** — Player musik aktivitas (seek, berikutnya/sebelumnya, jeda, dan salin tautan); gelembung **Penting** untuk mention; linimasa dan media percakapan; **Planet 3D** dengan server-servermu di orbit; **toko tema** dengan penerapan seketika; editor foto di lampiran; aktivitas kustom dengan logo resmi dan mode Tes tanpa ID; simpan tata letak hanya dengan nama pilihan; chat kosong, crash saat membalas, ungu tetap di tema, dan bisukan langsung permanen diperbaiki; kapsul menjadi kartu.
 - **0.10.0** — Music Workspace dihapus sepenuhnya (musik pindah ke aplikasi terpisah **NyxSong**, segera); chat tidak lagi naik atau membeku; personalisasi benar-benar tersimpan; pop-up kabar terbaru hanya sekali; transparansi dan blur disederhanakan (tiga kontrol); pembaruan otomatis opsional mengunduh executable lepas (toggle di Tentang); mulai bersama Windows.
