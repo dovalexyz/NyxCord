@@ -16,7 +16,7 @@ En native, let og tilpasselig Discord-klient til Windows — egen grænseflade i
 
 > 🎆 Godt nytår! Tak, fordi du bruger og følger NyxCord. Må 2027 bringe sundhed, resultater og masser af lilla glas. — DoVale
 
-[![version 0.12.1](https://img.shields.io/badge/version-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![version 0.12.2](https://img.shields.io/badge/version-0.12.2-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![gratis](https://img.shields.io/badge/gratis-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -129,6 +129,7 @@ NyxCord taler **32 sprog**, herunder brasiliansk portugisisk, engelsk, spansk, f
 
 ## 🚀 Versionshistorik
 
+- **0.12.2** — Questkort i chatten og et panel for accepteret quest over profilen; nyere beskedkomponenter (sammenfoldelige sektioner, overflow-menuer og farvevælgere i formularer); kolonne til profiltilpasning; glidende rulning i alle lister; Fade/Slide-skriveanimationer; valgfri vinduesfade ved åbning, lukning, minimering og gendannelse; nedbrud ved chatoversvømmelse rettet; AVIF-billeder indlæses; Besked-knappen er nedtonet og uklikbar på din egen profil; knappen til at hente WireGuard er tilbage.
 - **0.12.1** — Ægte glas i hele grænsefladen; **integreret WireGuard-VPN**; kontoskærme (Nitro, boosts, abonnementer, gavebeholdning og fakturering) i glas; søgning i kanaltilladelser; genopbygget **3D-planet**; Windows-meddelelser uden for appen; højreklikindstillinger på dit sprog; butiksforhåndsvisninger, der indlæser deres grafik; sikrere opdateringer, der kræver installationsprogram + SHA-256 + signatur.
 - **0.11.0** — Aktivitetens musikafspiller (seek, næste/forrige, pause og kopiér link); boblen **Vigtigt** til omtaler; samtalens tidslinje og medier; **3D-planet** med dine servere i kredsløb; **tema-butik** med øjeblikkelig anvendelse; fotoredigering i vedhæftningen; egen aktivitet med officielt logo og Test-tilstand uden ID; gem layout kun med det valgte navn; rettet tom chat, nedbrud ved svar, fast lilla i temaer og permanent direkte lydløs; kapslen blev til et kort.
 - **0.10.0** — Music Workspace fjernet helt (musikken går til den separate app **NyxSong**, snart); chatten hopper eller fryser ikke længere; tilpasninger gemmes virkelig; pop-ups med nyheder kun én gang; forenklet gennemsigtighed og sløring (tre kontroller); valgfri automatisk opdatering, der downloader den løse eksekverbare fil (kontakt i Om); start med Windows.
