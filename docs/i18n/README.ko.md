@@ -16,7 +16,7 @@ Windows용 네이티브하고 가벼우며 사용자 지정 가능한 Discord �
 
 > 🎆 새해 복 많이 받으세요! NyxCord를 사용하고 지켜봐 주셔서 감사합니다. 2027년에는 건강과 성취, 그리고 보라색 유리가 가득하길 바랍니다. — DoVale
 
-[![버전](https://img.shields.io/badge/%EB%B2%84%EC%A0%84-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![버전](https://img.shields.io/badge/%EB%B2%84%EC%A0%84-0.12.2-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![무료](https://img.shields.io/badge/%EB%AC%B4%EB%A3%8C-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -129,6 +129,7 @@ NyxCord는 브라질 포르투갈어, 영어, 스페인어, 프랑스어, 독일
 
 ## 🚀 버전 기록
 
+- **0.12.2** — 채팅의 퀘스트 카드와 프로필 위 수락한 퀘스트 패널; 최신 메시지 구성 요소(접을 수 있는 섹션, 오버플로 메뉴, 양식의 색상 선택기); 프로필 맞춤 설정 열; 모든 목록에서 부드러운 스크롤; Fade/Slide 입력 애니메이션; 열기, 닫기, 최소화, 복원 시 선택적 창 페이드; 메시지 홍수 충돌 수정; AVIF 이미지 로딩; 내 프로필에서 흐리고 클릭할 수 없는 메시지 버튼; WireGuard 다운로드 버튼 복귀.
 - **0.12.1** — 인터페이스 전체에 진짜 유리; **WireGuard VPN 통합**; 계정 화면(Nitro, 부스트, 구독, 선물 인벤토리, 결제)을 유리로; 채널 권한 검색; 다시 만든 **3D 행성**; 앱 밖 Windows 알림; 내 언어로 된 오른쪽 클릭 옵션; 스토어 미리보기 이미지 로딩; 설치 프로그램 + SHA-256 + 서명으로 더 안전한 업데이트.
 - **0.11.0** — 활동 음악 플레이어(탐색, 다음/이전, 일시 정지, 링크 복사); 멘션을 위한 **중요** 말풍선; 대화 타임라인과 미디어; 서버가 공전하는 **3D 행성**; 즉시 적용되는 **테마 스토어**; 첨부 파일 사진 편집기; 공식 로고가 있는 사용자 지정 활동과 ID 없는 테스트 모드; 선택한 이름만으로 레이아웃 저장; 빈 채팅, 답장 시 충돌, 테마의 고정된 보라색, DM 영구 음소거 수정; 캡슐이 카드가 되었습니다.
 - **0.10.0** — Music Workspace 완전 제거(음악은 곧 별도 앱 **NyxSong**으로 이동); 채팅이 더 이상 튀거나 멈추지 않습니다; 사용자 지정이 실제로 저장됩니다; 새 소식 팝업은 한 번만 표시됩니다; 간소화된 투명도와 블러(세 가지 컨트롤); 단일 실행 파일을 다운로드하는 선택적 자동 업데이트(정보의 토글); Windows와 함께 시작.
