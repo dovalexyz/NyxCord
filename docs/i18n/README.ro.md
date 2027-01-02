@@ -16,7 +16,7 @@ Client Discord nativ, ușor și personalizabil pentru Windows — interfață pr
 
 > 🎆 La mulți ani! Mulțumim că folosești și urmărești NyxCord. Fie ca 2027 să aducă sănătate, realizări și mult sticlă mov. — DoVale
 
-[![Versiune](https://img.shields.io/badge/Versiune-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Versiune](https://img.shields.io/badge/Versiune-0.12.2-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Gratuit](https://img.shields.io/badge/Gratuit-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -129,6 +129,7 @@ NyxCord vorbește **32 de limbi**, inclusiv portugheză braziliană, engleză, s
 
 ## 🚀 Istoricul versiunilor
 
+- **0.12.2** — Carduri de misiuni în chat și panou pentru misiunea acceptată deasupra profilului; componente noi de mesaj (secțiuni pliabile, meniuri de depășire și selector de culoare în formulare); coloană de personalizare a profilului; derulare lină în fiecare listă; animații de tastare Fade/Slide; estompare opțională a ferestrei la deschidere, închidere, minimizare și restaurare; prăbușirea la avalanșa de mesaje reparată; imagini AVIF care se încarcă; butonul Mesaj estompat și neapasabil pe propriul profil; butonul de descărcare WireGuard a revenit.
 - **0.12.1** — Sticlă adevărată în toată interfața; **VPN WireGuard integrat**; ecrane ale contului (Nitro, boosturi, abonamente, inventar de cadouri și facturare) în sticlă; căutare în permisiunile canalelor; **Planetă 3D** reconstruită; notificări Windows în afara aplicației; opțiuni de clic dreapta în limba ta; previzualizări din magazin care își încarcă imaginile; actualizări mai sigure cu instalator + SHA-256 + semnătură.
 - **0.11.0** — Player de muzică al activității (seek, următorul/anteriorul, pauză și copiază linkul); bulă **Important** pentru mențiuni; linia timpului și mediile conversației; **Planetă 3D** cu serverele tale pe orbită; **magazin de teme** cu aplicare imediată; editor foto în atașament; activitate personalizată cu logo oficial și mod Test fără ID; salvare layout doar cu numele ales; chat gol, crash la răspuns, violet fix în teme și silențiere directă permanentă corectate; capsula a devenit card.
 - **0.10.0** — Music Workspace eliminat complet (muzica merge în aplicația separată **NyxSong**, în curând); chatul nu mai sare și nu mai îngheață; personalizările se salvează cu adevărat; pop-up-urile de noutăți doar o dată; transparență și blur simplificate (trei controale); actualizare automată opțională care descarcă executabilul separat (comutator în Despre); pornire cu Windows.
