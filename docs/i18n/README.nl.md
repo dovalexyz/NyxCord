@@ -16,7 +16,7 @@ Een lichte, aanpasbare native Discord-client voor Windows — eigen interface va
 
 > 🎆 Gelukkig nieuwjaar! Bedankt dat je NyxCord gebruikt en volgt. Moge 2027 gezondheid, successen en veel paars glas brengen. — DoVale
 
-[![Versie](https://img.shields.io/badge/versie-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Versie](https://img.shields.io/badge/versie-0.12.2-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Gratis](https://img.shields.io/badge/gratis-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -129,6 +129,7 @@ NyxCord spreekt **32 talen**, waaronder Braziliaans-Portugees, Engels, Spaans, F
 
 ## 🚀 Versiegeschiedenis
 
+- **0.12.2** — Questkaarten in de chat en een paneel voor geaccepteerde quest boven het profiel; nieuwere berichtcomponenten (inklapbare secties, overflowmenu's en kleurkiezer in formulieren); kolom voor profielaanpassing; soepel scrollen in elke lijst; Fade/Slide-typanimaties; optionele vensterfade bij openen, sluiten, minimaliseren en herstellen; crash door berichtenstroom opgelost; AVIF-afbeeldingen laden; knop Bericht gedimd en niet klikbaar op je eigen profiel; WireGuard-downloadknop terug.
 - **0.12.1** — Echt glas in de hele interface; **geïntegreerde WireGuard-VPN**; accountschermen (Nitro, boosts, abonnementen, cadeau-inventaris en facturering) in glas; zoeken in kanaalmachtigingen; opnieuw gebouwde **3D-planeet**; Windows-meldingen buiten de app; rechtermuisknopopties in jouw taal; winkelvoorbeelden laden hun afbeeldingen; veiligere updates met installatieprogramma + SHA-256 + handtekening.
 - **0.11.0** — Muziekspeler van activiteit (zoeken, volgende/vorige, pauzeren en link kopiëren); **Belangrijk**-bubbel voor vermeldingen; tijdlijn en media van gesprek; **3D-planeet** met je servers in een baan; **themashop** met direct toepassen; foto-editor in bijlagen; aangepaste activiteit met officieel logo en Testmodus zonder ID; lay-out opslaan met alleen de gekozen naam; lege chat, crash bij antwoorden, vast paars in thema's en direct permanent dempen opgelost; capsule werd kaart.
 - **0.10.0** — Music Workspace volledig verwijderd (muziek verhuist naar de aparte **NyxSong**-app, binnenkort); chat springt niet meer omhoog en bevriest niet meer; aanpassingen worden nu goed opgeslagen; nieuwspop-ups verschijnen maar één keer; vereenvoudigde transparantie en vervaging (drie bedieningselementen); optionele automatische updates die het losse uitvoerbare bestand downloaden (schakelaar in Over); starten met Windows.
