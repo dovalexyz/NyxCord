@@ -16,7 +16,7 @@
 
 > 🎆 Chúc mừng năm mới! Cảm ơn bạn đã sử dụng và theo dõi NyxCord. Chúc 2027 mang lại sức khỏe, thành tựu và thật nhiều kính tím. — DoVale
 
-[![Phiên bản](https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![Phiên bản](https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-0.12.2-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![Miễn phí](https://img.shields.io/badge/Mi%E1%BB%85n%20ph%C3%AD-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -129,6 +129,7 @@ NyxCord nói **32 ngôn ngữ**, bao gồm tiếng Bồ Đào Nha Brazil, tiến
 
 ## 🚀 Lịch sử phiên bản
 
+- **0.12.2** — Thẻ nhiệm vụ trong trò chuyện và bảng nhiệm vụ đã nhận phía trên hồ sơ; thành phần tin nhắn mới hơn (mục có thể thu gọn, menu tràn và bộ chọn màu trong biểu mẫu); cột tùy chỉnh hồ sơ; cuộn mượt trong mọi danh sách; hoạt ảnh gõ Fade/Slide; mờ cửa sổ tùy chọn khi mở, đóng, thu nhỏ và khôi phục; sửa lỗi sập do lũ tin nhắn; tải hình AVIF; nút Nhắn tin mờ và không bấm được trên hồ sơ của chính bạn; nút tải WireGuard đã trở lại.
 - **0.12.1** — Kính thật trên toàn bộ giao diện; **VPN WireGuard tích hợp**; màn hình tài khoản (Nitro, boost, gói đăng ký, kho quà tặng và thanh toán) bằng kính; tìm kiếm trong quyền kênh; **Hành tinh 3D** được làm lại; thông báo Windows ngoài ứng dụng; tùy chọn chuột phải bằng ngôn ngữ của bạn; bản xem trước cửa hàng tải hình ảnh; cập nhật an toàn hơn với trình cài đặt + SHA-256 + chữ ký.
 - **0.11.0** — Trình phát nhạc của hoạt động (seek, tiếp theo/trước, tạm dừng và sao chép liên kết); bong bóng **Quan trọng** cho các lần nhắc đến; dòng thời gian và phương tiện của cuộc trò chuyện; **Hành tinh 3D** với các máy chủ của bạn trên quỹ đạo; **cửa hàng chủ đề** áp dụng ngay; trình chỉnh sửa ảnh trong tệp đính kèm; hoạt động tùy chỉnh với logo chính thức và chế độ Thử nghiệm không ID; lưu bố cục chỉ với tên đã chọn; trò chuyện trống, sập khi trả lời, màu tím cố định trong chủ đề và tắt tiếng trực tiếp vĩnh viễn đã được sửa; viên nang thành thẻ.
 - **0.10.0** — Music Workspace bị xóa hoàn toàn (nhạc chuyển sang ứng dụng riêng **NyxSong**, sắp ra mắt); trò chuyện không còn nhảy hay đóng băng; tùy biến lưu thật sự; cửa sổ bật lên tin mới chỉ một lần; độ trong suốt và mờ đơn giản hóa (ba điều khiển); cập nhật tự động tùy chọn tải tệp thực thi rời (công tắc trong Giới thiệu); khởi động cùng Windows.
