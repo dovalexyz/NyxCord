@@ -16,7 +16,7 @@ Nativni, lagani i prilagodljivi Discord klijent za Windows — vlastito sučelje
 
 > 🎆 Sretna Nova godina! Hvala što koristiš i pratiš NyxCord. Neka 2027. donese zdravlje, uspjehe i puno ljubičastog stakla. — DoVale
 
-[![verzija 0.12.1](https://img.shields.io/badge/verzija-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![verzija 0.12.2](https://img.shields.io/badge/verzija-0.12.2-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![besplatno](https://img.shields.io/badge/besplatno-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -129,6 +129,7 @@ NyxCord govori **32 jezika**, uključujući brazilski portugalski, engleski, šp
 
 ## 🚀 Povijest verzija
 
+- **0.12.2** — Kartice misija u chatu i ploča prihvaćene misije iznad profila; novije komponente poruka (sklopivi odjeljci, izbornici preljeva i odabir boje u obrascima); stupac prilagodbe profila; glatko pomicanje u svakom popisu; animacije tipkanja Fade/Slide; neobavezno blijeđenje prozora pri otvaranju, zatvaranju, minimiziranju i vraćanju; popravljen pad pri poplavi poruka; učitavanje AVIF slika; gumb Poruka prigušen i neklikabilan na vlastitom profilu; gumb za preuzimanje WireGuarda vratio se.
 - **0.12.1** — Pravo staklo u cijelom sučelju; **integrirani WireGuard VPN**; zasloni računa (Nitro, boostovi, pretplate, inventar darova i naplata) u staklu; pretraživanje dopuštenja kanala; ponovno izgrađen **3D planet**; obavijesti sustava Windows izvan aplikacije; opcije desnog klika na tvom jeziku; pregledi u trgovini učitavaju svoje slike; sigurnija ažuriranja s instalacijskim programom + SHA-256 + potpisom.
 - **0.11.0** — Glazbeni player aktivnosti (seek, sljedeća/prethodna, pauza i kopiranje poveznice); mjehurić **Važno** za spominjanja; vremenska crta i mediji razgovora; **3D planet** s tvojim poslužiteljima u orbiti; **trgovina tema** s trenutnom primjenom; uređivač fotografija u privitku; prilagođena aktivnost sa službenim logom i način Test bez ID-ja; spremanje rasporeda samo s odabranim nazivom; ispravljeni prazan chat, rušenje pri odgovaranju, fiksna ljubičasta u temama i trajno izravno utišavanje; kapsula je postala kartica.
 - **0.10.0** — Music Workspace potpuno uklonjen (glazba ide u odvojenu aplikaciju **NyxSong**, uskoro); chat više ne skače ni ne smrzava se; prilagodbe se stvarno spremaju; skočne obavijesti o novostima samo jednom; pojednostavljena prozirnost i zamućenje (tri kontrole); neobavezno automatsko ažuriranje preuzimanjem samostalne izvršne datoteke (prekidač u Više o); pokretanje s Windowsom.
