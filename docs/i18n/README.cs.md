@@ -16,7 +16,7 @@ Nativní, lehký a přizpůsobitelný klient Discordu pro Windows — vlastní r
 
 > 🎆 Šťastný nový rok! Děkujeme, že používáte a sledujete NyxCord. Ať rok 2027 přinese zdraví, úspěchy a spoustu fialového skla. — DoVale
 
-[![verze 0.12.1](https://img.shields.io/badge/verze-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![verze 0.12.2](https://img.shields.io/badge/verze-0.12.2-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![zdarma](https://img.shields.io/badge/zdarma-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -129,6 +129,7 @@ NyxCord mluví **32 jazyky**, včetně brazilské portugalštiny, angličtiny, �
 
 ## 🚀 Historie verzí
 
+- **0.12.2** — Karty misí v chatu a panel přijaté mise nad profilem; nové komponenty zpráv (sbalitelné sekce, přetečovací nabídky a výběr barvy ve formulářích); sloupec přizpůsobení profilu; plynulé posouvání v každém seznamu; animace psaní Fade/Slide; volitelné prolínání okna při otevření, zavření, minimalizaci a obnovení; opraven pád při záplavě zpráv; načítání obrázků AVIF; tlačítko Zpráva je na vlastním profilu ztlumené a neklikatelné; tlačítko ke stažení WireGuard je zpět.
 - **0.12.1** — Skutečné sklo v celém rozhraní; **integrovaná VPN WireGuard**; obrazovky účtu (Nitro, boosty, předplatná, inventář dárků a fakturace) ve skle; vyhledávání v oprávněních kanálů; přepracovaná **3D planeta**; oznámení Windows mimo aplikaci; možnosti pravého tlačítka ve tvém jazyce; náhledy v obchodě načítající obrázky; bezpečnější aktualizace vyžadující instalační program + SHA-256 + podpis.
 - **0.11.0** — Hudební přehrávač aktivity (seek, další/předchozí, pauza a kopírování odkazu); bublina **Důležité** pro zmínky; časová osa a média konverzace; **3D planeta** s tvými servery na oběžné dráze; **obchod s tématy** s okamžitým použitím; editor fotek v příloze; vlastní aktivita s oficiálním logem a režim Test bez ID; ukládání rozložení jen se zvoleným názvem; opraven prázdný chat, pád při odpovídání, pevná fialová v tématech a trvalé přímé ztlumení; kapsle se stala kartou.
 - **0.10.0** — Music Workspace zcela odstraněn (hudba jde do samostatné aplikace **NyxSong**, brzy); chat už neskáče ani nemrzne; přizpůsobení se opravdu ukládají; vyskakovací okna s novinkami jen jednou; zjednodušená průhlednost a rozmazání (tři ovládací prvky); volitelná automatická aktualizace stahující samostatný spustitelný soubor (přepínač v O mně); spuštění s Windows.
