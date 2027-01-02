@@ -16,7 +16,7 @@
 
 > 🎆 新年快樂！感謝你使用並關注 NyxCord。願 2027 年帶來健康、成就和滿滿的紫色玻璃。— DoVale
 
-[![版本](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![版本](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-0.12.2-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![免費](https://img.shields.io/badge/%E5%85%8D%E8%B2%BB-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -129,6 +129,7 @@ NyxCord 支援 **32 種語言**，包括巴西葡萄牙語、英語、西班牙�
 
 ## 🚀 版本歷史
 
+- **0.12.2** — 聊天中的任務卡和個人資料上方的已接受任務面板；更新的訊息元件（可折疊部分、溢出選單和表單中的顏色選擇器）；個人資料自訂欄；每個清單平滑捲動；Fade/Slide 打字動畫；開啟、關閉、最小化和還原時可選視窗淡入淡出；修復訊息洪流當機；AVIF 圖片載入；自己資料上的訊息按鈕變暗且無法點擊；WireGuard 下載按鈕回歸。
 - **0.12.1** — 整個介面都是真玻璃；**整合 WireGuard VPN**；帳戶頁面（Nitro、加成、訂閱、禮物庫存和帳單）玻璃化；頻道權限搜尋；重做的 **3D 星球**；應用程式外的 Windows 通知；你的語言的右鍵選項；商店預覽載入圖片；用安裝程式 + SHA-256 + 簽名實現更安全的更新。
 - **0.11.0** — 活動音樂播放器（拖曳進度、下一首/上一首、暫停和複製連結）；提及的**重要**氣泡；對話時間軸和媒體；伺服器環繞的 **3D 星球**；即時套用的**主題商店**；附件中的相片編輯器；帶官方標誌的自訂活動和無 ID 測試模式；僅以所選名稱儲存版面；修復空聊天、回覆時當機、主題中固定的紫色和私訊永久靜音；膠囊變成了卡片。
 - **0.10.0** — 完全移除 Music Workspace（音樂將轉移到單獨的應用程式 **NyxSong**，即將推出）；聊天不再跳動或凍結；自訂設定真正儲存；新功能彈出視窗只出現一次；簡化的透明度和模糊（三個控制項）；可選的自動更新，下載單獨的可執行檔（「關於應用程式」中的開關）；隨 Windows 啟動。
