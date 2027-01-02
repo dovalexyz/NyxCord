@@ -16,7 +16,7 @@ Natív, könnyű és testreszabható Discord-kliens Windowsra — saját üveg �
 
 > 🎆 Boldog új évet! Köszönjük, hogy használod és követed a NyxCordot. Hozzon 2027 egészséget, sikereket és sok lila üveget. — DoVale
 
-[![verzió 0.12.1](https://img.shields.io/badge/verzi%C3%B3-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![verzió 0.12.2](https://img.shields.io/badge/verzi%C3%B3-0.12.2-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![ingyenes](https://img.shields.io/badge/ingyenes-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -129,6 +129,7 @@ A NyxCord **32 nyelvet** beszél, köztük a brazil portugált, angolt, spanyolt
 
 ## 🚀 Verziótörténet
 
+- **0.12.2** — Küldetéskártyák a csevegésben és elfogadott küldetés panelje a profil felett; újabb üzenetkomponensek (összecsukható szakaszok, túlcsordulás-menük és színválasztó űrlapokban); profil testreszabási oszlop; sima görgetés minden listában; Fade/Slide gépelési animációk; opcionális ablakelhalványulás nyitáskor, záráskor, kis méretre állításkor és visszaállításkor; üzenetáradat miatti összeomlás javítva; AVIF képek betöltődnek; az Üzenet gomb elhalványítva és nem kattintható a saját profilon; a WireGuard letöltőgomb visszatért.
 - **0.12.1** — Valódi üveg az egész felületen; **beépített WireGuard VPN**; fiókképernyők (Nitro, boostok, előfizetések, ajándékleltár és számlázás) üvegben; keresés a csatornaengedélyekben; újjáépített **3D bolygó**; Windows-értesítések az alkalmazáson kívül; jobb kattintásos lehetőségek a nyelveden; áruházi előnézetek betöltik a képeiket; biztonságosabb frissítések telepítővel + SHA-256 + aláírással.
 - **0.11.0** — Tevékenység zenelejátszója (seek, következő/előző, szünet és hivatkozás másolása); **Fontos** buborék az említésekhez; a beszélgetés idővonala és médiái; **3D bolygó** kiszolgálóiddal keringve; **témabolt** azonnali alkalmazással; fotószerkesztő a mellékletben; egyéni tevékenység hivatalos logóval és ID nélküli Teszt mód; elrendezés mentése csak a választott névvel; javítva az üres csevegés, a válaszadáskori összeomlás, a témák rögzített lilája és az állandó közvetlen némítás; a kapszulából kártya lett.
 - **0.10.0** — A Music Workspace teljesen eltávolítva (a zene a külön **NyxSong** alkalmazásba kerül, hamarosan); a csevegés többé nem ugrál és nem fagy le; a testreszabások valóban mentődnek; az újdonságok felugró ablakai csak egyszer; egyszerűsített átlátszóság és elmosás (három vezérlő); választható automatikus frissítés az önálló futtatható fájl letöltésével (kapcsoló a Névjegyben); indítás a Windowsszal.
