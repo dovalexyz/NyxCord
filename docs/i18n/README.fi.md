@@ -16,7 +16,7 @@ Natiivi, kevyt ja muokattava Discord-asiakasohjelma Windowsille — oma lasi- ja
 
 > 🎆 Hyvää uutta vuotta! Kiitos, että käytät ja seuraat NyxCordia. Tuokoon 2027 terveyttä, saavutuksia ja paljon violettia lasia. — DoVale
 
-[![versio 0.12.1](https://img.shields.io/badge/versio-0.12.1-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
+[![versio 0.12.2](https://img.shields.io/badge/versio-0.12.2-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%2F11-3D00A8?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
 [![Rust](https://img.shields.io/badge/Rust-8B3DFF?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/dovalexyz/NyxCord)
 [![ilmainen](https://img.shields.io/badge/ilmainen-5B00FF?style=for-the-badge)](https://github.com/dovalexyz/NyxCord/releases/latest/download/NyxCord-Setup.exe)
@@ -129,6 +129,7 @@ NyxCord puhuu **32 kieltä**, mukaan lukien brasilianportugali, englanti, espanj
 
 ## 🚀 Versiohistoria
 
+- **0.12.2** — Tehtäväkortit chatissa ja hyväksytyn tehtävän paneeli profiilin yläpuolella; uudemmat viestikomponentit (kutistettavat osiot, ylivuotovalikot ja värinvalitsimet lomakkeissa); profiilin muokkaussarake; tasainen vieritys jokaisessa luettelossa; Fade/Slide-kirjoitus animaatiot; valinnainen ikkunan häivytys avattaessa, suljettaessa, pienennettäessä ja palautettaessa; viestitulvan kaatuminen korjattu; AVIF-kuvat latautuvat; Viesti-painike himmeä ja klikkaamaton omassa profiilissa; WireGuard-latauspainike takaisin.
 - **0.12.1** — Aitoa lasia koko käyttöliittymässä; **integroitu WireGuard-VPN**; tilinäkymät (Nitro, boostit, tilaukset, lahjainventaario ja laskutus) lasissa; haku kanavan käyttöoikeuksista; uudelleen rakennettu **3D-planeetta**; Windows-ilmoitukset sovelluksen ulkopuolella; hiiren oikean painikkeen valinnat omalla kielelläsi; kaupan esikatselut lataavat kuvansa; turvallisemmat päivitykset asennusohjelmalla + SHA-256 + allekirjoituksella.
 - **0.11.0** — Toiminnon musiikkisoitin (seek, seuraava/edellinen, tauko ja linkin kopiointi); **Tärkeää**-kupla maininnoille; keskustelun aikajana ja mediat; **3D-planeetta** palvelimesi kiertoradalla; **teemakauppa** välittömällä käyttöönotolla; kuvanmuokkaus liitteessä; oma toiminto virallisella logolla ja Testi-tila ilman ID:tä; asettelun tallennus vain valitulla nimellä; korjattu tyhjä keskustelu, kaatuminen vastattaessa, kiinteä violetti teemoissa ja pysyvä suora mykistys; kapselista tuli kortti.
 - **0.10.0** — Music Workspace poistettu kokonaan (musiikki siirtyy erilliseen **NyxSong**-sovellukseen, pian); keskustelu ei enää hyppää tai jäädy; muokkaukset tallentuvat todella; uutuuksien ponnahdusikkunat vain kerran; yksinkertaistettu läpinäkyvyys ja sumennus (kolme säädintä); valinnainen automaattinen päivitys lataamalla erillinen suoritettava tiedosto (kytkin Tietoja-kohdassa); käynnistys Windowsin mukana.
